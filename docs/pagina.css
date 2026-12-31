@@ -89,7 +89,7 @@ figure dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .45r
 .trechos { display: grid; grid-template-columns: repeat(26, 1fr); gap: .25rem; } .trechos i { height: 1.3rem; border-radius: .12rem; background: var(--fio); } .trechos .cai { background: var(--codigo); } .trechos .este { background: var(--destaque); }
 .peca .grade { grid-template-columns: repeat(20, 1fr); gap: .25rem; } .peca .grade svg { width: 100%; height: auto; }
 .resposta { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr) auto; gap: .2rem 1rem; align-items: baseline; } .resposta + .resposta, .resposta + .resposta { border-top: 1px solid var(--fio); padding-top: .7rem; } .resposta b { font-weight: 650; }
-.resposta:has(.letra) { grid-template-columns: 2.1rem minmax(0, 1fr) auto; } .letra { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 14%; background: var(--placa); color: var(--luz); }
+.resposta:has(.letra) { grid-template-columns: 2.1rem minmax(0, 1fr) auto; align-items: center; } .resposta .corrigida { line-height: 1.5; } .letra { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 14%; background: var(--placa); color: var(--luz); }
 .medida { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr) 3.2rem; gap: 1rem; align-items: center; } .medida b { font-weight: 650; } .medida span { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; } .medida .barra-min { height: 1rem; margin: 0; }
 
 /* os três casos: cada botão já mostra o resultado dele */
