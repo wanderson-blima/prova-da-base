@@ -57,7 +57,7 @@ svg { display: block; overflow: visible; }
 #tocar { display: flex; align-items: center; gap: .4rem; font-weight: 650; min-width: 8.6rem; min-height: 2.75rem; padding: 0 1rem 0 .6rem; background: var(--destaque); color: var(--sobre-destaque); border-radius: .35rem; }
 #tocar:hover { background: var(--destaque-luz); } #tocar svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
 #etapas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: .5rem; }
-#etapas button { display: grid; gap: .4rem; width: 100%; min-height: 2.75rem; align-content: center; text-align: left; color: var(--tinta-2); }
+#etapas button { display: grid; gap: .4rem; width: 100%; min-height: 2.75rem; align-content: start; line-height: 1.25; text-align: left; color: var(--tinta-2); }
 #etapas i { display: block; height: .5rem; border-radius: .12rem; background: linear-gradient(90deg, var(--destaque) calc(var(--feito, 0) * 100%), var(--placa) 0); }
 #etapas button:hover, #etapas [aria-current="step"] { color: var(--tinta); }
 #casos { display: flex; gap: 1.1rem; }
