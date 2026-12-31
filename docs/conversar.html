@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converse com o agente: Prova da base</title>
+<meta name="description" content="Mande um documento, veja a IA estudar e fazer a prova, e depois pergunte o que quiser. Cada resposta mostra de qual nota ela saiu.">
+<meta name="theme-color" content="#161617">
+<link rel="icon" href="base/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base/identidade.css">
+<link rel="stylesheet" href="conversar.css">
+</head>
+<body class="grafite">
+<header class="topo">
+  <a class="casa" href="index.html"><span id="marca"></span>Prova da base</a>
+  <label class="por-onde" id="por-onde" hidden><span>Usando</span><select id="via"></select></label>
+  <span class="modo" id="modo" hidden>Demonstração com provas gravadas</span>
+  <a class="baixar" id="baixar" href="prova-da-base.zip" download hidden>Baixar para testar</a>
+</header>
+<aside class="painel vazio" id="painel" aria-label="O que o agente sabe">
+  <h2 id="p-nome">Nenhum documento ainda</h2>
+  <p id="p-estado">Aqui ficam o documento, as minhas notas e a prova, um bloco para cada pedaço.</p>
+  <section id="p-doc" hidden><h3>Documento</h3><div></div></section>
+  <section id="p-notas" hidden><h3>Notas</h3><div></div><details><summary>Ler as notas</summary><ul></ul></details></section>
+  <section id="p-prova" hidden><h3>Prova, só com as notas</h3><div class="grade"></div><p class="dica">Clique em um bloco para me fazer aquela pergunta.</p></section>
+</aside>
+<main id="rolo">
+  <ol id="mensagens" role="log" aria-label="Conversa"></ol>
+</main>
+<form id="escrever">
+  <input type="file" id="arquivo" accept=".md,.txt,.docx,.pdf" hidden>
+  <button type="button" id="anexar" aria-label="Enviar documento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5 12.2 19.3a5 5 0 0 1-7.1-7.1l8.4-8.4a3.3 3.3 0 0 1 4.7 4.7l-8.4 8.4a1.65 1.65 0 0 1-2.350-2.350l7.7-7.7"/></svg></button>
+  <textarea id="texto" rows="1" aria-label="Sua pergunta"></textarea>
+  <button type="submit" id="enviar" aria-label="Enviar pergunta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.5V5M5.5 11.5 12 5l6.5 6.5"/></svg><svg class="quadrado" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></svg></button>
+</form>
+<div id="soltar" aria-hidden="true"><p>Solte o documento aqui</p></div>
+<script src="base/blocos.js"></script>
+<script src="dados.js"></script>
+<script src="conversar.js"></script>
+</body>
+</html>

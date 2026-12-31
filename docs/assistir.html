@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assista à prova: Prova da base</title>
+<meta name="description" content="Uma execução real da Prova da base, reproduzida peça por peça: do documento ao veredito.">
+<meta name="theme-color" content="#161617">
+<link rel="icon" href="base/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base/identidade.css">
+<link rel="stylesheet" href="assistir.css">
+</head>
+<body class="grafite">
+<main id="palco">
+  <canvas id="mesa" aria-hidden="true"></canvas>
+  <div id="rotulos" aria-hidden="true"></div>
+  <div id="textos"></div>
+  <p id="aviso" hidden>Este navegador não abriu o desenho em 3D. <a href="index.html">Veja a prova completa em texto</a>.</p>
+  <footer class="pe"><span class="marca-aqui"></span><span class="nome">Wanderson Lima</span><span id="origem"></span></footer>
+</main>
+<nav id="controles" class="grafite" aria-label="Controles da reprodução">
+  <button type="button" id="tocar"></button>
+  <ol id="etapas"></ol>
+  <div id="casos" role="group" aria-label="Escolha o caso"></div>
+  <a id="ver" href="index.html">Ver as perguntas</a>
+</nav>
+<p id="lido" class="so-leitor" aria-live="polite"></p>
+<script src="base/blocos.js"></script>
+<script src="base/mesa.pronta.js"></script>
+<script src="dados.js"></script>
+<script src="assistir.js"></script>
+</body>
+</html>

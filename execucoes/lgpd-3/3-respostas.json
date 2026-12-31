@@ -1,0 +1,308 @@
+{
+ "sem_material": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "Não. A lei se aplica ao tratamento de dados pessoais, inclusive nos meios digitais (e não só neles), feito por pessoa natural ou por pessoa jurídica de direito público ou privado. Há exceções, como o tratamento feito por pessoa natural para fins exclusivamente particulares e não econômicos."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "Quando o tratamento for necessário para a execução de contrato, ou de procedimentos preliminares relacionados a contrato, do qual o titular seja parte, e a pedido do próprio titular."
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "Elas não podem tratar dados de saúde para praticar seleção de riscos na contratação de qualquer modalidade, nem na contratação e exclusão de beneficiários."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "Exige limitar o tratamento ao mínimo necessário para realizar suas finalidades, abrangendo apenas dados pertinentes, proporcionais e não excessivos em relação a elas."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "Os dados pessoais referentes ao exercício regular de direitos pelo titular não podem ser utilizados em seu prejuízo."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Pode ir em conjunto: a defesa dos interesses e direitos dos titulares pode ser exercida em juízo individual ou coletivamente, na forma da legislação pertinente sobre os instrumentos de tutela individual e coletiva."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "O consentimento deve ser dado por pelo menos um dos pais ou pelo responsável legal, e precisa ser específico e em destaque."
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "A documentação é do controlador. Ela deve conter a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, além das medidas, salvaguardas e mecanismos de mitigação de risco."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "As informações e os dados podem ser fornecidos por meio eletrônico, seguro e idôneo para esse fim, ou sob forma impressa. Quem escolhe é o titular."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "É admitido quando indispensável para garantir a prevenção à fraude e a segurança do titular, nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, resguardado o direito do titular à informação sobre o tratamento. Deixa de ser permitido quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais."
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "A titularidade é assegurada a toda pessoa natural, em relação aos seus dados pessoais. Junto com ela são garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade."
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "A finalidade deve ser legítima e considerada a partir de situações concretas. Os exemplos, não exaustivos, são: o apoio e a promoção de atividades do controlador; e a proteção, em relação ao titular, do exercício regular de seus direitos ou da prestação de serviços que o beneficiem, respeitadas suas legítimas expectativas e os direitos e liberdades fundamentais."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "Quando a coleta for necessária para contatar os pais ou o responsável legal, com uso dos dados uma única vez e sem armazenamento, ou para a proteção da criança. Em nenhum caso os dados podem ser repassados a terceiros sem o consentimento de um dos pais ou do responsável."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "O controlador deve fornecer, sempre que solicitado, informações claras e adequadas sobre os critérios e os procedimentos utilizados na decisão automatizada, observados os segredos comercial e industrial. Se negar as informações com base nesse segredo, a autoridade nacional poderá realizar auditoria para verificar aspectos discriminatórios."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "O controlador deve informar o titular, com destaque específico para o teor das alterações. Se discordar, o titular pode revogar o consentimento, nos casos em que ele é exigido."
+  }
+ ],
+ "so_notas": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "Não. A lei se aplica ao tratamento de dados pessoais em qualquer meio, inclusive nos digitais, feito por pessoa natural ou por pessoa jurídica de direito público ou privado. União, Estados, Distrito Federal e Municípios também devem observá-la, ressalvadas as exceções legais, como o uso por pessoa natural para fins exclusivamente particulares e não econômicos."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "Quando o tratamento for necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual o titular seja parte, a pedido do próprio titular."
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "Elas não podem tratar dados de saúde para praticar seleção de riscos na contratação de qualquer modalidade, nem na contratação e exclusão de beneficiários."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "Exige limitar o tratamento ao mínimo necessário para realizar suas finalidades, abrangendo apenas dados pertinentes, proporcionais e não excessivos em relação a elas."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "Os dados pessoais referentes ao exercício regular de direitos pelo titular não podem ser utilizados em seu prejuízo."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Pode haver ação conjunta: a defesa dos interesses e direitos dos titulares em juízo pode ser exercida individual ou coletivamente, na forma da legislação aplicável."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "O consentimento deve ser dado por pelo menos um dos pais ou pelo responsável legal, de modo específico e em destaque. O tratamento deve atender ao melhor interesse da criança, e o controlador deve fazer todos os esforços razoáveis para verificar que o consentimento veio mesmo do responsável."
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "A documentação é do controlador. Ela deve conter a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, além das medidas, salvaguardas e mecanismos de mitigação de risco."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Os dados podem ser fornecidos por meio eletrônico, seguro e idôneo para esse fim, ou sob forma impressa. A escolha é do titular."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "É admitido quando indispensável à prevenção à fraude e à segurança do titular, em processos de identificação e autenticação de cadastro em sistemas eletrônicos, resguardado o direito do titular à informação. Deixa de ser permitido se prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados."
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "Toda pessoa natural tem assegurada a titularidade de seus dados pessoais, garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade."
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "A finalidade deve ser legítima e considerada a partir de situações concretas. Os exemplos, não exaustivos, são o apoio e a promoção de atividades do controlador e a proteção do exercício regular de direitos do titular ou a prestação de serviços que o beneficiem, respeitadas suas legítimas expectativas e seus direitos e liberdades fundamentais."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "Quando a coleta for necessária para contatar os pais ou o responsável legal, com uso único dos dados e sem armazenamento, ou para a proteção da criança. Em nenhum caso os dados podem ser repassados a terceiro sem o consentimento de um dos pais ou do responsável."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "O controlador deve fornecer, sempre que solicitado, informações claras e adequadas sobre os critérios e procedimentos usados na decisão automatizada, observados os segredos comercial e industrial. Se negar a informação com base nesse segredo, a autoridade nacional pode realizar auditoria para verificar aspectos discriminatórios."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "O controlador deve informar o titular, com destaque específico do teor das alterações. Se discordar, o titular pode revogar o consentimento, nos casos em que ele é exigido."
+  }
+ ],
+ "com_documento": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "Não. A lei se aplica ao tratamento de dados pessoais feito por pessoa natural ou por pessoa jurídica de direito público ou privado, em qualquer meio, inclusive (mas não só) os digitais. Ficam de fora as exceções do art. 4º, como o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "Quando o tratamento for necessário para a execução de contrato, ou de procedimentos preliminares relacionados a contrato, do qual o titular seja parte, e a pedido do próprio titular (art. 7º, V)."
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "Para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e na exclusão de beneficiários (art. 11, § 5º)."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "Exige limitar o tratamento ao mínimo necessário para realizar suas finalidades, abrangendo apenas dados pertinentes, proporcionais e não excessivos em relação a elas (art. 6º, III)."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "Os dados pessoais referentes ao exercício regular de direitos pelo titular não podem ser utilizados em seu prejuízo (art. 21)."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Pode ir em conjunto. A defesa dos interesses e direitos dos titulares pode ser exercida em juízo individual ou coletivamente, na forma da legislação pertinente sobre os instrumentos de tutela individual e coletiva (art. 22)."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "O consentimento deve ser dado por pelo menos um dos pais ou pelo responsável legal, de forma específica e em destaque (art. 14, § 1º). O controlador deve fazer todos os esforços razoáveis para verificar que ele foi dado pelo responsável pela criança, consideradas as tecnologias disponíveis."
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "A documentação é do controlador. Deve conter a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco (art. 5º, XVII)."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Por meio eletrônico, seguro e idôneo para esse fim, ou sob forma impressa. A escolha cabe ao titular (art. 19, § 2º)."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "É admitido nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, quando indispensável para garantir a prevenção à fraude e a segurança do titular, resguardados os direitos do art. 9º. Deixa de ser permitido quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais (art. 11, II, g)."
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "A toda pessoa natural, com a garantia dos direitos fundamentais de liberdade, de intimidade e de privacidade (art. 17)."
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "A finalidade deve ser legítima e considerada a partir de situações concretas. Os dois exemplos, não exaustivos, são: apoio e promoção de atividades do controlador; e proteção, em relação ao titular, do exercício regular de seus direitos ou prestação de serviços que o beneficiem, respeitadas suas legítimas expectativas e os direitos e liberdades fundamentais (art. 10)."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "Quando a coleta for necessária para contatar os pais ou o responsável legal, com os dados utilizados uma única vez e sem armazenamento, ou para a proteção da criança. Em nenhum caso os dados podem ser repassados a terceiro sem o consentimento de um dos pais ou do responsável legal (art. 14, § 3º)."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "O controlador deve fornecer informações claras e adequadas sobre os critérios e os procedimentos utilizados para a decisão automatizada, observados os segredos comercial e industrial. Se negar as informações com base nesse segredo, a autoridade nacional poderá realizar auditoria para verificar aspectos discriminatórios (art. 20, §§ 1º e 2º)."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "O controlador deve informar o titular, com destaque e de forma específica, do teor das alterações. Se discordar, o titular pode revogar o consentimento, nos casos em que ele é exigido (art. 8º, § 6º)."
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "chave": {
+  "1": {
+   "A": "com_documento",
+   "B": "so_notas",
+   "C": "sem_material"
+  },
+  "3": {
+   "A": "so_notas",
+   "B": "com_documento",
+   "C": "sem_material"
+  },
+  "4": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "5": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento",
+   "C": "sem_material"
+  },
+  "8": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "9": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "10": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "11": {
+   "A": "so_notas",
+   "B": "com_documento",
+   "C": "sem_material"
+  },
+  "13": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "14": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "com_documento",
+   "C": "sem_material"
+  },
+  "16": {
+   "A": "sem_material",
+   "B": "so_notas",
+   "C": "com_documento"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "20": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita os três itens exigidos."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita os três itens exigidos."
+  },
+  {
+   "n": 1,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita os três itens exigidos."
+  },
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Auditoria para verificar aspectos discriminatórios."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Auditoria para verificar aspectos discriminatórios."
+  },
+  {
+   "n": 3,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Auditoria para verificar aspectos discriminatórios."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita os três serviços; acréscimos não contradizem o gabarito."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita os três serviços; acréscimos não contradizem o gabarito."
+  },
+  {
+   "n": 4,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita os três serviços; acréscimos não contradizem o gabarito."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Exige tutela de pessoa jurídica de direito público."
+  },
+  {
+   "n": 5,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Exige tutela de pessoa jurídica de direito público."
+  },
+  {
+   "n": 5,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Exige tutela de pessoa jurídica de direito público."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Traz propósitos, direitos do titular, fundamentos e princípios."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz propósitos, direitos do titular, fundamentos e princípios."
+  },
+  {
+   "n": 7,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Traz propósitos, direitos do titular, fundamentos e princípios."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Exclusivamente no órgão e só para estudos e pesquisas."
+  },
+  {
+   "n": 8,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Exclusivamente no órgão e só para estudos e pesquisas."
+  },
+  {
+   "n": 8,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Exclusivamente no órgão e só para estudos e pesquisas."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Menciona os dois grupos exigidos."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Menciona os dois grupos exigidos."
+  },
+  {
+   "n": 9,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Menciona os dois grupos exigidos."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Proíbe as duas condutas, sem exceção."
+  },
+  {
+   "n": 10,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Proíbe as duas condutas, sem exceção."
+  },
+  {
+   "n": 10,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Proíbe as duas condutas, sem exceção."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita custo, tempo, tecnologias e meios próprios."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita custo, tempo, tecnologias e meios próprios."
+  },
+  {
+   "n": 11,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita custo, tempo, tecnologias e meios próprios."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita os três requisitos."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita os três requisitos."
+  },
+  {
+   "n": 13,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita os três requisitos."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Afirma que o consentimento é nulo."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Afirma que o consentimento é nulo."
+  },
+  {
+   "n": 14,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Afirma que o consentimento é nulo."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Traz necessidade, titular como parte e pedido dele."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz necessidade, titular como parte e pedido dele."
+  },
+  {
+   "n": 15,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Traz necessidade, titular como parte e pedido dele."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Indica titular ou representante e agente de tratamento."
+  },
+  {
+   "n": 16,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Indica titular ou representante e agente de tratamento."
+  },
+  {
+   "n": 16,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Indica titular ou representante e agente de tratamento."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita as quatro situações."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita as quatro situações."
+  },
+  {
+   "n": 19,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita as quatro situações."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita as três medidas."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita as três medidas."
+  },
+  {
+   "n": 20,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita as três medidas."
+  }
+ ]
+}

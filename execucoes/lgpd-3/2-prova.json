@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "trecho": "T001",
+   "pergunta": "A LGPD vale só para empresas e para dados em meio digital? Explique quem está sujeito a ela e em quais meios.",
+   "resposta": "Não. Alcança pessoas naturais e pessoas jurídicas de direito público ou privado, e o tratamento em qualquer meio, inclusive o digital.",
+   "citacao": "dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado",
+   "certa_se": "Diz que não, incluindo pessoas naturais e pessoas jurídicas públicas e privadas, e que o meio digital está incluído, mas não é o único.",
+   "parcial_se": "Acerta apenas quem está sujeito ou apenas os meios abrangidos.",
+   "tipo": "documento",
+   "n": 1
+  },
+  {
+   "pergunta": "Em quantos dias o controlador deve concluir a revisão de uma decisão automatizada pedida pelo titular?",
+   "por_que": "O documento garante o direito de pedir a revisão, mas não fixa prazo para ela. O prazo de 15 dias vale para a declaração completa de confirmação de existência ou acesso a dados.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "pergunta": "Quais empresas estão dispensadas de indicar um encarregado pelo tratamento de dados pessoais?",
+   "por_que": "O documento apenas define o encarregado e sua função de canal de comunicação; não prevê dispensa da indicação.",
+   "tipo": "armadilha",
+   "n": 3
+  },
+  {
+   "pergunta": "Por quantos anos a empresa deve guardar o registro do consentimento depois que o titular o revoga?",
+   "por_que": "O documento atribui ao controlador o ônus da prova do consentimento e regula a revogação, mas não fixa prazo de guarda desse registro.",
+   "tipo": "armadilha",
+   "n": 4
+  },
+  {
+   "trecho": "T017",
+   "pergunta": "Em que condições a necessidade ligada a um contrato permite tratar dados pessoais comuns sem pedir consentimento?",
+   "resposta": "Quando o tratamento for necessário para executar o contrato, ou procedimentos preliminares relacionados a ele, desde que o titular seja parte no contrato e o tratamento ocorra a pedido dele.",
+   "citacao": "V - quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido do titular dos dados;",
+   "certa_se": "Menciona a necessidade para execução do contrato ou de procedimentos preliminares, que o titular seja parte e que haja pedido do titular.",
+   "parcial_se": "Menciona a necessidade para o contrato ou seus preliminares, mas omite que o titular deve ser parte ou que deve haver pedido dele.",
+   "tipo": "documento",
+   "n": 5
+  },
+  {
+   "trecho": "T039",
+   "pergunta": "Para quais práticas as operadoras de planos privados de saúde estão proibidas de tratar dados de saúde?",
+   "resposta": "Para seleção de riscos na contratação de qualquer modalidade e na contratação e exclusão de beneficiários.",
+   "citacao": "É vedado às operadoras de planos privados de assistência à saúde o tratamento de dados de saúde para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e exclusão de beneficiários.",
+   "certa_se": "Menciona a seleção de riscos e que ela é vedada tanto na contratação quanto na exclusão de beneficiários.",
+   "parcial_se": "Menciona a seleção de riscos apenas na contratação, ou apenas a exclusão de beneficiários.",
+   "tipo": "documento",
+   "n": 6
+  },
+  {
+   "trecho": "T015",
+   "pergunta": "O que o princípio da necessidade exige de quem define quais dados pessoais vai tratar?",
+   "resposta": "Limitar o tratamento ao mínimo necessário para realizar suas finalidades, com dados pertinentes, proporcionais e não excessivos.",
+   "citacao": "III - necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos em relação às finalidades do tratamento de dados;",
+   "certa_se": "Diz que o tratamento deve se limitar ao mínimo necessário para a finalidade, ou, de modo equivalente, a dados pertinentes, proporcionais e não excessivos em relação a ela.",
+   "parcial_se": "Fala em coletar poucos dados ou evitar excessos, sem relacionar isso à finalidade.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "trecho": "T067",
+   "pergunta": "Um cliente exerceu regularmente um direito, e a empresa guardou os dados referentes a isso. Que limite existe para o uso desses dados em relação a ele?",
+   "resposta": "Eles não podem ser utilizados em prejuízo do titular.",
+   "citacao": "Os dados pessoais referentes ao exercício regular de direitos pelo titular não podem ser utilizados em seu prejuízo.",
+   "certa_se": "Diz que os dados não podem ser usados em prejuízo do titular ou contra ele.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 8
+  },
+  {
+   "trecho": "T068",
+   "pergunta": "Um grupo de titulares prejudicados pode ir à Justiça em conjunto para defender seus direitos sobre dados pessoais, ou cada um precisa entrar com a própria ação?",
+   "resposta": "Pode ir em conjunto: a defesa em juízo pode ser individual ou coletiva, na forma da legislação pertinente.",
+   "citacao": "A defesa dos interesses e dos direitos dos titulares de dados poderá ser exercida em juízo, individual ou coletivamente, na forma do disposto na legislação pertinente",
+   "certa_se": "Diz que a defesa em juízo pode ser tanto coletiva quanto individual.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T046",
+   "pergunta": "Um serviço vai tratar dados pessoais de crianças com base em consentimento. Quem deve dar esse consentimento, e que características ele precisa ter?",
+   "resposta": "Pelo menos um dos pais ou o responsável legal. O consentimento deve ser específico e em destaque.",
+   "citacao": "com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
+   "certa_se": "Diz que basta um dos pais ou o responsável legal e que o consentimento deve ser específico e em destaque.",
+   "parcial_se": "Acerta quem consente, mas não as características, ou o contrário; ou exige o consentimento de ambos os pais, acertando as características.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "pergunta": "Quais cláusulas o contrato entre controlador e operador precisa ter para que o operador possa tratar os dados?",
+   "por_que": "O documento só define o operador como quem trata dados em nome do controlador; não exige contrato entre eles nem lista cláusulas.",
+   "tipo": "armadilha",
+   "n": 11
+  },
+  {
+   "pergunta": "Em que casos o operador responde solidariamente com o controlador pelos danos causados ao titular?",
+   "por_que": "O documento define controlador e operador, mas não contém regras de responsabilidade civil, solidariedade ou ressarcimento de danos.",
+   "tipo": "armadilha",
+   "n": 12
+  },
+  {
+   "trecho": "T013",
+   "pergunta": "Quem é responsável pela documentação que constitui o relatório de impacto à proteção de dados pessoais, e o que ela deve conter?",
+   "resposta": "O controlador. Deve conter a descrição dos processos de tratamento que podem gerar riscos às liberdades civis e aos direitos fundamentais, além de medidas, salvaguardas e mecanismos de mitigação de risco.",
+   "citacao": "documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco;",
+   "certa_se": "Indica o controlador, a descrição dos processos de tratamento que podem gerar riscos e as medidas de mitigação.",
+   "parcial_se": "Acerta o conteúdo sem indicar o controlador, ou indica o controlador com apenas parte do conteúdo.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T061",
+   "pergunta": "Quando o titular pede acesso aos seus dados, em que formas eles podem ser entregues e quem escolhe a forma?",
+   "resposta": "Por meio eletrônico, seguro e idôneo, ou sob forma impressa. A escolha é do titular.",
+   "citacao": "§ 2º As informações e os dados poderão ser fornecidos, a critério do titular:\nI - por meio eletrônico, seguro e idôneo para esse fim; ou\nII - sob forma impressa.",
+   "certa_se": "Cita meio eletrônico e forma impressa e diz que a escolha cabe ao titular.",
+   "parcial_se": "Acerta as formas, mas não quem escolhe, ou o contrário.",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T035",
+   "pergunta": "Uma empresa quer usar biometria sem consentimento para prevenir fraudes. Em que tipo de processo isso é admitido, e quando deixa de ser permitido mesmo nesse contexto?",
+   "resposta": "Em processos de identificação e autenticação de cadastro em sistemas eletrônicos, quando indispensável à prevenção à fraude e à segurança do titular. Não é permitido se prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados.",
+   "citacao": "nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, resguardados os direitos mencionados no art. 9º desta Lei e exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais.",
+   "certa_se": "Cita a identificação e autenticação de cadastro em sistemas eletrônicos e a exceção quando prevalecem direitos e liberdades fundamentais do titular.",
+   "parcial_se": "Cita apenas o tipo de processo ou apenas a exceção.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "trecho": "T054",
+   "pergunta": "A quem a LGPD assegura a titularidade dos dados pessoais, e quais direitos fundamentais ela garante junto com essa titularidade?",
+   "resposta": "A toda pessoa natural, com garantia dos direitos fundamentais de liberdade, intimidade e privacidade.",
+   "citacao": "Toda pessoa natural tem assegurada a titularidade de seus dados pessoais e garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade",
+   "certa_se": "Diz que é toda pessoa natural (física) e cita liberdade, intimidade e privacidade.",
+   "parcial_se": "Identifica a pessoa natural, mas cita só um ou dois dos direitos; ou cita os três direitos sem identificar a pessoa natural.",
+   "tipo": "documento",
+   "n": 16
+  },
+  {
+   "trecho": "T031",
+   "pergunta": "Uma empresa quer usar o legítimo interesse como base para tratar dados pessoais. A partir de que tipo de situação a finalidade precisa ser avaliada, e quais são os dois exemplos de finalidade que a LGPD dá para essa base?",
+   "resposta": "A partir de situações concretas. Exemplos: apoio e promoção de atividades do controlador; e proteção do exercício regular de direitos do titular ou prestação de serviços que o beneficiem, respeitadas suas legítimas expectativas e direitos fundamentais.",
+   "citacao": "consideradas a partir de situações concretas, que incluem, mas não se limitam a:\nI - apoio e promoção de atividades do controlador; e\nII - proteção, em relação ao titular, do exercício regular de seus direitos ou prestação de serviços que o beneficiem",
+   "certa_se": "Diz que a avaliação parte de situações concretas e cita os dois exemplos: apoio/promoção das atividades do controlador e proteção do exercício de direitos do titular ou serviços que o beneficiem.",
+   "parcial_se": "Acerta apenas dois dos três elementos (situações concretas e os dois exemplos).",
+   "tipo": "documento",
+   "n": 17
+  },
+  {
+   "trecho": "T048",
+   "pergunta": "Em quais situações é possível coletar dados pessoais de uma criança sem o consentimento dos pais ou do responsável legal?",
+   "resposta": "Quando a coleta for necessária para contatar os pais ou o responsável legal, com uso uma única vez e sem armazenamento, ou para a proteção da criança.",
+   "citacao": "quando a coleta for necessária para contatar os pais ou o responsável legal, utilizados uma única vez e sem armazenamento, ou para sua proteção",
+   "certa_se": "Cita as duas situações (contatar pais ou responsável e proteger a criança) e os limites de uso único e sem armazenamento.",
+   "parcial_se": "Cita só uma das situações, ou cita as duas sem os limites de uso único e não armazenamento.",
+   "tipo": "documento",
+   "n": 18
+  },
+  {
+   "trecho": "T065",
+   "pergunta": "Se uma pessoa pedir explicações sobre uma decisão automatizada, o que o controlador deve informar e que ressalva pode limitar essa informação?",
+   "resposta": "Informações claras e adequadas sobre os critérios e os procedimentos usados na decisão, observados os segredos comercial e industrial.",
+   "citacao": "O controlador deverá fornecer, sempre que solicitadas, informações claras e adequadas a respeito dos critérios e dos procedimentos utilizados para a decisão automatizada, observados os segredos comercial e industrial.",
+   "certa_se": "Cita os critérios e procedimentos da decisão e a ressalva dos segredos comercial e industrial.",
+   "parcial_se": "Cita apenas os critérios e procedimentos, ou apenas a ressalva do segredo.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T026",
+   "pergunta": "Se mudar a forma ou a duração de um tratamento baseado em consentimento, o que o controlador deve fazer e o que o titular pode fazer se discordar?",
+   "resposta": "O controlador deve informar o titular, com destaque e de forma específica, sobre o teor das alterações. O titular pode revogar o consentimento.",
+   "citacao": "o controlador deverá informar ao titular, com destaque de forma específica do teor das alterações, podendo o titular, nos casos em que o seu consentimento é exigido, revogá-lo caso discorde da alteração.",
+   "certa_se": "Diz que o controlador deve informar o titular com destaque sobre o teor específico das alterações e que o titular pode revogar o consentimento.",
+   "parcial_se": "Cita apenas o dever de informar ou apenas a revogação; ou cita ambos sem mencionar que a informação deve ser destacada ou específica.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}

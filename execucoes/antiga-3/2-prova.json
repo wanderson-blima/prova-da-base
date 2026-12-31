@@ -1,0 +1,190 @@
+{
+ "perguntas": [
+  {
+   "trecho": "T016",
+   "pergunta": "Por quanto tempo fica guardado o currículo de um candidato não contratado, e até que ponto esse prazo pode ser estendido?",
+   "resposta": "Oito meses; a pessoa pode pedir para ficar no banco de talentos por mais oito meses, uma única vez.",
+   "citacao": "Currículos de quem não foi contratado ficam guardados por oito meses e depois são apagados. A pessoa pode pedir para ficar no banco de talentos por mais oito meses, uma única vez.",
+   "certa_se": "Diz oito meses e que cabe extensão de mais oito meses, uma única vez.",
+   "parcial_se": "Acerta o prazo de oito meses, mas erra ou omite a extensão ou o limite de uma vez.",
+   "tipo": "documento",
+   "n": 1
+  },
+  {
+   "pergunta": "Com que frequência deve ser revista a lista nominal de quem acessa informações sigilosas?",
+   "por_que": "O documento diz que Folha Carbono tem lista nominal de acesso, mas não estabelece revisão periódica dessa lista.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "pergunta": "Quantas vezes o integrante eleito pelos empregados pode ser reeleito para o Núcleo?",
+   "por_que": "O documento informa que o mandato é de um ano, mas nada diz sobre reeleição.",
+   "tipo": "armadilha",
+   "n": 3
+  },
+  {
+   "pergunta": "Qual é o percentual mínimo de acerto que um modelo de IA precisa atingir para ser aprovado para uso?",
+   "por_que": "O documento só trata da queda de mais de 4 pontos percentuais em relação à medição de aprovação; não define o acerto mínimo para aprovar.",
+   "tipo": "armadilha",
+   "n": 4
+  },
+  {
+   "trecho": "T019",
+   "pergunta": "No encerramento do contrato com um fornecedor que tratou dados da empresa, o que precisa acontecer antes de liberar o último pagamento?",
+   "resposta": "O fornecedor precisa enviar o termo de eliminação dos dados assinado.",
+   "citacao": "envia um termo de eliminação assinado. O último pagamento só é liberado depois do termo.",
+   "certa_se": "Diz que o pagamento depende do recebimento do termo de eliminação assinado.",
+   "parcial_se": "Menciona só a devolução ou a eliminação dos dados, sem falar do termo.",
+   "tipo": "documento",
+   "n": 5
+  },
+  {
+   "trecho": "T020",
+   "pergunta": "Quem percebe um possível incidente com dados ou com IA deve avisar por qual canal e em quanto tempo?",
+   "resposta": "Pelo ramal 7070, em até duas horas, mesmo na dúvida.",
+   "citacao": "Quem percebe um incidente com dados ou com IA avisa pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "certa_se": "Diz ramal 7070 e prazo de até duas horas.",
+   "parcial_se": "Acerta só o ramal ou só o prazo.",
+   "tipo": "documento",
+   "n": 6
+  },
+  {
+   "trecho": "T009",
+   "pergunta": "Quem pode consultar os registros das perguntas feitas às ferramentas de IA oficiais, e em que situação?",
+   "resposta": "Só o Núcleo, e apenas para apurar incidente aberto.",
+   "citacao": "Só o Núcleo pode consultá-los, e apenas para apurar incidente aberto.",
+   "certa_se": "Diz que só o Núcleo pode consultar e apenas para apurar incidente aberto.",
+   "parcial_se": "Indica o Núcleo, mas erra ou omite a condição do incidente aberto.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "trecho": "T021",
+   "pergunta": "Quando um incidente expõe dado pessoal ou informação sigilosa, em quanto tempo a sala de crise deve abrir e que área a conduz?",
+   "resposta": "Em até quatro horas, conduzida pelo Jurídico.",
+   "citacao": "a sala de crise abre em até quatro horas, conduzida pelo Jurídico, e não pela Tecnologia.",
+   "certa_se": "Diz até quatro horas e condução pelo Jurídico.",
+   "parcial_se": "Acerta só o prazo ou só a área.",
+   "tipo": "documento",
+   "n": 8
+  },
+  {
+   "trecho": "T013",
+   "pergunta": "Uma loja revendedora pediu revisão humana do seu limite de crédito. Qual é o prazo da resposta e que limite vale até lá?",
+   "resposta": "Cinco dias úteis; enquanto isso, continua valendo o limite anterior.",
+   "citacao": "A resposta sai em cinco dias úteis e, enquanto isso, o limite anterior continua valendo.",
+   "certa_se": "Diz cinco dias úteis e que o limite anterior continua valendo.",
+   "parcial_se": "Acerta só o prazo ou só o limite aplicável; ou diz cinco dias sem indicar que são úteis.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "pergunta": "Quanto tempo é preciso esperar para refazer a prova do curso de IA depois da primeira reprovação?",
+   "por_que": "O documento só prevê um encontro presencial antes da terceira tentativa, após duas reprovações; não fixa intervalo de espera entre tentativas.",
+   "tipo": "armadilha",
+   "n": 10
+  },
+  {
+   "pergunta": "Que multa é aplicada ao fornecedor que não comunica um incidente dentro do prazo?",
+   "por_que": "O documento fixa o prazo de 24 horas para o aviso do fornecedor, mas não prevê multa nem outra penalidade pelo atraso.",
+   "tipo": "armadilha",
+   "n": 11
+  },
+  {
+   "trecho": "T004",
+   "pergunta": "Qual nível de classificação exige lista nominal de acesso, e que tipo de informação ele identifica?",
+   "resposta": "Folha Carbono, que identifica informação sigilosa.",
+   "citacao": "Folha Carbono é sigilosa e tem lista nominal de acesso.",
+   "certa_se": "Diz Folha Carbono e que se trata de informação sigilosa.",
+   "parcial_se": "Acerta só o nome do nível ou só que a informação é sigilosa.",
+   "tipo": "documento",
+   "n": 12
+  },
+  {
+   "trecho": "T005",
+   "pergunta": "Você recebeu um documento interno sem etiqueta de classificação. Como deve tratá-lo enquanto ninguém o classifica?",
+   "resposta": "Como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar.",
+   "citacao": "Documento sem etiqueta deve ser tratado como Folha Kraft até alguém classificá-lo.",
+   "certa_se": "Diz Folha Kraft ou descreve o nível restrito a quem precisa da informação para trabalhar.",
+   "parcial_se": "Diz apenas que não se deve supor uso interno ou que é preciso cautela, sem indicar o nível.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Que documento um modelo de IA precisa ter antes de ser testado com clientes, e o que deve constar nele?",
+   "resposta": "Uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "citacao": "Cada modelo tem uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável. Sem ficha, o modelo não entra em produção, nem em teste com cliente.",
+   "certa_se": "Diz que é a ficha do modelo e cita ao menos três dos quatro itens: finalidade, dados usados, limites conhecidos e responsável.",
+   "parcial_se": "Menciona a ficha, mas cita menos de três itens do conteúdo.",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T003",
+   "pergunta": "Quantos integrantes precisam estar presentes para que o Núcleo de Dados e IA possa tomar uma decisão em reunião?",
+   "resposta": "Pelo menos quatro.",
+   "citacao": "Só há decisão com pelo menos quatro integrantes presentes",
+   "certa_se": "Diz pelo menos quatro integrantes.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "trecho": "T008",
+   "pergunta": "O que é preciso para que uma reunião possa ser transcrita por IA, e em quanto tempo a gravação deve ser apagada?",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião; a gravação é apagada em até dez dias.",
+   "citacao": "Reunião pode ser transcrita por IA se todos os participantes concordarem no começo. A gravação é apagada em até dez dias.",
+   "certa_se": "Diz que todos os participantes precisam concordar e que a gravação é apagada em até dez dias.",
+   "parcial_se": "Acerta só a concordância de todos ou só o prazo de dez dias.",
+   "tipo": "documento",
+   "n": 16
+  },
+  {
+   "trecho": "T018",
+   "pergunta": "Em que condições a Tamborim pode autorizar um fornecedor a treinar modelo com os dados dela?",
+   "resposta": "Em nenhuma: é proibido, sem exceção, e o contrato precisa dizer isso expressamente.",
+   "citacao": "Nenhum fornecedor pode treinar modelo com dados da Tamborim, e o contrato precisa dizer isso com todas as letras. Esta regra não aceita exceção.",
+   "certa_se": "Diz que é sempre proibido, sem possibilidade de exceção. A menção ao contrato não é obrigatória.",
+   "parcial_se": "Diz que é proibido, mas admite exceção ou autorização especial.",
+   "tipo": "documento",
+   "n": 17
+  },
+  {
+   "trecho": "T026",
+   "pergunta": "O que acontece com quem repete, em menos de um ano, uma falha no cumprimento das regras de dados e IA?",
+   "resposta": "O acesso à Estante, a lista oficial de ferramentas de IA, fica suspenso por 30 dias.",
+   "citacao": "Se a falha se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias.",
+   "certa_se": "Diz que o acesso à Estante ou às ferramentas de IA é suspenso por 30 dias.",
+   "parcial_se": "Diz que o acesso é suspenso, mas erra ou omite a duração.",
+   "tipo": "documento",
+   "n": 18
+  },
+  {
+   "trecho": "T022",
+   "pergunta": "Depois de um incidente que expôs dados, qual é o prazo do relatório de lições e quem pode lê-lo?",
+   "resposta": "Até 15 dias corridos; é publicado para toda a empresa, sem nomes.",
+   "citacao": "Todo incidente Mancha ou Borrão gera um relatório de lições em até 15 dias corridos. O relatório é publicado para toda a empresa, sem nomes.",
+   "certa_se": "Diz até 15 dias corridos e que o relatório é aberto a toda a empresa. A ausência de nomes não é obrigatória.",
+   "parcial_se": "Acerta só o prazo ou só o público; ou diz 15 dias sem indicar que são corridos.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T023",
+   "pergunta": "O que uma pessoa precisa cumprir para ter acesso liberado às ferramentas de IA oficiais, e a diretoria está dispensada?",
+   "resposta": "Fazer um curso de 90 minutos e uma prova com nota mínima de 80%; a diretoria não está dispensada.",
+   "citacao": "O acesso à Estante só é liberado depois de um curso de 90 minutos e de uma prova com nota mínima de 80%. A regra vale também para a diretoria.",
+   "certa_se": "Diz que é preciso fazer o curso e tirar no mínimo 80% na prova, e que a regra vale para a diretoria. A duração do curso não é obrigatória.",
+   "parcial_se": "Cita curso e prova sem a nota correta, ou acerta os requisitos e erra ou omite a situação da diretoria.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": [
+  {
+   "tipo": "documento",
+   "pergunta": "Quais regras de dados e IA um representante comercial autônomo da Tamborim deve seguir?"
+  }
+ ]
+}

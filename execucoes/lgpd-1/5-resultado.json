@@ -1,0 +1,49 @@
+{
+ "placar": {
+  "sem_material": {
+   "perguntas": 15,
+   "acerto": 1.0,
+   "certa": 15,
+   "parcial": 0,
+   "errada": 0,
+   "nao_soube": 0,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 0
+  },
+  "so_notas": {
+   "perguntas": 15,
+   "acerto": 1.0,
+   "certa": 15,
+   "parcial": 0,
+   "errada": 0,
+   "nao_soube": 0,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 0
+  },
+  "com_documento": {
+   "perguntas": 15,
+   "acerto": 1.0,
+   "certa": 15,
+   "parcial": 0,
+   "errada": 0,
+   "nao_soube": 0,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 0
+  }
+ },
+ "veredito": "dispensavel",
+ "frase": "A base é confiável, mas o modelo já sabia quase tudo sem ela.",
+ "ganho": 0.0,
+ "testes": {
+  "prova_valida": true,
+  "acerto": true,
+  "armadilhas": true,
+  "ganho": false
+ },
+ "notas": 63,
+ "notas_descartadas": 0,
+ "tamanho_das_notas": 0.497
+}

@@ -1,0 +1,239 @@
+{
+ "chave": {
+  "1": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "5": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "6": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "8": {
+   "A": "com_documento"
+  },
+  "9": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "12": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "13": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "14": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "16": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "17": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "18": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "20": {
+   "A": "so_notas",
+   "B": "com_documento"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Prazo de 24 meses está errado; extensão não informada."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Oito meses, mais oito, uma única vez."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Pagamento condicionado ao termo assinado; devolução em 20 dias não contradiz."
+  },
+  {
+   "n": 5,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Pagamento depende do termo de eliminação; informação extra não contradiz gabarito."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Ramal e prazo errados."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ramal 7070 e até duas horas."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Atribui consulta à gerência, não ao Núcleo."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas para incidente aberto."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Até quatro horas, conduzida pelo Jurídico."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cinco dias úteis e limite anterior mantido."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Prazo e limite errados."
+  },
+  {
+   "n": 12,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Identifica o nível Carbono e informação sigilosa."
+  },
+  {
+   "n": 12,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Folha Carbono, informação sigilosa."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Folha Kraft, restrito a quem precisa para trabalhar."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Indica Folha Creme em vez de Kraft."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ficha com os quatro itens."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Menciona a ficha, mas não cita o conteúdo."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Diz três integrantes; o correto é pelo menos quatro."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Pelo menos quatro integrantes."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Concordância correta, mas prazo de 60 dias errado."
+  },
+  {
+   "n": 16,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Concordância de todos e apagamento em até dez dias."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Proibido, sem exceção."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Sempre proibido, sem exceção."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Acesso à Estante suspenso por 30 dias."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Suspensão correta, mas duração errada (5 dias)."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Prazo errado e público não informado."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Até 15 dias corridos, publicado para toda a empresa."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Nota errada e diz que diretoria está dispensada."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Curso, nota mínima 80% e diretoria não dispensada."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "chave": {
+  "1": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "5": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "6": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "8": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "9": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "10": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "13": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "14": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "16": {
+   "A": "com_documento"
+  },
+  "17": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "18": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "20": {
+   "A": "so_notas",
+   "B": "com_documento"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Oito meses, mais oito a pedido, uma única vez."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz os dois prazos e a prorrogação única."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Termo assinado condiciona pagamento; devolução em 20 dias."
+  },
+  {
+   "n": 5,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Termo de eliminação condiciona pagamento e prazo de 20 dias."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ramal 7070, duas horas, mesmo na dúvida."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ramal 7070, duas horas, mesmo na dúvida."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas para apurar incidente aberto."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas para apurar incidente aberto."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Quatro horas e condução pelo Jurídico."
+  },
+  {
+   "n": 8,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Quatro horas e condução pelo Jurídico."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Não segue a política geral; aplica-se o Anexo R."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Não segue a política geral; assina o Anexo R."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Suspensão até reavaliação com queda acima de 4 pontos."
+  },
+  {
+   "n": 10,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Suspensão até reavaliação com queda acima de 4 pontos."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Quatro nomes na ordem correta."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Quatro nomes na ordem correta."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Trata como Kraft, restrito a quem precisa."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Trata como Folha Kraft."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Menciona a ficha, mas nenhum dos quatro itens."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ficha com os quatro itens."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Pelo menos quatro integrantes presentes."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Concordância de todos no começo e apagamento em dez dias."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Concordância de todos no começo e apagamento em dez dias."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "17 acertos e área interessada aplica."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Acerta a nota mínima, mas não diz quem aplica."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Conversa e curso; repetição suspende acesso por 30 dias."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Conversa e curso; repetição suspende acesso por 30 dias."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Acerta o prazo, mas não diz quem pode ler."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "15 dias corridos e publicado para toda a empresa."
+  }
+ ]
+}

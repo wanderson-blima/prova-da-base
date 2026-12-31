@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "pergunta": "Que empresas estão dispensadas de indicar um encarregado pelo tratamento de dados pessoais?",
+   "por_que": "O documento apenas define o encarregado e sua função de canal de comunicação; não trata de dispensa da indicação.",
+   "tipo": "armadilha",
+   "n": 1
+  },
+  {
+   "pergunta": "Com que frequência o controlador deve atualizar o relatório de impacto à proteção de dados pessoais?",
+   "por_que": "O documento define o relatório e diz quando pode ou deve ser solicitado, mas não prevê periodicidade de atualização.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Uma entidade privada com fins lucrativos, com sede no Brasil e dedicada à pesquisa científica, pode ser enquadrada como órgão de pesquisa para fins da LGPD? Por quê?",
+   "resposta": "Não, porque a pessoa jurídica de direito privado precisa ser sem fins lucrativos.",
+   "citacao": "pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País",
+   "certa_se": "Diz que não e aponta a exigência de ausência de fins lucrativos.",
+   "parcial_se": "Diz que não, sem justificar ou com justificativa diferente da finalidade lucrativa.",
+   "tipo": "documento",
+   "n": 3
+  },
+  {
+   "trecho": "T051",
+   "pergunta": "Ao informar sobre o tratamento de dados de crianças, a quem a linguagem e o conteúdo devem ser adequados, e quando se deve recorrer a recursos audiovisuais?",
+   "resposta": "Devem dar a informação necessária aos pais ou ao responsável legal e ser adequados ao entendimento da criança; recursos audiovisuais são usados quando adequado.",
+   "citacao": "com uso de recursos audiovisuais quando adequado, de forma a proporcionar a informação necessária aos pais ou ao responsável legal e adequada ao entendimento da criança",
+   "certa_se": "Menciona os pais ou responsável legal, o entendimento da criança e o uso de recursos audiovisuais quando adequado.",
+   "parcial_se": "Menciona só um ou dois desses três elementos.",
+   "tipo": "documento",
+   "n": 4
+  },
+  {
+   "pergunta": "Por quantos anos o controlador deve guardar o registro do consentimento depois que o tratamento termina?",
+   "por_que": "O documento atribui ao controlador o ônus de provar o consentimento e lista finalidades de conservação de dados, mas não fixa prazo de guarda desse registro.",
+   "tipo": "armadilha",
+   "n": 5
+  },
+  {
+   "trecho": "T009",
+   "pergunta": "Nos tratamentos feitos exclusivamente para segurança pública, defesa nacional, segurança do Estado ou investigação penal, que documento a autoridade nacional deve solicitar aos responsáveis?",
+   "resposta": "Relatórios de impacto à proteção de dados pessoais.",
+   "citacao": "deverá solicitar aos responsáveis relatórios de impacto à proteção de dados pessoais",
+   "certa_se": "Indica o relatório de impacto à proteção de dados pessoais.",
+   "parcial_se": "Fala em relatório sobre riscos do tratamento, sem identificar o relatório de impacto.",
+   "tipo": "documento",
+   "n": 6
+  },
+  {
+   "trecho": "T049",
+   "pergunta": "Um aplicativo de jogo para crianças pode exigir quais informações pessoais como condição para que elas participem?",
+   "resposta": "Somente as estritamente necessárias à atividade.",
+   "citacao": "não deverão condicionar a participação dos titulares de que trata o § 1º deste artigo em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade",
+   "certa_se": "Diz que só podem ser exigidas as informações estritamente necessárias à atividade.",
+   "parcial_se": "Diz que há limite à exigência de dados, sem apontar o critério da necessidade para a atividade.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "pergunta": "Qual é o prazo do controlador para concluir a revisão de uma decisão automatizada contestada pelo titular?",
+   "por_que": "O documento garante o direito de solicitar a revisão e de obter informações sobre os critérios, mas não fixa prazo para concluir a revisão; o prazo de 15 dias vale para a declaração completa de confirmação ou acesso aos dados.",
+   "tipo": "armadilha",
+   "n": 8
+  },
+  {
+   "trecho": "T001",
+   "pergunta": "A LGPD alcança o tratamento de dados feito fora dos meios digitais, como em fichas de papel? E o feito por pessoa natural, ou só o de empresas e órgãos públicos?",
+   "resposta": "Alcança ambos: a lei trata do tratamento de dados pessoais inclusive, e não apenas, nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado.",
+   "citacao": "dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado",
+   "certa_se": "Diz que a lei não se restringe aos meios digitais e que também alcança tratamento por pessoa natural.",
+   "parcial_se": "Acerta só um dos dois pontos: meios não digitais ou pessoa natural.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T032",
+   "pergunta": "Que limite existe sobre quais dados pessoais podem ser tratados quando a base usada é o legítimo interesse do controlador?",
+   "resposta": "Somente os dados estritamente necessários para a finalidade pretendida.",
+   "citacao": "somente os dados pessoais estritamente necessários para a finalidade pretendida poderão ser tratados",
+   "certa_se": "Diz que só podem ser tratados os dados estritamente necessários para a finalidade pretendida.",
+   "parcial_se": "Diz que os dados devem ser limitados ou não excessivos, sem relacioná-los à necessidade para a finalidade.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "trecho": "T025",
+   "pergunta": "Um titular revoga o consentimento, mas não pede a eliminação dos dados. O que acontece com os tratamentos já realizados com base nesse consentimento?",
+   "resposta": "Continuam válidos (ratificados), enquanto não houver requerimento de eliminação.",
+   "citacao": "ratificados os tratamentos realizados sob amparo do consentimento anteriormente manifestado enquanto não houver requerimento de eliminação",
+   "certa_se": "Diz que os tratamentos anteriores à revogação permanecem válidos ou ratificados.",
+   "parcial_se": "Diz que a revogação só afeta o futuro, sem afirmar claramente a validade dos tratamentos anteriores.",
+   "tipo": "documento",
+   "n": 11
+  },
+  {
+   "trecho": "T039",
+   "pergunta": "Uma operadora de plano de saúde privado quer usar dados de saúde de candidatos para avaliar o risco antes de contratar. Isso é permitido? E para decidir a exclusão de beneficiários?",
+   "resposta": "Não é permitido em nenhum dos dois casos: é vedado tratar dados de saúde para seleção de riscos na contratação de qualquer modalidade e na contratação e exclusão de beneficiários.",
+   "citacao": "É vedado às operadoras de planos privados de assistência à saúde o tratamento de dados de saúde para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e exclusão de beneficiários.",
+   "certa_se": "Diz que é proibido tanto na contratação quanto na exclusão de beneficiários.",
+   "parcial_se": "Reconhece a proibição em apenas uma das duas situações.",
+   "tipo": "documento",
+   "n": 12
+  },
+  {
+   "trecho": "T028",
+   "pergunta": "Qual é a consequência para o consentimento quando as informações dadas ao titular eram enganosas ou não foram apresentadas antes, com transparência e clareza?",
+   "resposta": "O consentimento é considerado nulo.",
+   "citacao": "esse será considerado nulo caso as informações fornecidas ao titular tenham conteúdo enganoso ou abusivo ou não tenham sido apresentadas previamente com transparência, de forma clara e inequívoca",
+   "certa_se": "Diz que o consentimento é nulo.",
+   "parcial_se": "Diz que o consentimento é irregular ou pode ser contestado, sem afirmar a nulidade.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T018",
+   "pergunta": "Uma empresa quer tratar dados pessoais comuns alegando interesse legítimo próprio ou de terceiro, sem pedir consentimento. Em que situação esse fundamento deixa de valer?",
+   "resposta": "Quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais.",
+   "citacao": "exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais",
+   "certa_se": "Diz que o fundamento cai quando prevalecem os direitos e liberdades fundamentais do titular.",
+   "parcial_se": "Fala apenas em prejuízo ou conflito com o titular, sem mencionar a prevalência de seus direitos ou liberdades fundamentais.",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T031",
+   "pergunta": "Ao invocar legítimo interesse, o controlador pode se apoiar em finalidades hipotéticas ou abstratas? A partir de que a finalidade legítima deve ser avaliada?",
+   "resposta": "Não. As finalidades legítimas devem ser consideradas a partir de situações concretas.",
+   "citacao": "somente poderá fundamentar tratamento de dados pessoais para finalidades legítimas, consideradas a partir de situações concretas",
+   "certa_se": "Diz que não pode e que a avaliação parte de situações concretas.",
+   "parcial_se": "Diz apenas que não pode ou que a finalidade deve ser legítima, sem mencionar situações concretas.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "pergunta": "Em quantos dias úteis o controlador deve comunicar à autoridade nacional um vazamento de dados que possa causar dano relevante aos titulares?",
+   "por_que": "O documento só traz os princípios de segurança e prevenção; não prevê comunicação de incidentes nem prazo para isso.",
+   "tipo": "armadilha",
+   "n": 16
+  },
+  {
+   "trecho": "T029",
+   "pergunta": "Uma empresa coletou dados com consentimento e agora quer usá-los para uma finalidade incompatível com a que foi autorizada. O que ela deve fazer em relação ao titular, em que momento, e o que ele pode fazer se discordar?",
+   "resposta": "Deve informar o titular previamente sobre a mudança de finalidade; se discordar, ele pode revogar o consentimento.",
+   "citacao": "o controlador deverá informar previamente o titular sobre as mudanças de finalidade, podendo o titular revogar o consentimento, caso discorde das alterações",
+   "certa_se": "Diz que o titular deve ser informado antes da mudança e que pode revogar o consentimento.",
+   "parcial_se": "Traz só o dever de informar previamente ou só a possibilidade de revogação, ou menciona o aviso sem dizer que é prévio.",
+   "tipo": "documento",
+   "n": 17
+  },
+  {
+   "trecho": "T007",
+   "pergunta": "A LGPD prevê que o tratamento de dados para fins exclusivos de segurança pública ou investigação penal seja regido por outra norma. Que tipo de norma é essa e como devem ser as medidas nela previstas?",
+   "resposta": "Legislação específica, com medidas proporcionais e estritamente necessárias ao atendimento do interesse público.",
+   "citacao": "será regido por legislação específica, que deverá prever medidas proporcionais e estritamente necessárias ao atendimento do interesse público",
+   "certa_se": "Menciona legislação específica e medidas proporcionais e estritamente necessárias ao interesse público.",
+   "parcial_se": "Menciona só a legislação específica ou só as características das medidas.",
+   "tipo": "documento",
+   "n": 18
+  },
+  {
+   "trecho": "T002",
+   "pergunta": "Uma prefeitura alega que as normas gerais da LGPD só obrigam a União. Ela está certa? Que entes devem observá-las?",
+   "resposta": "Não está certa. Devem observá-las a União, os Estados, o Distrito Federal e os Municípios.",
+   "citacao": "são de interesse nacional e devem ser observadas pela União, Estados, Distrito Federal e Municípios",
+   "certa_se": "Diz que a prefeitura está errada e que as normas valem para União, Estados, Distrito Federal e Municípios, ou para todos os entes da federação.",
+   "parcial_se": "Diz que a prefeitura está obrigada, sem indicar os demais entes.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T059",
+   "pergunta": "Ao atender a um pedido de portabilidade, que dados do titular o controlador não precisa incluir?",
+   "resposta": "Os dados que já tenham sido anonimizados pelo controlador.",
+   "citacao": "não inclui dados que já tenham sido anonimizados pelo controlador",
+   "certa_se": "Indica os dados já anonimizados pelo controlador.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}

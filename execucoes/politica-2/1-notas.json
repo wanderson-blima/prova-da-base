@@ -1,0 +1,141 @@
+{
+ "notas": [
+  {
+   "texto": "Política de Dados e IA da Tamborim: não vale para representantes autônomos (Anexo R).",
+   "trecho": "T001",
+   "citacao": "Representantes comerciais autônomos não seguem este texto: eles assinam o Anexo R"
+  },
+  {
+   "texto": "Níveis: Folha Branca, pública; Creme, interna; Kraft, restrita a quem precisa; Carbono, sigilosa, lista nominal.",
+   "trecho": "T004",
+   "citacao": "Folha Kraft é restrita a quem precisa dela para trabalhar. Folha Carbono é sigilosa e tem lista nominal de acesso."
+  },
+  {
+   "texto": "Documento sem etiqueta = Kraft. A área criadora classifica em 3 dias úteis; se forem duas, vale o nível mais alto.",
+   "trecho": "T005",
+   "citacao": "Documento sem etiqueta deve ser tratado como Folha Kraft até alguém classificá-lo."
+  },
+  {
+   "texto": "Qualquer um sobe o nível de documento; baixar exige Núcleo + gerência da área criadora. Receita de tinta, fórmula de cola e lista de preços de custo: sempre Carbono.",
+   "trecho": "T006",
+   "citacao": "Para baixar o nível, é preciso autorização do Núcleo e o aceite da gerência da área que criou o documento."
+  },
+  {
+   "texto": "IA: só ferramentas da Estante (lista oficial). Branca/Creme em qualquer uma; Kraft só com selo verde; Carbono em nenhuma, nem anonimizada, sem exceção.",
+   "trecho": "T007",
+   "citacao": "Folha Kraft só pode entrar nas ferramentas com selo verde. Folha Carbono não entra em ferramenta de IA nenhuma, nem anonimizada."
+  },
+  {
+   "texto": "Conta pessoal de IA para trabalho: proibida, até com Folha Branca.",
+   "trecho": "T008",
+   "citacao": "O uso de conta pessoal em ferramenta de IA para trabalho é proibido em todos os níveis"
+  },
+  {
+   "texto": "Transcrever reunião por IA: todos concordam no começo; gravação apagada em até 10 dias; resumo pode ficar, no nível do assunto.",
+   "trecho": "T008",
+   "citacao": "Reunião pode ser transcrita por IA se todos os participantes concordarem no começo. A gravação é apagada em até dez dias."
+  },
+  {
+   "texto": "Perguntas à IA ficam registradas 120 dias; só o Núcleo consulta, para incidente aberto; gerência não.",
+   "trecho": "T009",
+   "citacao": "Só o Núcleo pode consultá-los, e apenas para apurar incidente aberto."
+  },
+  {
+   "texto": "Texto de IA para cliente: uma pessoa revisa e assina com o próprio nome. Se tratar de preço, prazo de entrega ou contrato: 2 pessoas de áreas diferentes, uma do Comercial.",
+   "trecho": "T010",
+   "citacao": "a revisão é de duas pessoas de áreas diferentes, e uma delas precisa ser do Comercial"
+  },
+  {
+   "texto": "Código de IA: revisão normal e marca \"feito-com-ia\", senão é devolvido. Imagem de IA: nunca pessoa real; em embalagem, \"imagem gerada por IA\" no verso, mínimo 6 pontos.",
+   "trecho": "T011",
+   "citacao": "Imagem gerada por IA não pode retratar pessoa real."
+  },
+  {
+   "texto": "Contratação, demissão, promoção e punição: IA só recomenda; guardar a recomendação mesmo se não seguida.",
+   "trecho": "T012",
+   "citacao": "A IA pode recomendar, mas não pode decidir, em contratação, demissão, promoção e punição."
+  },
+  {
+   "texto": "Crédito de revendedora: aprovação automática até R$ 4.000; acima, analista; recusa nunca automática.",
+   "trecho": "T012",
+   "citacao": "O limite de crédito de lojas revendedoras pode ser aprovado automaticamente até R$ 4.000."
+  },
+  {
+   "texto": "Revendedora pode pedir revisão humana do crédito: 5 dias úteis; limite anterior vale até lá.",
+   "trecho": "T013",
+   "citacao": "A resposta sai em cinco dias úteis e, enquanto isso, o limite anterior continua valendo."
+  },
+  {
+   "texto": "Modelo: medição mensal; perda de mais de 4 pontos percentuais de acerto suspende até o Núcleo avaliar.",
+   "trecho": "T013",
+   "citacao": "O modelo que perder mais de 4 pontos percentuais de acerto em relação à medição de aprovação é suspenso"
+  },
+  {
+   "texto": "Modelo sem ficha não vai a produção nem a teste com cliente.",
+   "trecho": "T014",
+   "citacao": "Sem ficha, o modelo não entra em produção, nem em teste com cliente."
+  },
+  {
+   "texto": "Pedido de titular (dados@tamborim.example): resposta em 7 dias corridos; recusa traz motivo e quem decidiu.",
+   "trecho": "T015",
+   "citacao": "são respondidos em até 7 dias corridos"
+  },
+  {
+   "texto": "Currículo de não contratado: apagado após 8 meses; +8 a pedido, uma vez. Cliente sem compra há 30 meses: anonimizado, exceto notas fiscais.",
+   "trecho": "T016",
+   "citacao": "O cadastro de cliente sem compra há 30 meses é anonimizado. Notas fiscais não entram nessa regra"
+  },
+  {
+   "texto": "Clube do Caderno: menor de 14 cadastrado só pelo responsável. Saúde de empregado: só Medicina do Trabalho; nunca em IA ou estatística.",
+   "trecho": "T017",
+   "citacao": "o cadastro de menores de 14 anos é feito somente pelo responsável"
+  },
+  {
+   "texto": "Fornecedor que toca dados: questionário de 22 perguntas, mínimo 17 acertos. Proibido treinar modelo com dados da Tamborim, sem exceção; consta no contrato.",
+   "trecho": "T018",
+   "citacao": "Nenhum fornecedor pode treinar modelo com dados da Tamborim, e o contrato precisa dizer isso com todas as letras."
+  },
+  {
+   "texto": "Fornecedor avisa incidente em 24 h; no fim, devolve dados em 20 dias; último pagamento só após termo de eliminação.",
+   "trecho": "T019",
+   "citacao": "o fornecedor devolve os dados em 20 dias e envia um termo de eliminação assinado"
+  },
+  {
+   "texto": "Incidente: avisar ramal 7070 em até 2 h, mesmo na dúvida. Pingo: sem exposição; Mancha: dado interno; Borrão: dado pessoal ou Carbono.",
+   "trecho": "T020",
+   "citacao": "avisa pelo ramal 7070 em até duas horas, mesmo na dúvida"
+  },
+  {
+   "texto": "Borrão: diretoria no mesmo dia; sala de crise em 4 h, com o Jurídico. Mancha/Borrão: relatório em 15 dias corridos.",
+   "trecho": "T021",
+   "citacao": "a diretoria é avisada no mesmo dia e a sala de crise abre em até quatro horas, conduzida pelo Jurídico"
+  },
+  {
+   "texto": "Quem avisa incidente no prazo e de boa-fé não é punido, mesmo se o causou; quem esconde responde.",
+   "trecho": "T021",
+   "citacao": "Quem avisa no prazo e de boa-fé não é punido, mesmo que tenha causado o incidente."
+  },
+  {
+   "texto": "Acesso à Estante: curso de 90 min e prova com 80%, até diretoria; vale 12 meses.",
+   "trecho": "T023",
+   "citacao": "só é liberado depois de um curso de 90 minutos e de uma prova com nota mínima de 80%"
+  },
+  {
+   "texto": "Estagiário, primeiros 60 dias: IA só com Branca ou Creme, mesmo com selo verde.",
+   "trecho": "T024",
+   "citacao": "Nos primeiros 60 dias, estagiários só usam ferramentas de IA com informação Folha Branca ou Folha Creme"
+  },
+  {
+   "texto": "Exceção: formulário Folha Avulsa, 3 votos do Núcleo, até 45 dias, renovável uma vez.",
+   "trecho": "T025",
+   "citacao": "A exceção dura no máximo 45 dias e pode ser renovada uma vez."
+  },
+  {
+   "texto": "1ª falha sem dano: conversa e refazer curso; repetida em 12 meses: Estante suspensa 30 dias.",
+   "trecho": "T026",
+   "citacao": "Se a falha se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias."
+  }
+ ],
+ "descartadas": 1,
+ "tamanho": 0.412
+}

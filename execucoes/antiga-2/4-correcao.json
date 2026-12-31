@@ -1,0 +1,232 @@
+{
+ "chave": {
+  "1": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "3": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "4": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "5": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "8": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "9": {
+   "A": "com_documento"
+  },
+  "10": {
+   "A": "com_documento"
+  },
+  "11": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "13": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "14": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "15": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "16": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "19": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "20": {
+   "A": "com_documento",
+   "B": "so_notas"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega e afirma que recusa nunca é automática, qualquer que seja o valor."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Nega corretamente, mas justifica com limite errado de R$ 1.500."
+  },
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Prazo errado (15 dias); conteúdo da recusa correto."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Prazo de 7 dias corridos, motivo e quem decidiu."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ramal 7070, até duas horas, mesmo na dúvida."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Manda avisar, mas erra o ramal e o prazo."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "18 meses e antecipação por lei nova."
+  },
+  {
+   "n": 5,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Prazo errado e não informa o que antecipa a revisão."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita Núcleo e gerência da área criadora."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Autorização do Núcleo e aceite da gerência criadora."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Selo verde; prazo de estagiário (15 dias) não verificável pelo gabarito."
+  },
+  {
+   "n": 8,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Selo verde; prazo de estagiário (60 dias) não verificável pelo gabarito."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Encontro presencial com o Núcleo."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só primeiro nome e cidade."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Indica Folha Creme em vez de Folha Kraft."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Folha Kraft, restrito, até ser classificado."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Termo de eliminação assinado; prazo de 20 dias não verificável pelo gabarito."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Termo de eliminação; prazo de 90 dias não verificável pelo gabarito."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Concordância de todos no começo e apagamento em até dez dias."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Concordância correta, mas prazo errado (60 dias)."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ficha com os quatro itens."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Menciona a ficha, mas não cita nenhum dos itens."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Prazo e limite durante a espera errados."
+  },
+  {
+   "n": 16,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cinco dias úteis e limite anterior mantido."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas para apurar incidente aberto."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "errada",
+   "motivo": "Atribui consulta à gerência e não informa a situação."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Acesso à Estante suspenso por 30 dias."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Indica suspensão, mas erra a duração (5 dias)."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3256,
+  "saida": 102,
+  "custo": 0.01506,
+  "segundos": 2.5
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3255,
+  "saida": 102,
+  "custo": 0.01506,
+  "segundos": 2.5
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3250,
+  "saida": 102,
+  "custo": 0.01504,
+  "segundos": 2.6
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3261,
+  "saida": 160,
+  "custo": 0.01624,
+  "segundos": 2.8
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3257,
+  "saida": 184,
+  "custo": 0.01671,
+  "segundos": 3.0
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3266,
+  "saida": 161,
+  "custo": 0.01628,
+  "segundos": 2.8
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3269,
+  "saida": 175,
+  "custo": 0.01658,
+  "segundos": 2.8
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3235,
+  "saida": 187,
+  "custo": 0.01668,
+  "segundos": 3.1
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3250,
+  "saida": 184,
+  "custo": 0.01668,
+  "segundos": 3.3
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3252,
+  "saida": 137,
+  "custo": 0.01575,
+  "segundos": 2.6
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3266,
+  "saida": 187,
+  "custo": 0.0168,
+  "segundos": 3.2
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3253,
+  "saida": 168,
+  "custo": 0.01637,
+  "segundos": 2.8
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3259,
+  "saida": 183,
+  "custo": 0.0167,
+  "segundos": 3.0
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3268,
+  "saida": 150,
+  "custo": 0.01607,
+  "segundos": 2.7
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3266,
+  "saida": 102,
+  "custo": 0.0151,
+  "segundos": 2.3
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3246,
+  "saida": 102,
+  "custo": 0.01502,
+  "segundos": 2.6
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3266,
+  "saida": 173,
+  "custo": 0.01652,
+  "segundos": 2.9
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3274,
+  "saida": 131,
+  "custo": 0.01572,
+  "segundos": 2.8
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3259,
+  "saida": 102,
+  "custo": 0.01508,
+  "segundos": 2.4
+ },
+ {
+  "etapa": "conversar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 3261,
+  "saida": 180,
+  "custo": 0.01664,
+  "segundos": 3.2
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "etapa": "estudar",
+  "modelo": "claude-opus-5-6",
+  "entrada": 15211,
+  "saida": 8057,
+  "custo": 0.22198,
+  "segundos": 54.8
+ },
+ {
+  "etapa": "criar_prova",
+  "modelo": "claude-opus-5-6",
+  "entrada": 5993,
+  "saida": 4995,
+  "custo": 0.12387,
+  "segundos": 34.0
+ },
+ {
+  "etapa": "conferir_prova",
+  "modelo": "claude-sonnet-5-6",
+  "entrada": 7000,
+  "saida": 1391,
+  "custo": 0.02791,
+  "segundos": 8.3
+ },
+ {
+  "etapa": "responder:sem_material",
+  "modelo": "claude-opus-5-6",
+  "entrada": 2718,
+  "saida": 534,
+  "custo": 0.02155,
+  "segundos": 5.1
+ },
+ {
+  "etapa": "responder:com_documento",
+  "modelo": "claude-opus-5-6",
+  "entrada": 6720,
+  "saida": 1194,
+  "custo": 0.05076,
+  "segundos": 8.9
+ },
+ {
+  "etapa": "responder:so_notas",
+  "modelo": "claude-opus-5-6",
+  "entrada": 4081,
+  "saida": 1596,
+  "custo": 0.04824,
+  "segundos": 13.0
+ },
+ {
+  "etapa": "corrigir",
+  "modelo": "claude-sonnet-5-6",
+  "entrada": 6276,
+  "saida": 2098,
+  "custo": 0.03353,
+  "segundos": 13.1
+ }
+]

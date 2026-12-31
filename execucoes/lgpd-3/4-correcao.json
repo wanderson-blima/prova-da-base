@@ -1,0 +1,351 @@
+{
+ "chave": {
+  "1": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "5": {
+   "A": "sem_material",
+   "B": "so_notas",
+   "C": "com_documento"
+  },
+  "6": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "7": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "8": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "9": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "10": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "13": {
+   "A": "sem_material",
+   "B": "so_notas",
+   "C": "com_documento"
+  },
+  "14": {
+   "A": "sem_material",
+   "B": "so_notas",
+   "C": "com_documento"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "16": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "17": {
+   "A": "com_documento",
+   "B": "so_notas",
+   "C": "sem_material"
+  },
+  "18": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "19": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "20": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega, inclui pessoas naturais e jurídicas, e qualquer meio."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Sujeitos corretos; meio digital incluído, mas não exclusivo."
+  },
+  {
+   "n": 1,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Sujeitos corretos e qualquer meio, inclusive digital."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Execução ou preliminares, titular parte, a pedido dele."
+  },
+  {
+   "n": 5,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Execução ou preliminares, titular parte, a pedido dele."
+  },
+  {
+   "n": 5,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Execução ou preliminares, titular parte, a pedido dele."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Seleção de riscos na contratação e exclusão de beneficiários."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Seleção de riscos na contratação e exclusão de beneficiários."
+  },
+  {
+   "n": 6,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Seleção de riscos na contratação e exclusão de beneficiários."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Mínimo necessário à finalidade, dados pertinentes, proporcionais, não excessivos."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Mínimo necessário à finalidade, dados pertinentes, proporcionais, não excessivos."
+  },
+  {
+   "n": 7,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Mínimo necessário à finalidade, dados pertinentes, proporcionais, não excessivos."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Não podem ser usados em prejuízo do titular."
+  },
+  {
+   "n": 8,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Não podem ser usados em prejuízo do titular."
+  },
+  {
+   "n": 8,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Não podem ser usados em prejuízo do titular."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Defesa em juízo individual ou coletiva."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Defesa em juízo individual ou coletiva."
+  },
+  {
+   "n": 9,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Defesa em juízo individual ou coletiva."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Um dos pais ou responsável; específico e em destaque."
+  },
+  {
+   "n": 10,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Um dos pais ou responsável; específico e em destaque."
+  },
+  {
+   "n": 10,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Um dos pais ou responsável; específico e em destaque."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Controlador, processos com riscos e medidas de mitigação."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Controlador, processos com riscos e medidas de mitigação."
+  },
+  {
+   "n": 13,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Controlador, processos com riscos e medidas de mitigação."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Meio eletrônico ou impresso, à escolha do titular."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Meio eletrônico ou impresso, à escolha do titular."
+  },
+  {
+   "n": 14,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Meio eletrônico ou impresso, à escolha do titular."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita identificação/autenticação de cadastro e a exceção dos direitos prevalecentes."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita identificação/autenticação de cadastro e a exceção dos direitos prevalecentes."
+  },
+  {
+   "n": 15,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Cita identificação/autenticação de cadastro e a exceção dos direitos prevalecentes."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Pessoa natural; liberdade, intimidade e privacidade."
+  },
+  {
+   "n": 16,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Pessoa natural; liberdade, intimidade e privacidade."
+  },
+  {
+   "n": 16,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Pessoa natural; liberdade, intimidade e privacidade."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Situações concretas e os dois exemplos."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Situações concretas e os dois exemplos."
+  },
+  {
+   "n": 17,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Situações concretas e os dois exemplos."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Duas situações, com uso único e sem armazenamento."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Duas situações, com uso único e sem armazenamento."
+  },
+  {
+   "n": 18,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Duas situações, com uso único e sem armazenamento."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Critérios, procedimentos e ressalva dos segredos comercial e industrial."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Critérios, procedimentos e ressalva dos segredos comercial e industrial."
+  },
+  {
+   "n": 19,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Critérios, procedimentos e ressalva dos segredos comercial e industrial."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Informar com destaque específico o teor; titular pode revogar."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Informar com destaque específico o teor; titular pode revogar."
+  },
+  {
+   "n": 20,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Informar com destaque e especificamente; titular pode revogar."
+  }
+ ]
+}

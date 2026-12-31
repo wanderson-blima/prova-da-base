@@ -1,0 +1,308 @@
+{
+ "sem_material": [
+  {
+   "n": 1,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 7,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 8,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 9,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 10,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 14,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 15,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 18,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 19,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 20,
+   "situacao": "nao_consta",
+   "resposta": ""
+  }
+ ],
+ "so_notas": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "O currículo é apagado após 8 meses. A pedido da pessoa, o prazo pode ser prorrogado uma única vez, por mais 8 meses."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "O fornecedor precisa entregar o termo de eliminação dos dados; só depois disso recebe o último pagamento. O prazo para devolver os dados é de 20 dias."
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "Deve avisar pelo ramal 7070 em até 2 horas, mesmo na dúvida. O aviso no prazo e de boa-fé não gera punição; esconder o incidente gera."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "Só o Núcleo de Dados e IA pode consultar o registro, e apenas para apurar um incidente aberto. A gerência não tem acesso."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "A sala de crise deve ser aberta em até 4 horas e é conduzida pelo Jurídico. Esse é o incidente de nível Borrão."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Não. A política geral vale para empregados, estagiários e prestadores; o representante comercial autônomo segue apenas o Anexo R."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "O modelo é suspenso até que o Núcleo o reavalie. Isso ocorre quando ele perde mais de 4 pontos percentuais de acerto em relação à medição de aprovação, em aferição feita todo mês."
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "Do mais aberto ao mais sigiloso: Folha Branca (pública), Creme (interna), Kraft (restrita a quem precisa) e Carbono (sigilosa, com lista nominal)."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Deve tratá-lo como Kraft, ou seja, restrito a quem precisa dele, até que a área criadora o classifique, o que ela deve fazer em 3 dias úteis."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "O modelo precisa ter uma ficha; sem ela, não entra em produção nem em teste com cliente. Não é possível confirmar aqui quais informações a ficha deve trazer."
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "É preciso que todos os participantes concordem no começo da reunião. A gravação tem de ser apagada em até 10 dias; o resumo pode ficar, com o nível de classificação do assunto."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "O fornecedor precisa de no mínimo 17 acertos em 22 perguntas antes da contratação. Não é possível confirmar aqui quem aplica o questionário."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Na primeira falha sem dano, há uma conversa e o empregado repete o curso. Se a falha se repetir em 12 meses, o acesso à Estante, a lista oficial de ferramentas de IA, é suspenso por 30 dias."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "O relatório deve ficar pronto em 15 dias corridos e não traz nomes. Não é possível confirmar aqui quem pode lê-lo."
+  }
+ ],
+ "com_documento": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "O currículo fica guardado por oito meses e depois é apagado. Se a pessoa pedir, pode ficar no banco de talentos por mais oito meses, uma única vez."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "O fornecedor precisa devolver os dados em 20 dias e enviar um termo de eliminação assinado. O último pagamento só é liberado depois desse termo."
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "Deve avisar pelo ramal 7070 em até duas horas, mesmo na dúvida. Fora do horário, o ramal desvia para o plantão da Tecnologia."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "Só o Núcleo de Dados e IA pode consultar os registros, e apenas para apurar incidente aberto. A gerência não tem acesso a eles."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "A sala de crise deve abrir em até quatro horas, conduzida pelo Jurídico, e não pela Tecnologia."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Não. Representantes comerciais autônomos não seguem a política geral: eles assinam o Anexo R, que tem regras próprias."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "O modelo é suspenso até nova avaliação do Núcleo quando perde mais de 4 pontos percentuais de acerto em relação à medição de aprovação. A medição é feita uma vez por mês."
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "Folha Branca (pública), Folha Creme (uso interno), Folha Kraft (restrita a quem precisa dela para trabalhar) e Folha Carbono (sigilosa, com lista nominal de acesso)."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Deve tratá-lo como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar, até alguém classificá-lo. Não vale supor que a falta de etiqueta significa uso interno."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "Precisa ter uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável."
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "Pelo menos quatro dos cinco integrantes precisam estar presentes."
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião. A gravação tem de ser apagada em até dez dias."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "A nota mínima é de 17 acertos em 22 perguntas. Quem aplica o questionário é a área interessada na contratação."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Na primeira falha sem dano, a consequência é uma conversa e a repetição do curso. Se a falha se repetir em 12 meses, o acesso à Estante, a lista oficial de ferramentas de IA, fica suspenso por 30 dias."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "O relatório deve ficar pronto em até 15 dias corridos. Ele é publicado para toda a empresa, sem nomes."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+execucoes/simulado-*/
+# a base em uso é de cada instalação
+*.sqlite
+# vídeos para as redes, pesados demais para o repositório
+videos/
+# o que cada um testa no próprio computador não vai para o repositório
+minhas-provas/

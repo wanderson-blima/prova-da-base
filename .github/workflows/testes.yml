@@ -1,0 +1,38 @@
+name: testes
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  testar:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+        python: ["3.10", "3.14"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r requirements.txt mcp
+      - run: python testar.py
+      # abre pelo mesmo atalho que a pessoa usa, com o modelo simulado, e espera a tela responder
+      - name: abrir pelo atalho
+        run: |
+          if [ "$RUNNER_OS" = Windows ]; then
+            cmd //c "iniciar.bat --via simulado --nao-abrir --porta 8799" > saida.txt 2>&1 &
+          else
+            sh iniciar.sh --via simulado --nao-abrir --porta 8799 > saida.txt 2>&1 &
+          fi
+          for i in $(seq 1 150); do
+            if curl -sf http://127.0.0.1:8799/api/estado > estado.json; then break; fi
+            sleep 1
+          done
+          cat saida.txt estado.json
+          curl -sf http://127.0.0.1:8799/ | grep -q "Prova da base"
+          test -f .venv/pronto.txt

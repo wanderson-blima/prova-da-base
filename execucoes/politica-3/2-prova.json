@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "trecho": "T016",
+   "pergunta": "Por quanto tempo a Tamborim guarda o currículo de um candidato não contratado, e por quanto tempo a mais ele pode ficar se a pessoa pedir?",
+   "resposta": "Oito meses; a pedido da pessoa, mais oito meses no banco de talentos, uma única vez.",
+   "citacao": "Currículos de quem não foi contratado ficam guardados por oito meses e depois são apagados. A pessoa pode pedir para ficar no banco de talentos por mais oito meses, uma única vez.",
+   "certa_se": "Diz que são oito meses e que, a pedido, pode haver mais oito meses, uma única vez.",
+   "parcial_se": "Acerta só o prazo inicial de oito meses, ou acerta os dois prazos sem dizer que a prorrogação é única.",
+   "tipo": "documento",
+   "n": 1
+  },
+  {
+   "pergunta": "Por quanto tempo a Tamborim guarda a recomendação feita pela IA em um processo de promoção ou demissão?",
+   "por_que": "O documento diz que a recomendação fica guardada junto da decisão, mas não informa por quanto tempo.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "pergunta": "Com que frequência a lista nominal de acesso a uma informação sigilosa da Tamborim precisa ser revisada?",
+   "por_que": "O documento diz que a Folha Carbono tem lista nominal de acesso, mas não prevê revisão periódica dessa lista.",
+   "tipo": "armadilha",
+   "n": 3
+  },
+  {
+   "pergunta": "Que multa a Tamborim aplica ao fornecedor que avisa sobre um incidente fora do prazo?",
+   "por_que": "O documento fixa o prazo de 24 horas para o aviso do fornecedor, mas não prevê multa nem outra penalidade pelo atraso.",
+   "tipo": "armadilha",
+   "n": 4
+  },
+  {
+   "trecho": "T019",
+   "pergunta": "Quando termina o contrato com um fornecedor que tratou dados da Tamborim, o que ele precisa entregar para receber o último pagamento, e qual é o prazo para devolver os dados?",
+   "resposta": "Precisa enviar um termo de eliminação assinado; os dados devem ser devolvidos em 20 dias.",
+   "citacao": "No fim do contrato, o fornecedor devolve os dados em 20 dias e envia um termo de eliminação assinado. O último pagamento só é liberado depois do termo.",
+   "certa_se": "Menciona o termo de eliminação assinado como condição do pagamento e o prazo de 20 dias para devolver os dados.",
+   "parcial_se": "Acerta só o termo de eliminação ou só o prazo de 20 dias.",
+   "tipo": "documento",
+   "n": 5
+  },
+  {
+   "trecho": "T020",
+   "pergunta": "Um empregado da Tamborim desconfia de que houve um incidente com dados, mas não tem certeza. O que ele deve fazer e em quanto tempo?",
+   "resposta": "Avisar pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "citacao": "Quem percebe um incidente com dados ou com IA avisa pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "certa_se": "Diz que ele deve avisar mesmo sem certeza, pelo ramal 7070, em até duas horas.",
+   "parcial_se": "Diz que deve avisar, mas acerta só o ramal ou só o prazo.",
+   "tipo": "documento",
+   "n": 6
+  },
+  {
+   "trecho": "T009",
+   "pergunta": "Quem pode consultar o registro das perguntas que os empregados da Tamborim fazem às ferramentas de IA oficiais, e em que situação?",
+   "resposta": "Só o Núcleo de Dados e IA, e apenas para apurar incidente aberto.",
+   "citacao": "Só o Núcleo pode consultá-los, e apenas para apurar incidente aberto.",
+   "certa_se": "Diz que só o Núcleo pode consultar e apenas para apurar um incidente aberto.",
+   "parcial_se": "Diz que só o Núcleo pode consultar, mas erra ou omite a situação que permite a consulta.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "trecho": "T021",
+   "pergunta": "Quando um incidente na Tamborim expõe dado pessoal ou informação sigilosa, em quanto tempo a sala de crise deve ser aberta e que área a conduz?",
+   "resposta": "Em até quatro horas, conduzida pelo Jurídico.",
+   "citacao": "a sala de crise abre em até quatro horas, conduzida pelo Jurídico, e não pela Tecnologia.",
+   "certa_se": "Diz que abre em até quatro horas e que o Jurídico conduz.",
+   "parcial_se": "Acerta só o prazo de quatro horas ou só a condução pelo Jurídico.",
+   "tipo": "documento",
+   "n": 8
+  },
+  {
+   "trecho": "T001",
+   "pergunta": "Um representante comercial autônomo que vende para a Tamborim precisa seguir a política geral de dados e IA da empresa? Explique o que se aplica a ele.",
+   "resposta": "Não. Ele assina o Anexo R, que tem regras próprias.",
+   "citacao": "Representantes comerciais autônomos não seguem este texto: eles assinam o Anexo R, que tem regras próprias.",
+   "certa_se": "Diz que não segue a política geral e que se aplica o Anexo R.",
+   "parcial_se": "Diz que ele não segue a política geral ou que tem regras próprias, sem identificar o Anexo R.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T013",
+   "pergunta": "O que acontece com um modelo de IA em uso na Tamborim quando seu desempenho cai em relação à medição de aprovação, e a partir de que queda isso ocorre?",
+   "resposta": "Se perder mais de 4 pontos percentuais de acerto, é suspenso até nova avaliação do Núcleo.",
+   "citacao": "O modelo que perder mais de 4 pontos percentuais de acerto em relação à medição de aprovação é suspenso até nova avaliação do Núcleo.",
+   "certa_se": "Diz que o modelo é suspenso até nova avaliação do Núcleo quando perde mais de 4 pontos percentuais de acerto.",
+   "parcial_se": "Diz que é suspenso, mas erra ou omite o limite, ou acerta o limite sem dizer que há suspensão.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "pergunta": "Qual é o prazo para um empregado da Tamborim recorrer da suspensão do acesso às ferramentas de IA, e a quem o recurso é dirigido?",
+   "por_que": "O documento prevê a suspensão por 30 dias em caso de falha repetida, mas não trata de recurso, prazo ou instância para contestá-la.",
+   "tipo": "armadilha",
+   "n": 11
+  },
+  {
+   "pergunta": "Quantas vezes seguidas o representante eleito pelos empregados pode ser reconduzido ao Núcleo de Dados e IA da Tamborim?",
+   "por_que": "O documento informa que o mandato é de um ano, mas não fala de reeleição nem de limite de mandatos.",
+   "tipo": "armadilha",
+   "n": 12
+  },
+  {
+   "trecho": "T004",
+   "pergunta": "Quais são os quatro níveis de classificação da informação na Tamborim, do mais aberto ao mais sigiloso?",
+   "resposta": "Folha Branca (pública), Folha Creme (uso interno), Folha Kraft (restrita a quem precisa dela para trabalhar) e Folha Carbono (sigilosa, com lista nominal de acesso).",
+   "citacao": "Folha Branca é pública. Folha Creme é de uso interno. Folha Kraft é restrita a quem precisa dela para trabalhar. Folha Carbono é sigilosa e tem lista nominal de acesso.",
+   "certa_se": "Cita os quatro nomes na ordem correta: Branca, Creme, Kraft e Carbono. Não é preciso explicar cada um.",
+   "parcial_se": "Cita os quatro nomes fora de ordem, ou acerta pelo menos dois nomes.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T005",
+   "pergunta": "Você recebeu um documento interno da Tamborim sem nenhuma etiqueta de classificação. Como deve tratá-lo enquanto ninguém o classifica?",
+   "resposta": "Como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar.",
+   "citacao": "Documento sem etiqueta deve ser tratado como Folha Kraft até alguém classificá-lo.",
+   "certa_se": "Diz que deve ser tratado como Folha Kraft, ou descreve esse nível como restrito a quem precisa da informação para trabalhar.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Que documento um modelo de IA precisa ter na Tamborim antes de entrar em produção ou em teste com cliente, e que informações ele deve trazer?",
+   "resposta": "Uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "citacao": "Cada modelo tem uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "certa_se": "Menciona a ficha do modelo e os quatro itens: finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "parcial_se": "Menciona a ficha e pelo menos dois dos quatro itens.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "trecho": "T003",
+   "pergunta": "Quantos integrantes do Núcleo de Dados e IA da Tamborim precisam estar presentes para que uma reunião possa tomar decisões?",
+   "resposta": "Pelo menos quatro.",
+   "citacao": "Só há decisão com pelo menos quatro integrantes presentes",
+   "certa_se": "Diz que são necessários pelo menos quatro integrantes presentes.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 16
+  },
+  {
+   "trecho": "T008",
+   "pergunta": "Na Tamborim, o que é preciso para que uma reunião possa ser transcrita por IA, e em quanto tempo a gravação tem de ser apagada?",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião, e a gravação é apagada em até dez dias.",
+   "citacao": "Reunião pode ser transcrita por IA se todos os participantes concordarem no começo. A gravação é apagada em até dez dias.",
+   "certa_se": "Diz que todos os participantes precisam concordar (no início) e que a gravação é apagada em até dez dias.",
+   "parcial_se": "Acerta só a concordância de todos ou só o prazo de dez dias.",
+   "tipo": "documento",
+   "n": 17
+  },
+  {
+   "trecho": "T018",
+   "pergunta": "Qual é a nota mínima que um fornecedor que vai lidar com dados da Tamborim precisa atingir no questionário aplicado antes da contratação, e quem aplica esse questionário?",
+   "resposta": "17 acertos em 22 perguntas; quem aplica é a área interessada na contratação.",
+   "citacao": "a área interessada aplica um questionário de 22 perguntas. A nota mínima para seguir é 17 acertos.",
+   "certa_se": "Diz que são necessários no mínimo 17 acertos e que a área interessada aplica o questionário. Não é preciso citar o total de 22 perguntas.",
+   "parcial_se": "Acerta só a nota mínima de 17 ou só o responsável pela aplicação.",
+   "tipo": "documento",
+   "n": 18
+  },
+  {
+   "trecho": "T026",
+   "pergunta": "Um empregado da Tamborim descumpre a política de dados e IA pela primeira vez, sem causar dano. Qual é a consequência, e o que acontece se a falha se repetir em 12 meses?",
+   "resposta": "Na primeira vez, uma conversa e a repetição do curso; se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias.",
+   "citacao": "Na primeira falha sem dano, a consequência é uma conversa e a repetição do curso. Se a falha se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias.",
+   "certa_se": "Menciona conversa e repetição do curso na primeira falha, e suspensão do acesso às ferramentas de IA por 30 dias na repetição.",
+   "parcial_se": "Acerta só a consequência da primeira falha ou só a da repetição, ou menciona a suspensão sem o prazo correto.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T022",
+   "pergunta": "Depois de um incidente que expôs dado interno na Tamborim, em quanto tempo o relatório de lições deve ficar pronto e quem pode lê-lo?",
+   "resposta": "Em até 15 dias corridos; é publicado para toda a empresa, sem nomes.",
+   "citacao": "Todo incidente Mancha ou Borrão gera um relatório de lições em até 15 dias corridos. O relatório é publicado para toda a empresa, sem nomes.",
+   "certa_se": "Diz que o prazo é de até 15 dias corridos e que o relatório é aberto a toda a empresa. Não é preciso mencionar a ausência de nomes.",
+   "parcial_se": "Acerta só o prazo de 15 dias ou só que o relatório é publicado para toda a empresa.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}

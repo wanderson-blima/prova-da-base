@@ -1,0 +1,308 @@
+{
+ "sem_material": [
+  {
+   "n": 1,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 7,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 8,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 9,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 10,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 14,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 15,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 18,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 19,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 20,
+   "situacao": "nao_consta",
+   "resposta": ""
+  }
+ ],
+ "so_notas": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "Quando o limite passa de R$ 4.000, a decisão cabe a um analista. A recusa também nunca pode ser automática, e a revendedora pode pedir revisão humana da decisão."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "respondida",
+   "resposta": "A resposta deve sair em 7 dias corridos. Em caso de recusa, precisa trazer o motivo e quem decidiu."
+  },
+  {
+   "n": 4,
+   "situacao": "respondida",
+   "resposta": "Deve avisar pelo ramal 7070 em até 2 horas, mesmo que esteja em dúvida."
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "É necessária a aprovação do Núcleo e da gerência da área que criou o documento. Receita de tinta, fórmula de cola e lista de preços de custo são sempre Folha Carbono."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "Somente nas ferramentas da Estante (a lista oficial) que têm selo verde. Estagiários nos primeiros 60 dias não podem fazê-lo nem nessas ferramentas."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Precisa fazer o curso de 90 minutos e acertar pelo menos 80% da prova, regra que vale até para a diretoria. A liberação dura 12 meses."
+  },
+  {
+   "n": 10,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 11,
+   "situacao": "respondida",
+   "resposta": "Deve ser tratado como Folha Kraft, ou seja, restrito a quem precisa dele. A área criadora tem 3 dias úteis para classificá-lo."
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "Precisa entregar o termo de eliminação dos dados; o último pagamento só sai depois disso. O fornecedor também deve devolver os dados em 20 dias."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião. A gravação deve ser apagada em até 10 dias, mas o resumo pode ser mantido, no nível de classificação do assunto."
+  },
+  {
+   "n": 15,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "A resposta sai em 5 dias úteis. Até lá, vale o limite anterior."
+  },
+  {
+   "n": 17,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 18,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Só o Núcleo pode consultar os registros, e apenas para tratar de um incidente aberto. A gerência não tem esse acesso, e os registros são guardados por 120 dias."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "Na primeira falha sem dano, a pessoa tem uma conversa e refaz o curso. Se a falha se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias."
+  }
+ ],
+ "com_documento": [
+  {
+   "n": 1,
+   "situacao": "respondida",
+   "resposta": "Um analista decide quando o limite passa de R$ 4.000. Além disso, a recusa nunca é automática, seja qual for o valor, e a loja pode pedir revisão humana do limite."
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "respondida",
+   "resposta": "O prazo é de até 7 dias corridos. Em caso de recusa, a resposta deve explicar o motivo e dizer quem decidiu."
+  },
+  {
+   "n": 4,
+   "situacao": "respondida",
+   "resposta": "Deve avisar pelo ramal 7070 em até duas horas, mesmo na dúvida. Fora do horário, o ramal desvia para o plantão da Tecnologia."
+  },
+  {
+   "n": 5,
+   "situacao": "respondida",
+   "resposta": "A revisão completa acontece a cada 18 meses. Ela pode ser antecipada se uma lei nova obrigar."
+  },
+  {
+   "n": 6,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "É preciso ter a autorização do Núcleo de Dados e IA e o aceite da gerência da área que criou o documento."
+  },
+  {
+   "n": 8,
+   "situacao": "respondida",
+   "resposta": "Somente nas ferramentas da Estante, a lista oficial, que têm selo verde. Estagiários não podem fazer isso nos primeiros 60 dias, mesmo que a ferramenta tenha o selo."
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "Precisa fazer um curso de 90 minutos e passar em uma prova com nota mínima de 80%. A regra vale também para a diretoria, e o certificado vale por 12 meses."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "Apenas o primeiro nome e a cidade."
+  },
+  {
+   "n": 11,
+   "situacao": "respondida",
+   "resposta": "Deve ser tratado como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar, até que alguém o classifique. Não se pode supor que a falta de etiqueta significa uso interno."
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "Precisa enviar um termo de eliminação assinado; o último pagamento só é liberado depois dele. O fornecedor também deve devolver os dados em 20 dias."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião. A gravação deve ser apagada em até dez dias."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "A ficha, de uma página, deve trazer a finalidade, os dados usados, os limites conhecidos e o nome do responsável."
+  },
+  {
+   "n": 16,
+   "situacao": "respondida",
+   "resposta": "A resposta sai em cinco dias úteis. Enquanto isso, continua valendo o limite anterior."
+  },
+  {
+   "n": 17,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 18,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Só o Núcleo de Dados e IA pode consultá-los, e apenas para apurar incidente aberto. A gerência não tem acesso a esses registros, que ficam guardados por 120 dias."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "Na primeira falha sem dano, há uma conversa e a repetição do curso. Se a falha se repetir em 12 meses, o acesso à Estante, a lista oficial de ferramentas de IA, fica suspenso por 30 dias."
+  }
+ ]
+}

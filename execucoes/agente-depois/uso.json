@@ -1,0 +1,34 @@
+[
+ {
+  "etapa": "responder:sem_material",
+  "modelo": "claude-opus-5-6",
+  "entrada": 2784,
+  "saida": 534,
+  "custo": 0.02182,
+  "segundos": 5.0
+ },
+ {
+  "etapa": "responder:com_documento",
+  "modelo": "claude-opus-5-6",
+  "entrada": 6782,
+  "saida": 1136,
+  "custo": 0.04985,
+  "segundos": 9.0
+ },
+ {
+  "etapa": "ler_respostas",
+  "modelo": "claude-sonnet-5-6",
+  "entrada": 4014,
+  "saida": 333,
+  "custo": 0.01136,
+  "segundos": 3.4
+ },
+ {
+  "etapa": "corrigir",
+  "modelo": "claude-sonnet-5-6",
+  "entrada": 6523,
+  "saida": 1760,
+  "custo": 0.03065,
+  "segundos": 11.0
+ }
+]

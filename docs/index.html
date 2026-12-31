@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova da base: a IA aprendeu o documento ou está inventando?</title>
+<meta name="description" content="Uma prova que fica entre o documento e os agentes que respondem com ele: a base nova só vai para uso depois de passar.">
+<meta name="theme-color" content="#0d0d0e">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://wanderson-blima.github.io/prova-da-base/">
+<meta property="og:title" content="A IA aprendeu o documento ou está inventando?">
+<meta property="og:description" content="Uma prova que fica entre o documento e os agentes: a base nova só vai para uso depois de passar.">
+<meta property="og:image" content="https://wanderson-blima.github.io/prova-da-base/cartao.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="base/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base/identidade.css">
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<header class="abertura grafite">
+  <picture><source media="(max-width: 40rem)" srcset="base/abertura-celular.jpg"><img src="base/abertura.jpg" alt="" width="1600" height="900"></picture>
+  <div class="largura">
+    <div class="assinatura"><span id="marca"></span>Wanderson Lima<a class="codigo" href="https://github.com/wanderson-blima/prova-da-base">Ver o código</a></div>
+    <h1>A IA aprendeu o documento ou está inventando?</h1>
+    <p>Criei uma prova que fica entre o documento e os agentes que respondem com ele. A base nova só vai para uso depois de passar, e o agente que já está no ar também é testado quando o documento muda.</p>
+    <div class="botoes"><a class="botao" href="conversar.html">Testar no chat</a><a class="botao segundo" href="assistir.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Assistir a uma prova</a></div>
+  </div>
+</header>
+<main>
+  <section class="portao grafite">
+    <div class="largura">
+      <h2>Onde a prova entra numa arquitetura</h2>
+      <p>Mandar um documento para uma IA e perguntar já é fácil. O difícil é saber se podemos confiar na resposta, e perceber quando a base ficou velha. Por isso a prova fica entre o documento e os agentes, e só o que passa vai para a base que eles consultam.</p>
+      <div class="momentos" id="momentos" role="group" aria-label="Momentos do caso"></div>
+      <p class="momento" id="momento" aria-live="polite"></p>
+      <div class="mapa" id="mapa">
+        <svg class="trilhos" aria-hidden="true"></svg>
+        <article><h3>Documento</h3><p>É a fonte, em PDF, Word ou texto. Quando a regra muda, chega uma versão nova.</p><div class="placa" id="p-documento"></div></article>
+        <article><h3>Prova</h3><p>É o portão. São 20 perguntas sobre o documento novo, e para passar precisa acertar 80%.</p><div class="placa" id="p-prova"></div></article>
+        <article><h3>Base</h3><p>É onde o conhecimento fica guardado, com todas as versões e só uma em uso.</p><div class="placa" id="p-base"></div></article>
+        <article><h3>Agente</h3><p>É quem consulta. Atende no WhatsApp, no Google Chat ou no portal, e lê sempre a versão em uso.</p><div class="placa" id="p-agente"></div></article>
+        <p class="volta" id="volta">o agente em uso também faz a prova</p>
+      </div>
+      <p class="nota">São duas provas reais, com as mesmas 20 perguntas e o mesmo agente. Entre uma e outra só trocamos a versão em uso na base.</p>
+    </div>
+  </section>
+
+  <div class="leitura branco">
+    <div class="largura">
+      <section>
+        <h2>Onde o conhecimento fica guardado</h2>
+        <p>Fica em um banco SQLite, que é um arquivo só, com uma tabela para as versões e outra para as notas. Cada nota leva junto a cópia do trecho que a sustenta e aponta para a prova que a liberou, então dá para sair de uma resposta do agente e chegar até a frase do documento. Em uma empresa, as mesmas duas tabelas cabem no banco que já existir.</p>
+        <div class="fio-da-nota" id="fio-da-nota">
+          <svg class="trilhos" aria-hidden="true"></svg>
+          <figure id="f-doc"><figcaption>No documento</figcaption><blockquote id="f-frase"></blockquote><small id="f-onde"></small></figure>
+          <figure id="f-nota"><figcaption>Tabela <code>notas</code></figcaption><dl id="f-campos"></dl></figure>
+          <figure id="f-versao"><figcaption>Tabela <code>versoes</code></figcaption><dl id="f-dados"></dl></figure>
+        </div>
+      </section>
+      <section>
+        <h2>Quem pode consultar</h2>
+        <p>A base tem três portas, e as três já vêm no projeto. Todas leem a versão em uso, então quando uma nova é liberada ninguém precisa mexer nos agentes.</p>
+        <div class="portas" id="portas">
+          <svg class="trilhos" aria-hidden="true"></svg>
+          <div class="em-uso" id="b-em-uso"></div>
+          <div class="porta"><h3>Atendimento</h3><p>WhatsApp, Google Chat, portal ou aplicativo mandam a pergunta por HTTP para o <code>agente.py</code>, que devolve a resposta e as notas que usou.</p></div>
+          <div class="porta"><h3>Outros agentes</h3><p>Claude, Copilot e outros agentes que falam MCP recebem as notas pelo <code>servidor_mcp.py</code>, e quem responde são eles.</p></div>
+          <div class="porta"><h3>Painel e auditoria</h3><p>Uma consulta SQL mostra o que está em uso, desde quando e com qual resultado na prova.</p></div>
+        </div>
+        <p class="nota">A ligação com cada canal, como o WhatsApp, fica por conta de quem instala. O que testei aqui foi o agente por HTTP e a leitura pelo MCP.</p>
+      </section>
+      <section>
+        <h2>Quando a prova roda</h2>
+        <p>Vale rodar quando o documento muda, quando trocamos o modelo do agente e de tempos em tempos. O comando termina com um número, e é por ele que o sistema da empresa sabe se segue ou se para.</p>
+        <pre class="grafite"><code># o documento mudou: estuda, faz a prova e só guarda se passar
+python rodar.py politica.docx --publicar
+
+# o agente que já está no ar faz a prova do documento
+python rodar.py politica.docx --agente http://127.0.0.1:8770/perguntar
+
+# 0: pode ir para uso    1: ficou de fora    2: a prova não terminou</code></pre>
+      </section>
+      <section>
+        <h2>Como a prova decide</h2>
+        <p>Dá para entender seguindo uma pergunta do começo ao fim. Esta caiu na primeira prova da política, e tudo o que aparece em cada etapa saiu dela.</p>
+        <ol class="passo-a-passo" id="passos">
+          <li data-quem="codigo"><div><h3>Divide</h3><p>Quebra o documento em trechos e sorteia quais vão cair.</p></div><div class="peca" id="k-divide"></div></li>
+          <li data-quem="modelo"><div><h3>Estuda</h3><p>Escreve notas com até metade do tamanho, e a que cita uma frase que não existe no documento é descartada.</p></div><div class="peca" id="k-estuda"></div></li>
+          <li data-quem="modelo"><div><h3>Monta a prova</h3><p>Escreve 15 perguntas dos trechos sorteados e mais 5 armadilhas, que o documento não responde. Outro modelo confere.</p></div><div class="peca" id="k-monta"></div></li>
+          <li data-quem="modelo"><div><h3>Responde</h3><p>Faz a mesma prova em três sessões separadas, e só muda o material que cada uma recebe.</p></div><div class="peca" id="k-responde"></div></li>
+          <li data-quem="modelo"><div><h3>Corrige às cegas</h3><p>Outro modelo dá a nota sem saber de quem é, pois as letras mudam de dono a cada pergunta.</p></div><div class="peca" id="k-corrige"></div></li>
+          <li data-quem="codigo"><div><h3>Decide</h3><p>Faz a conta das 20 perguntas com o mínimo que definimos antes.</p></div><div class="peca" id="k-decide"></div></li>
+        </ol>
+        <div class="quem-faz"><span><i></i>feito por código</span><span><i class="modelo"></i>feito por IA</span></div>
+        <p class="regra">A ideia foi deixar com o código tudo o que ele consegue conferir, e com o modelo só o que depende de entender o texto. Para a base passar, precisa ter 80% de acerto, evitar 4 das 5 armadilhas e ficar 30 pontos acima de quem respondeu sem material.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="prova grafite">
+    <div class="largura">
+      <h2 class="abre">As nove provas</h2>
+      <p>Fiz três provas para cada um de três casos, e cada bloco é uma pergunta. Clicando nele aparecem a resposta, a correção e a frase do documento.</p>
+      <div class="casos" id="casos" role="group" aria-label="Escolha o caso"></div>
+      <div aria-live="polite"><h2 id="veredito"></h2><p id="frase"></p></div>
+      <a class="assistir" id="assistir" href="assistir.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Assistir à prova 1 deste caso</span></a>
+      <div class="quadro" id="quadro"></div>
+      <div class="chave" id="chave"></div>
+      <article class="pergunta" id="pergunta" aria-live="polite"></article>
+      <div class="controles" id="controles"></div>
+    </div>
+  </section>
+
+  <div class="leitura branco">
+    <div class="largura">
+      <section>
+        <h2>O que foi estudado</h2>
+        <details><summary>As notas que o modelo escreveu <span id="tam-notas"></span></summary><div class="lista" id="notas" tabindex="0"></div></details>
+        <details><summary>O documento da prova <span id="nome-doc"></span></summary><div class="lista" id="documento" tabindex="0"></div></details>
+      </section>
+      <section class="testar">
+        <h2>Para testar no seu documento</h2>
+        <a class="do-chat" href="conversar.html"><img src="chat.jpg" width="920" height="1336" loading="lazy" alt="Tela do chat: o agente responde 15 dias, a prova mostra que está errada e a nota aponta para o documento antigo."></a>
+        <p>O chat também roda no seu computador, com o documento que você quiser em PDF, Word ou texto. Ele estuda, faz a prova e depois responde mostrando de qual nota saiu cada resposta.</p>
+        <ol class="passos">
+          <li>Baixar e descompactar a pasta.</li>
+          <li>No Windows, dar dois cliques em <code>iniciar.bat</code>. No Mac ou no Linux, rodar <code>sh iniciar.sh</code> no terminal.</li>
+          <li>Mandar o documento na tela que abre, onde o custo aparece antes de gastar.</li>
+        </ol>
+        <p>Precisa do Python 3.10 ou mais novo, e do Claude Code ou de uma conta na API da Anthropic. O documento vai para a Anthropic, então não vale mandar nada sigiloso sem autorização.</p>
+        <div class="botoes"><a class="botao" href="prova-da-base.zip" download>Baixar o projeto</a><a class="botao segundo" href="conversar.html">Testar aqui antes</a></div>
+        <details><summary>Prefiro usar pelo terminal</summary><pre class="grafite"><code># sem chave e sem custo, com um modelo simulado
+python testar.py
+python app.py --via simulado
+
+# de verdade, com a sua credencial
+pip install -r requirements.txt
+python rodar.py meu-documento.pdf</code></pre></details>
+      </section>
+      <section>
+        <h2>O que esta prova não garante</h2>
+        <p>São 20 perguntas por prova, então um resultado perto do limite pode mudar com outro sorteio. Quem corrige também é um modelo, por isso deixei todas as respostas aqui para quem quiser conferir. Nenhum respondente caiu em armadilha nestas nove provas, então ainda não sei como fica uma base reprovada por inventar, e vale lembrar que a prova mede o que o documento diz, e não se ele está certo.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="grafite"><div class="largura"><p>A Tamborim Papéis é uma empresa que inventei para este projeto, e o texto da LGPD é o publicado pela Câmara dos Deputados. As respostas foram gravadas de execuções reais: <span id="modelos"></span>. O código e os arquivos de cada prova estão <a href="https://github.com/wanderson-blima/prova-da-base">no GitHub</a>.</p></div></footer>
+<script src="base/blocos.js"></script>
+<script src="base/trilhos.js"></script>
+<script src="dados.js"></script>
+<script src="portao.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>

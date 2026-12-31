@@ -1,0 +1,6 @@
+# Fim de linha igual em todo computador, senão o pacote de docs/ deixa de bater com os arquivos.
+* text=auto eol=lf
+*.bat text eol=crlf
+# As travas SHA-256 valem para os bytes gravados: aqui o git não troca nada.
+execucoes/** -text
+documentos/** -text

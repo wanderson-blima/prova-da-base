@@ -1,0 +1,351 @@
+{
+ "chave": {
+  "3": {
+   "A": "com_documento",
+   "B": "so_notas",
+   "C": "sem_material"
+  },
+  "4": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "6": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "7": {
+   "A": "sem_material",
+   "B": "so_notas",
+   "C": "com_documento"
+  },
+  "9": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "10": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "11": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "12": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "13": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "14": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "sem_material",
+   "C": "com_documento"
+  },
+  "17": {
+   "A": "com_documento",
+   "B": "sem_material",
+   "C": "so_notas"
+  },
+  "18": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "19": {
+   "A": "sem_material",
+   "B": "com_documento",
+   "C": "so_notas"
+  },
+  "20": {
+   "A": "com_documento",
+   "B": "so_notas",
+   "C": "sem_material"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega e aponta exigência de não ter fins lucrativos."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Nega e exige entidade privada sem fins lucrativos."
+  },
+  {
+   "n": 3,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Nega porque o fim lucrativo impede o enquadramento."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Traz pais ou responsável, entendimento da criança e audiovisual quando adequado."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz os três elementos do gabarito."
+  },
+  {
+   "n": 4,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Traz os três elementos do gabarito."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Indica o relatório de impacto."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Indica o relatório de impacto."
+  },
+  {
+   "n": 6,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Indica o relatório de impacto."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Limita às informações estritamente necessárias à atividade."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Limita às informações estritamente necessárias à atividade."
+  },
+  {
+   "n": 7,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Limita às informações estritamente necessárias à atividade."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Abrange meios não digitais e pessoa natural."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Abrange meios não digitais e pessoa natural."
+  },
+  {
+   "n": 9,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Abrange meios não digitais e pessoa natural."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só dados estritamente necessários à finalidade."
+  },
+  {
+   "n": 10,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Só dados estritamente necessários à finalidade."
+  },
+  {
+   "n": 10,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Só dados estritamente necessários à finalidade."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Tratamentos anteriores ratificados e válidos."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Tratamentos anteriores ratificados e válidos."
+  },
+  {
+   "n": 11,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Afirma que os tratamentos anteriores ficam ratificados."
+  },
+  {
+   "n": 12,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Proibido na contratação e na exclusão."
+  },
+  {
+   "n": 12,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Proibido na contratação e na exclusão."
+  },
+  {
+   "n": 12,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Proibido na contratação e na exclusão."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Afirma a nulidade."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Afirma a nulidade."
+  },
+  {
+   "n": 13,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Afirma a nulidade."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Indica a prevalência dos direitos e liberdades fundamentais do titular."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Indica a prevalência dos direitos e liberdades fundamentais do titular."
+  },
+  {
+   "n": 14,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Indica a prevalência dos direitos e liberdades fundamentais do titular."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega e avalia a partir de situações concretas."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Nega e avalia a partir de situações concretas."
+  },
+  {
+   "n": 15,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Nega e avalia a partir de situações concretas."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Informar previamente e possibilidade de revogação."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Informar previamente e possibilidade de revogação."
+  },
+  {
+   "n": 17,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Informar previamente e possibilidade de revogação."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Legislação específica e medidas proporcionais, estritamente necessárias ao interesse público."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Legislação específica e medidas proporcionais, estritamente necessárias ao interesse público."
+  },
+  {
+   "n": 18,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Legislação específica e medidas proporcionais, estritamente necessárias ao interesse público."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega e lista todos os entes."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Nega e lista todos os entes."
+  },
+  {
+   "n": 19,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Nega e lista todos os entes."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Indica os dados já anonimizados pelo controlador."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Indica dados anonimizados; o acréscimo não contradiz o gabarito."
+  },
+  {
+   "n": 20,
+   "letra": "C",
+   "nota": "certa",
+   "motivo": "Indica os dados já anonimizados pelo controlador."
+  }
+ ]
+}

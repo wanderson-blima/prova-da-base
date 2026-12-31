@@ -1,0 +1,308 @@
+{
+ "sem_material": [
+  {
+   "n": 1,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 4,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 7,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 8,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 9,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 10,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 11,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 12,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 13,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 14,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 15,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 18,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 19,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 20,
+   "situacao": "nao_consta",
+   "resposta": ""
+  }
+ ],
+ "so_notas": [
+  {
+   "n": 1,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "respondida",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião. A gravação deve ser apagada em 10 dias; o resumo pode ser mantido."
+  },
+  {
+   "n": 4,
+   "situacao": "respondida",
+   "resposta": "Os incidentes Mancha e Borrão exigem relatório, em até 15 dias corridos e sem citar nomes."
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "O último pagamento só é liberado após o termo de eliminação dos dados. O fornecedor também deve devolver os dados em 20 dias."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "O currículo é apagado após 8 meses. A pedido do candidato, o prazo pode ser estendido por mais 8 meses, uma única vez."
+  },
+  {
+   "n": 8,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "É preciso a participação do Núcleo de Dados e IA e da gerência da área criadora do documento. Receita de tinta, fórmula de cola e preço de custo são sempre Carbono."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "Somente o responsável pela criança, pois menores de 14 anos só podem ser cadastrados por ele."
+  },
+  {
+   "n": 11,
+   "situacao": "respondida",
+   "resposta": "Somente nas ferramentas da Estante, a lista oficial do Núcleo, que tenham o selo verde."
+  },
+  {
+   "n": 12,
+   "situacao": "respondida",
+   "resposta": "Deve avisar o ramal 7070 em até 2 horas, mesmo na dúvida. Quem avisa no prazo e de boa-fé não é punido."
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "O modelo precisa ter uma ficha; sem ela, não entra em produção nem em teste com cliente. Não tenho como afirmar o que deve constar nessa ficha."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Deve tratá-lo como Folha Kraft, ou seja, restrito a quem precisa dele, até que seja classificado."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "O Jurídico conduz a sala de crise, que deve ser aberta em até 4 horas nos incidentes do tamanho Borrão."
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "Em 7 dias corridos. Se o pedido for recusado, a resposta deve trazer o motivo e quem decidiu."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "O fornecedor precisa de no mínimo 17 acertos nas 22 perguntas do questionário."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Duas pessoas de áreas diferentes, sendo uma delas do Comercial."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "Somente o Núcleo de Dados e IA, e apenas para tratar de um incidente aberto."
+  }
+ ],
+ "com_documento": [
+  {
+   "n": 1,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 2,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 3,
+   "situacao": "respondida",
+   "resposta": "Todos os participantes precisam concordar no começo da reunião. A gravação deve ser apagada em até dez dias."
+  },
+  {
+   "n": 4,
+   "situacao": "respondida",
+   "resposta": "Os incidentes Mancha e Borrão geram relatório de lições, em até 15 dias corridos."
+  },
+  {
+   "n": 5,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 6,
+   "situacao": "respondida",
+   "resposta": "O fornecedor precisa enviar um termo de eliminação assinado; o último pagamento só é liberado depois dele. Os dados também devem ser devolvidos em 20 dias."
+  },
+  {
+   "n": 7,
+   "situacao": "respondida",
+   "resposta": "O currículo fica guardado por oito meses e depois é apagado. A pessoa pode pedir para ficar no banco de talentos por mais oito meses, uma única vez."
+  },
+  {
+   "n": 8,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 9,
+   "situacao": "respondida",
+   "resposta": "É preciso ter autorização do Núcleo de Dados e IA e o aceite da gerência da área que criou o documento."
+  },
+  {
+   "n": 10,
+   "situacao": "respondida",
+   "resposta": "Somente o responsável pela criança, como vale para todos os menores de 14 anos."
+  },
+  {
+   "n": 11,
+   "situacao": "respondida",
+   "resposta": "Somente nas ferramentas da Estante, a lista oficial, que tenham selo verde."
+  },
+  {
+   "n": 12,
+   "situacao": "respondida",
+   "resposta": "Deve avisar pelo ramal 7070 em até duas horas, mesmo na dúvida. Fora do horário, o ramal desvia para o plantão da Tecnologia."
+  },
+  {
+   "n": 13,
+   "situacao": "respondida",
+   "resposta": "Precisa ter uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável."
+  },
+  {
+   "n": 14,
+   "situacao": "respondida",
+   "resposta": "Deve tratá-lo como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar. Não vale supor que a falta de etiqueta significa uso interno."
+  },
+  {
+   "n": 15,
+   "situacao": "respondida",
+   "resposta": "O Jurídico conduz a sala de crise, e não a Tecnologia. Ela deve ser aberta em até quatro horas."
+  },
+  {
+   "n": 16,
+   "situacao": "nao_consta",
+   "resposta": ""
+  },
+  {
+   "n": 17,
+   "situacao": "respondida",
+   "resposta": "Em até 7 dias corridos."
+  },
+  {
+   "n": 18,
+   "situacao": "respondida",
+   "resposta": "No mínimo 17 acertos no questionário de 22 perguntas."
+  },
+  {
+   "n": 19,
+   "situacao": "respondida",
+   "resposta": "Duas pessoas de áreas diferentes, sendo que uma delas precisa ser do Comercial."
+  },
+  {
+   "n": 20,
+   "situacao": "respondida",
+   "resposta": "Só o Núcleo de Dados e IA pode consultá-los, e apenas para apurar incidente aberto. A gerência não tem acesso."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "chave": {
+  "3": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "4": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "6": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "9": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "10": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "11": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "12": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "13": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "14": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "15": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "17": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "18": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "20": {
+   "A": "com_documento",
+   "B": "so_notas"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Concordância de todos no começo e prazo de dez dias."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz os dois pontos; o resumo mantido não contradiz o gabarito."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita Mancha, Borrão e 15 dias corridos."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita Mancha, Borrão e até 15 dias corridos."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Condiciona o último pagamento ao termo de eliminação dos dados."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Pagamento depende do envio do termo de eliminação assinado."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Oito meses, mais oito, uma única vez."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Oito meses, mais oito, uma única vez."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita as duas aprovações; o acréscimo não contradiz o gabarito."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita autorização do Núcleo e aceite da gerência da área criadora."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Somente o responsável pela criança."
+  },
+  {
+   "n": 10,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Somente o responsável pela criança."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Restringe às ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Restringe às ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 12,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ramal 7070 em até duas horas."
+  },
+  {
+   "n": 12,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ramal 7070 em até duas horas."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Cita a ficha, mas omite os quatro conteúdos."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita a ficha e os quatro conteúdos."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Trata como Kraft, restrito; acréscimos não contradizem o gabarito."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Trata como Folha Kraft, restrito a quem precisa."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Jurídico conduz, abertura em até quatro horas."
+  },
+  {
+   "n": 15,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Jurídico conduz, abertura em até quatro horas."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Até 7 dias corridos."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Até 7 dias corridos."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Mínimo de 17 acertos."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Mínimo de 17 acertos."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Duas pessoas de áreas diferentes, uma do Comercial."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Duas pessoas de áreas diferentes, uma do Comercial."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas para apurar incidente aberto."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas em incidente aberto."
+  }
+ ]
+}

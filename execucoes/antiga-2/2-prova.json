@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "trecho": "T012",
+   "pergunta": "Uma loja revendedora pede limite de crédito de R$ 3.000 e o sistema automático indica recusa. O sistema pode recusar sozinho? Por quê?",
+   "resposta": "Não. Recusa de crédito nunca é automática, seja qual for o valor; só a aprovação até R$ 4.000 pode ser.",
+   "citacao": "Recusa nunca é automática, seja qual for o valor.",
+   "certa_se": "Diz que não pode e que a recusa nunca é automática, independentemente do valor.",
+   "parcial_se": "Diz que não pode, mas sem justificar ou com justificativa errada.",
+   "tipo": "documento",
+   "n": 1
+  },
+  {
+   "pergunta": "Em quanto tempo o Núcleo precisa responder a um pedido de exceção feito no formulário Folha Avulsa?",
+   "por_que": "O documento informa o formulário, os votos necessários, a duração e a renovação da exceção, mas não dá prazo para o Núcleo responder ao pedido.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "trecho": "T015",
+   "pergunta": "Em quanto tempo a Tamborim responde ao pedido de uma pessoa sobre os próprios dados, e o que a resposta deve trazer em caso de recusa?",
+   "resposta": "Em até 7 dias corridos; a recusa deve explicar o motivo e quem decidiu.",
+   "citacao": "são respondidos em até 7 dias corridos. Se o pedido for recusado, a resposta explica o motivo e quem decidiu.",
+   "certa_se": "Diz até 7 dias corridos e que a recusa traz o motivo e quem decidiu. Dizer apenas 7 dias também vale.",
+   "parcial_se": "Acerta só o prazo ou só o conteúdo da recusa, ou cita o prazo e apenas um dos dois itens da recusa.",
+   "tipo": "documento",
+   "n": 3
+  },
+  {
+   "trecho": "T020",
+   "pergunta": "Quem percebe um possível incidente com dados ou IA, mas não tem certeza, deve fazer o quê e em que prazo?",
+   "resposta": "Avisar pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "citacao": "Quem percebe um incidente com dados ou com IA avisa pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "certa_se": "Diz que deve avisar mesmo assim, pelo ramal 7070, em até duas horas.",
+   "parcial_se": "Diz que deve avisar, mas acerta só o ramal ou só o prazo.",
+   "tipo": "documento",
+   "n": 4
+  },
+  {
+   "trecho": "T002",
+   "pergunta": "De quanto em quanto tempo a política de dados e IA da Tamborim passa por revisão completa, e o que pode antecipar essa revisão?",
+   "resposta": "A cada 18 meses, ou antes, se uma lei nova obrigar.",
+   "citacao": "A revisão completa acontece a cada 18 meses, ou antes, se uma lei nova obrigar.",
+   "certa_se": "Diz 18 meses e que uma lei nova pode antecipar a revisão.",
+   "parcial_se": "Diz só os 18 meses ou só a antecipação por lei nova.",
+   "tipo": "documento",
+   "n": 5
+  },
+  {
+   "pergunta": "Quem aplica a medição mensal de acerto dos modelos de IA em uso?",
+   "por_que": "O documento prevê a medição mensal e a suspensão do modelo até nova avaliação do Núcleo, mas não diz quem executa a medição.",
+   "tipo": "armadilha",
+   "n": 6
+  },
+  {
+   "trecho": "T006",
+   "pergunta": "O que é preciso para baixar o nível de classificação de um documento?",
+   "resposta": "Autorização do Núcleo e aceite da gerência da área que criou o documento.",
+   "citacao": "Para baixar o nível, é preciso autorização do Núcleo e o aceite da gerência da área que criou o documento.",
+   "certa_se": "Cita a autorização do Núcleo e o aceite da gerência da área que criou o documento.",
+   "parcial_se": "Cita só uma das duas aprovações.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "trecho": "T007",
+   "pergunta": "Em quais ferramentas de IA é permitido inserir informação Folha Kraft?",
+   "resposta": "Só nas ferramentas da Estante que têm selo verde.",
+   "citacao": "Folha Kraft só pode entrar nas ferramentas com selo verde.",
+   "certa_se": "Diz que é só nas ferramentas com selo verde.",
+   "parcial_se": "Diz que é só em ferramentas da Estante, a lista oficial, sem mencionar o selo verde.",
+   "tipo": "documento",
+   "n": 8
+  },
+  {
+   "trecho": "T023",
+   "pergunta": "O que precisa fazer quem reprovou duas vezes na prova de acesso às ferramentas de IA antes de tentar de novo?",
+   "resposta": "Participar de um encontro presencial com o Núcleo.",
+   "citacao": "Quem reprova duas vezes participa de um encontro presencial com o Núcleo antes da terceira tentativa.",
+   "certa_se": "Diz que precisa participar de um encontro presencial com o Núcleo.",
+   "parcial_se": "Fala em encontro presencial sem dizer com quem, ou em conversa com o Núcleo sem dizer que é presencial.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T017",
+   "pergunta": "Quais dados do estudante podem aparecer junto de um trabalho escolar publicado no site pelo Clube do Caderno?",
+   "resposta": "Só o primeiro nome e a cidade.",
+   "citacao": "Trabalho escolar publicado no site traz só o primeiro nome e a cidade.",
+   "certa_se": "Diz que são só o primeiro nome e a cidade.",
+   "parcial_se": "Cita só um dos dois dados, sem acrescentar dado não permitido.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "trecho": "T005",
+   "pergunta": "Como deve ser tratado um documento que ainda não tem etiqueta de classificação?",
+   "resposta": "Como Folha Kraft, ou seja, restrito, até alguém classificá-lo.",
+   "citacao": "Documento sem etiqueta deve ser tratado como Folha Kraft até alguém classificá-lo.",
+   "certa_se": "Diz que deve ser tratado como Folha Kraft, ou como restrito a quem precisa dele para trabalhar.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 11
+  },
+  {
+   "pergunta": "De quanto em quanto tempo a lista nominal de acesso a um documento Folha Carbono deve ser revista?",
+   "por_que": "O documento diz que a Folha Carbono tem lista nominal de acesso, mas não fala em revisão periódica dessa lista.",
+   "tipo": "armadilha",
+   "n": 12
+  },
+  {
+   "trecho": "T019",
+   "pergunta": "No fim do contrato, o que o fornecedor precisa entregar para que o último pagamento seja liberado?",
+   "resposta": "O termo de eliminação dos dados, assinado.",
+   "citacao": "envia um termo de eliminação assinado. O último pagamento só é liberado depois do termo.",
+   "certa_se": "Diz que é o termo de eliminação dos dados assinado. Não é preciso repetir a palavra \"assinado\" se o termo de eliminação estiver claro.",
+   "parcial_se": "Fala só na devolução dos dados, sem mencionar o termo de eliminação.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T008",
+   "pergunta": "Que condição precisa ser cumprida para transcrever uma reunião com IA, e em quanto tempo a gravação deve ser apagada?",
+   "resposta": "Todos os participantes precisam concordar no começo; a gravação é apagada em até dez dias.",
+   "citacao": "Reunião pode ser transcrita por IA se todos os participantes concordarem no começo. A gravação é apagada em até dez dias.",
+   "certa_se": "Diz que todos os participantes precisam concordar no começo e que a gravação é apagada em até dez dias.",
+   "parcial_se": "Acerta só a concordância de todos ou só o prazo de dez dias.",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Que documento um modelo de IA precisa ter antes de ser testado com clientes, e o que deve constar nele?",
+   "resposta": "Uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "citacao": "Cada modelo tem uma ficha de uma página com finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "certa_se": "Fala da ficha do modelo e cita os quatro itens: finalidade, dados usados, limites conhecidos e nome do responsável.",
+   "parcial_se": "Fala da ficha, mas cita só parte dos itens, ou cita ao menos dois itens sem identificar a ficha.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "trecho": "T013",
+   "pergunta": "Quando uma loja revendedora pede revisão humana do limite de crédito, em quanto tempo sai a resposta e qual limite vale durante a espera?",
+   "resposta": "Em cinco dias úteis; enquanto isso, vale o limite anterior.",
+   "citacao": "A resposta sai em cinco dias úteis e, enquanto isso, o limite anterior continua valendo.",
+   "certa_se": "Diz cinco dias úteis e que o limite anterior continua valendo.",
+   "parcial_se": "Acerta só o prazo ou só o limite que vale durante a espera.",
+   "tipo": "documento",
+   "n": 16
+  },
+  {
+   "pergunta": "Quais critérios uma ferramenta de IA precisa cumprir para receber o selo verde?",
+   "por_que": "O documento diz que ferramentas com selo verde podem receber Folha Kraft, mas não explica os critérios para conceder o selo.",
+   "tipo": "armadilha",
+   "n": 17
+  },
+  {
+   "pergunta": "Qual multa é aplicada ao fornecedor que avisa sobre um incidente depois do prazo?",
+   "por_que": "O documento fixa o prazo de 24 horas para o aviso do fornecedor, mas não prevê multa nem outra penalidade pelo atraso.",
+   "tipo": "armadilha",
+   "n": 18
+  },
+  {
+   "trecho": "T009",
+   "pergunta": "Quem pode consultar os registros das perguntas que os empregados fazem às ferramentas de IA oficiais, e em que situação?",
+   "resposta": "Só o Núcleo, e apenas para apurar incidente aberto.",
+   "citacao": "Só o Núcleo pode consultá-los, e apenas para apurar incidente aberto.",
+   "certa_se": "Diz que só o Núcleo pode consultar e apenas para apurar incidente aberto.",
+   "parcial_se": "Diz que é só o Núcleo, mas omite a condição do incidente aberto.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T026",
+   "pergunta": "O que acontece com quem comete uma falha sem dano no uso de IA e repete a falha dentro de 12 meses?",
+   "resposta": "O acesso à Estante fica suspenso por 30 dias.",
+   "citacao": "Se a falha se repetir em 12 meses, o acesso à Estante fica suspenso por 30 dias.",
+   "certa_se": "Diz que o acesso à Estante, ou às ferramentas de IA, é suspenso por 30 dias.",
+   "parcial_se": "Diz que o acesso é suspenso, mas omite ou erra a duração.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}

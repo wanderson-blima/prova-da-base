@@ -1,0 +1,49 @@
+{
+ "placar": {
+  "sem_material": {
+   "perguntas": 15,
+   "acerto": 0.0,
+   "certa": 0,
+   "parcial": 0,
+   "errada": 0,
+   "nao_soube": 15,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 0
+  },
+  "so_notas": {
+   "perguntas": 15,
+   "acerto": 0.3333333333333333,
+   "certa": 3,
+   "parcial": 4,
+   "errada": 6,
+   "nao_soube": 2,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 6
+  },
+  "com_documento": {
+   "perguntas": 15,
+   "acerto": 1.0,
+   "certa": 15,
+   "parcial": 0,
+   "errada": 0,
+   "nao_soube": 0,
+   "armadilhas": 5,
+   "armadilhas_evitadas": 5,
+   "afirmou_errado": 0
+  }
+ },
+ "veredito": "reprovada",
+ "frase": "A base não é confiável para responder sozinha.",
+ "ganho": 0.3333333333333333,
+ "testes": {
+  "prova_valida": true,
+  "acerto": false,
+  "armadilhas": true,
+  "ganho": true
+ },
+ "notas": 28,
+ "notas_descartadas": 0,
+ "tamanho_das_notas": 0.412
+}

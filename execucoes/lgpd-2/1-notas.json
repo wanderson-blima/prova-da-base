@@ -1,0 +1,306 @@
+{
+ "notas": [
+  {
+   "texto": "LGPD (Lei 13.709/2018): regula o tratamento de dados pessoais, inclusive digital, por pessoa natural ou jurídica, pública ou privada. Normas gerais de interesse nacional: obrigam União, Estados, DF e Municípios.",
+   "trecho": "T002",
+   "citacao": "devem ser observadas pela União, Estados, Distrito Federal e Municípios"
+  },
+  {
+   "texto": "Fundamentos da LGPD: privacidade; autodeterminação informativa; liberdade de expressão, informação, comunicação e opinião; intimidade, honra e imagem; desenvolvimento econômico, tecnológico e inovação; livre iniciativa, concorrência e defesa do consumidor; direitos humanos, personalidade, dignidade e cidadania.",
+   "trecho": "T003",
+   "citacao": "A disciplina da proteção de dados pessoais tem como fundamentos"
+  },
+  {
+   "texto": "Alcance territorial da LGPD: vale qualquer que seja o meio, o país da sede ou o dos dados, se houver um destes: tratamento no Brasil; objetivo de ofertar/fornecer bens ou serviços ou tratar dados de indivíduos localizados no Brasil; ou dados coletados no Brasil (titular estava aqui no momento da coleta).",
+   "trecho": "T004",
+   "citacao": "independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados"
+  },
+  {
+   "texto": "A LGPD não se aplica a tratamento: por pessoa natural para fins exclusivamente particulares e não econômicos; exclusivamente jornalístico/artístico; exclusivamente acadêmico (mas aplicam-se os arts. 7º e 11); exclusivo de segurança pública, defesa nacional, segurança do Estado ou investigação e repressão penal.",
+   "trecho": "T006",
+   "citacao": "realizado por pessoa natural para fins exclusivamente particulares e não econômicos"
+  },
+  {
+   "texto": "A LGPD não se aplica a dados vindos do exterior que não sejam comunicados nem compartilhados com agentes brasileiros, nem transferidos a país diverso do de proveniência, desde que este dê proteção adequada à lei. Vale mesmo com tratamento no Brasil.",
+   "trecho": "T006",
+   "citacao": "desde que o país de proveniência proporcione grau de proteção de dados pessoais adequado ao previsto nesta Lei"
+  },
+  {
+   "texto": "Dados de segurança pública, defesa, segurança do Estado e investigação penal: regidos por lei específica, com medidas proporcionais e estritamente necessárias, devido processo, princípios e direitos do titular. A autoridade nacional emite opiniões técnicas ou recomendações e deve pedir relatório de impacto aos responsáveis.",
+   "trecho": "T007",
+   "citacao": "será regido por legislação específica, que deverá prever medidas proporcionais e estritamente necessárias"
+  },
+  {
+   "texto": "Pessoa de direito privado não pode tratar dados de segurança pública, defesa, segurança do Estado ou investigação penal, exceto sob tutela de pessoa jurídica de direito público, com informe específico à autoridade nacional. Nunca a totalidade do banco, salvo entidade de capital integralmente público.",
+   "trecho": "T010",
+   "citacao": "salvo por aquela que possua capital integralmente constituído pelo poder público"
+  },
+  {
+   "texto": "Dado pessoal: informação de pessoa natural identificada ou identificável. Titular: a pessoa natural a quem os dados se referem. Banco de dados: conjunto estruturado, eletrônico ou físico.",
+   "trecho": "T011",
+   "citacao": "informação relacionada a pessoa natural identificada ou identificável"
+  },
+  {
+   "texto": "Dado sensível, quando vinculado a pessoa natural: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico.",
+   "trecho": "T011",
+   "citacao": "dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural"
+  },
+  {
+   "texto": "Controlador toma as decisões sobre o tratamento; operador trata em nome dele; ambos podem ser pessoa natural ou jurídica, pública ou privada, e são os \"agentes de tratamento\". Encarregado: indicado por controlador e operador como canal entre controlador, titulares e ANPD.",
+   "trecho": "T011",
+   "citacao": "a quem competem as decisões referentes ao tratamento de dados pessoais"
+  },
+  {
+   "texto": "Tratamento é toda operação com dados pessoais: coleta, acesso, uso, armazenamento, transmissão, eliminação etc. Bloqueio é suspensão temporária do tratamento, com guarda do dado; eliminação é a exclusão, por qualquer procedimento.",
+   "trecho": "T012",
+   "citacao": "tratamento: toda operação realizada com dados pessoais"
+  },
+  {
+   "texto": "Transferência internacional: envio a país estrangeiro ou organismo internacional de que o país seja membro. Uso compartilhado: abrange comunicação, difusão, interconexão ou tratamento compartilhado entre órgãos públicos, entre estes e entes privados (com autorização específica) ou entre entes privados.",
+   "trecho": "T013",
+   "citacao": "transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro"
+  },
+  {
+   "texto": "Relatório de impacto: documentação do controlador que descreve tratamentos com possível risco às liberdades civis e direitos fundamentais, mais medidas, salvaguardas e mecanismos de mitigação.",
+   "trecho": "T013",
+   "citacao": "bem como medidas, salvaguardas e mecanismos de mitigação de risco"
+  },
+  {
+   "texto": "Órgão de pesquisa: entidade pública, ou privada sem fins lucrativos, constituída sob leis brasileiras, com sede e foro no País e pesquisa histórica, científica, tecnológica ou estatística na missão ou objeto social.",
+   "trecho": "T014",
+   "citacao": "pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras"
+  },
+  {
+   "texto": "Princípios de uso (além da boa-fé): finalidade legítima, específica, explícita e informada, sem uso posterior incompatível; adequação ao informado; necessidade (mínimo de dados, pertinentes e não excessivos); não discriminação ilícita ou abusiva.",
+   "trecho": "T015",
+   "citacao": "limitação do tratamento ao mínimo necessário para a realização de suas finalidades"
+  },
+  {
+   "texto": "Demais princípios: livre acesso (consulta fácil e gratuita sobre forma, duração e integralidade dos dados); qualidade (exatidão e atualização); transparência, observados segredos comercial e industrial; segurança técnica e administrativa; prevenção de danos; prestação de contas: o agente deve demonstrar medidas e sua eficácia.",
+   "trecho": "T016",
+   "citacao": "adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas"
+  },
+  {
+   "texto": "Bases legais para dados pessoais (art. 7º, lista fechada), 1 a 5: consentimento; obrigação legal ou regulatória do controlador; políticas públicas pela administração; estudos por órgão de pesquisa, anonimizando se possível; contrato ou preliminares de que o titular seja parte, a pedido dele.",
+   "trecho": "T017",
+   "citacao": "O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses"
+  },
+  {
+   "texto": "Bases legais para dados pessoais (art. 7º), 6 a 10: exercício de direitos em processo judicial, administrativo ou arbitral; proteção da vida ou incolumidade física; tutela da saúde, só por profissionais/serviços de saúde ou autoridade sanitária; legítimo interesse do controlador ou de terceiro, salvo se prevalecerem direitos fundamentais do titular; proteção do crédito.",
+   "trecho": "T018",
+   "citacao": "exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais"
+  },
+  {
+   "texto": "Dados de acesso público: considerar finalidade, boa-fé e interesse público da disponibilização. Dados tornados manifestamente públicos pelo titular dispensam consentimento, mantidos direitos e princípios. Ambos admitem novas finalidades, se legítimas e específicas e preservados os direitos do titular.",
+   "trecho": "T019",
+   "citacao": "É dispensada a exigência do consentimento previsto no caput deste artigo para os dados tornados manifestamente públicos pelo titular"
+  },
+  {
+   "texto": "Controlador que obteve consentimento precisa de consentimento específico para comunicar ou compartilhar os dados com outros controladores, salvo hipóteses legais de dispensa.",
+   "trecho": "T020",
+   "citacao": "deverá obter consentimento específico do titular para esse fim"
+  },
+  {
+   "texto": "Dispensa de consentimento não afasta as demais obrigações da LGPD, em especial princípios e direitos do titular.",
+   "trecho": "T021",
+   "citacao": "não desobriga os agentes de tratamento das demais obrigações previstas nesta Lei"
+  },
+  {
+   "texto": "Consentimento deve ser livre, informado, inequívoco e para finalidade determinada, por escrito ou outro meio que demonstre a vontade. Se escrito, em cláusula destacada das demais.",
+   "trecho": "T023",
+   "citacao": "esse deverá constar de cláusula destacada das demais cláusulas contratuais"
+  },
+  {
+   "texto": "O controlador tem o ônus de provar que o consentimento foi regular. É vedado tratar dados com vício de consentimento.",
+   "trecho": "T024",
+   "citacao": "Cabe ao controlador o ônus da prova de que o consentimento foi obtido em conformidade"
+  },
+  {
+   "texto": "São nulos: autorizações genéricas e consentimento baseado em informação enganosa, abusiva ou não apresentada previamente de forma transparente, clara e inequívoca.",
+   "trecho": "T024",
+   "citacao": "as autorizações genéricas para o tratamento de dados pessoais serão nulas"
+  },
+  {
+   "texto": "Consentimento é revogável a qualquer momento, por manifestação expressa, em procedimento gratuito e facilitado. Tratamentos anteriores ficam ratificados enquanto não houver pedido de eliminação.",
+   "trecho": "T025",
+   "citacao": "O consentimento pode ser revogado a qualquer momento mediante manifestação expressa do titular"
+  },
+  {
+   "texto": "Mudou finalidade, forma/duração, identidade do controlador ou uso compartilhado: o controlador deve informar o titular com destaque. Finalidade incompatível com o consentimento original exige aviso prévio. Se o consentimento é exigido, o titular que discordar pode revogá-lo.",
+   "trecho": "T029",
+   "citacao": "o controlador deverá informar previamente o titular sobre as mudanças de finalidade"
+  },
+  {
+   "texto": "Informar ao titular de forma clara, adequada e ostensiva, entre outros: finalidade específica; forma e duração (observados segredos comercial e industrial); identidade e contato do controlador; uso compartilhado e sua finalidade; responsabilidades dos agentes; direitos, com menção explícita aos do art. 18.",
+   "trecho": "T027",
+   "citacao": "deverão ser disponibilizadas de forma clara, adequada e ostensiva"
+  },
+  {
+   "texto": "Se tratar dados for condição para produto, serviço ou exercício de direito, o titular deve ser informado com destaque disso e de como exercer os direitos do art. 18.",
+   "trecho": "T030",
+   "citacao": "o titular será informado com destaque sobre esse fato"
+  },
+  {
+   "texto": "Legítimo interesse: só para finalidades legítimas em situações concretas, como apoio e promoção de atividades do controlador, ou proteção de direitos do titular e serviços que o beneficiem, respeitadas suas legítimas expectativas e direitos fundamentais (lista não exaustiva).",
+   "trecho": "T031",
+   "citacao": "somente poderá fundamentar tratamento de dados pessoais para finalidades legítimas, consideradas a partir de situações concretas"
+  },
+  {
+   "texto": "No legítimo interesse, tratar só dados estritamente necessários e garantir transparência. A autoridade nacional poderá pedir relatório de impacto, observados segredos comercial e industrial.",
+   "trecho": "T032",
+   "citacao": "somente os dados pessoais estritamente necessários para a finalidade pretendida poderão ser tratados"
+  },
+  {
+   "texto": "Dados sensíveis (art. 11): exigem consentimento específico e destacado do titular ou responsável legal, para finalidades específicas, ou uma hipótese legal em que o tratamento seja indispensável. Legítimo interesse, proteção do crédito e execução de contrato não constam da lista do art. 11.",
+   "trecho": "T034",
+   "citacao": "quando o titular ou seu responsável legal consentir, de forma específica e destacada, para finalidades específicas"
+  },
+  {
+   "texto": "Dados sensíveis sem consentimento, só se indispensável para: obrigação legal ou regulatória; políticas públicas previstas em leis ou regulamentos; órgão de pesquisa, anonimizando se possível; exercício de direitos, inclusive em contrato e processo; vida ou incolumidade física; tutela da saúde por profissionais/serviços de saúde ou autoridade sanitária.",
+   "trecho": "T034",
+   "citacao": "sem fornecimento de consentimento do titular, nas hipóteses em que for indispensável para"
+  },
+  {
+   "texto": "Dados sensíveis também dispensam consentimento se indispensáveis à prevenção à fraude e segurança do titular em identificação e autenticação de cadastro eletrônico, resguardados os direitos do art. 9º e salvo se prevalecerem direitos fundamentais do titular.",
+   "trecho": "T035",
+   "citacao": "garantia da prevenção à fraude e à segurança do titular, nos processos de identificação e autenticação de cadastro em sistemas eletrônicos"
+  },
+  {
+   "texto": "As regras de dados sensíveis valem para tratamento que revele dado sensível e possa causar dano ao titular, ressalvada lei específica. Órgão público que dispensar consentimento por obrigação legal ou política pública deve dar publicidade à dispensa.",
+   "trecho": "T036",
+   "citacao": "que revele dados pessoais sensíveis e que possa causar dano ao titular"
+  },
+  {
+   "texto": "Compartilhar dados sensíveis entre controladores para vantagem econômica poderá ser vedado ou regulamentado pela autoridade nacional, ouvidos os órgãos setoriais públicos.",
+   "trecho": "T037",
+   "citacao": "poderá ser objeto de vedação ou de regulamentação por parte da autoridade nacional"
+  },
+  {
+   "texto": "Dados de saúde: vedado compartilhar entre controladores para vantagem econômica. Exceção: serviços de saúde, assistência farmacêutica e à saúde, incluídos diagnose e terapia, em benefício do titular, e para permitir portabilidade pedida por ele ou transações financeiras e administrativas desses serviços; sempre sem seleção de riscos.",
+   "trecho": "T038",
+   "citacao": "exceto nas hipóteses relativas a prestação de serviços de saúde, de assistência farmacêutica e de assistência à saúde"
+  },
+  {
+   "texto": "Operadora de plano de saúde privado não pode usar dados de saúde para seleção de riscos na contratação de qualquer modalidade, nem na contratação e exclusão de beneficiários.",
+   "trecho": "T039",
+   "citacao": "para a prática de seleção de riscos na contratação de qualquer modalidade"
+  },
+  {
+   "texto": "Dado anonimizado não é dado pessoal, salvo se o processo for revertido só com meios próprios ou puder sê-lo com esforços razoáveis. Razoabilidade: fatores objetivos, como custo e tempo, tecnologias disponíveis e uso exclusivo de meios próprios.",
+   "trecho": "T040",
+   "citacao": "Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei, salvo quando"
+  },
+  {
+   "texto": "Dados usados para perfil comportamental de pessoa identificada podem ser considerados pessoais. A autoridade nacional poderá definir padrões de anonimização e verificar sua segurança, ouvido o Conselho Nacional de Proteção de Dados Pessoais.",
+   "trecho": "T042",
+   "citacao": "aqueles utilizados para formação do perfil comportamental de determinada pessoa natural, se identificada"
+  },
+  {
+   "texto": "Estudos em saúde pública: órgão de pesquisa pode acessar bases pessoais, tratadas só dentro do órgão e para a pesquisa, em ambiente controlado e seguro, com anonimização ou pseudonimização se possível e padrões éticos. Acesso regulamentado pela autoridade nacional e autoridades de saúde e sanitárias.",
+   "trecho": "T043",
+   "citacao": "tratados exclusivamente dentro do órgão e estritamente para a finalidade de realização de estudos e pesquisas"
+  },
+  {
+   "texto": "Em estudos de saúde pública, a divulgação nunca pode revelar dados pessoais; o órgão de pesquisa responde pela segurança e jamais pode transferir os dados a terceiro.",
+   "trecho": "T044",
+   "citacao": "não permitida, em circunstância alguma, a transferência dos dados a terceiro"
+  },
+  {
+   "texto": "Pseudonimização: o dado só pode ser associado ao indivíduo com informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro.",
+   "trecho": "T045",
+   "citacao": "senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro"
+  },
+  {
+   "texto": "Dados de crianças e adolescentes: tratar no melhor interesse deles. Para crianças, exige-se consentimento específico e em destaque de ao menos um dos pais ou do responsável legal; o controlador deve fazer esforços razoáveis para verificar que foi o responsável quem consentiu, conforme a tecnologia disponível.",
+   "trecho": "T046",
+   "citacao": "consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal"
+  },
+  {
+   "texto": "Coleta de dados de criança sem consentimento parental: só para contatar pais ou responsável (uso único, sem armazenamento) ou para proteção dela. Nunca repassar a terceiro sem o consentimento parental.",
+   "trecho": "T048",
+   "citacao": "utilizados uma única vez e sem armazenamento, ou para sua proteção"
+  },
+  {
+   "texto": "Não condicionar a participação de crianças em jogos, aplicações de internet ou outras atividades a dados além dos estritamente necessários.",
+   "trecho": "T049",
+   "citacao": "ao fornecimento de informações pessoais além das estritamente necessárias à atividade"
+  },
+  {
+   "texto": "Controlador de dados de crianças deve manter públicos os tipos de dados coletados, a forma de uso e como exercer os direitos do art. 18. Informações simples, claras e acessíveis, com audiovisual quando adequado, para pais e criança.",
+   "trecho": "T047",
+   "citacao": "os controladores deverão manter pública a informação sobre os tipos de dados coletados"
+  },
+  {
+   "texto": "O tratamento termina quando: finalidade alcançada ou dados desnecessários; fim do período; comunicação do titular, inclusive revogação, resguardado o interesse público; ou determinação da autoridade nacional por violação da lei.",
+   "trecho": "T052",
+   "citacao": "verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários"
+  },
+  {
+   "texto": "Após o término, eliminar os dados, nos limites técnicos. Pode conservar para: obrigação legal ou regulatória; órgão de pesquisa, anonimizando se possível; transferência a terceiro conforme a lei; uso exclusivo do controlador, anonimizados e sem acesso de terceiro.",
+   "trecho": "T053",
+   "citacao": "uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados"
+  },
+  {
+   "texto": "Direitos do titular (art. 18), a qualquer momento, por requisição ao controlador: confirmar tratamento; acesso; correção; anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou irregulares; saber com quem houve compartilhamento; saber que pode negar consentimento e as consequências; revogá-lo.",
+   "trecho": "T055",
+   "citacao": "a qualquer momento e mediante requisição"
+  },
+  {
+   "texto": "O titular pode pedir eliminação de dados tratados com consentimento, exceto nas hipóteses de conservação do art. 16.",
+   "trecho": "T055",
+   "citacao": "eliminação dos dados pessoais tratados com o consentimento do titular, exceto nas hipóteses previstas no art. 16 desta Lei"
+  },
+  {
+   "texto": "Portabilidade a outro fornecedor: requisição expressa, conforme regulamentação da autoridade nacional, observados segredos comercial e industrial. Não inclui dados já anonimizados pelo controlador.",
+   "trecho": "T059",
+   "citacao": "não inclui dados que já tenham sido anonimizados pelo controlador"
+  },
+  {
+   "texto": "O titular pode peticionar contra o controlador à autoridade nacional e a organismos de defesa do consumidor, e opor-se a tratamento feito sem consentimento se a lei for descumprida.",
+   "trecho": "T056",
+   "citacao": "direito de peticionar em relação aos seus dados contra o controlador perante a autoridade nacional"
+  },
+  {
+   "texto": "Direitos do art. 18: requerimento expresso do titular ou representante legal a agente de tratamento, sem custo, nos prazos do regulamento. Sem adoção imediata, o controlador responde que não é o agente (indicando-o, se possível) ou dá as razões de fato ou de direito.",
+   "trecho": "T058",
+   "citacao": "será atendido sem custos para o titular, nos prazos e nos termos previstos em regulamento"
+  },
+  {
+   "texto": "Correção, eliminação, anonimização ou bloqueio deve ser informado de imediato aos agentes com quem se compartilhou, para que repitam o ato, exceto se comprovadamente impossível ou de esforço desproporcional.",
+   "trecho": "T058",
+   "citacao": "exceto nos casos em que esta comunicação seja comprovadamente impossível ou implique esforço desproporcional"
+  },
+  {
+   "texto": "Prazo de confirmação ou acesso: formato simplificado, imediatamente; declaração clara e completa (origem, inexistência de registro, critérios e finalidade), até 15 dias do requerimento. A autoridade nacional poderá fixar prazos diferentes por setor.",
+   "trecho": "T060",
+   "citacao": "fornecida no prazo de até 15 (quinze) dias, contado da data do requerimento do titular"
+  },
+  {
+   "texto": "Armazenar dados em formato que favoreça o acesso; o titular escolhe receber por meio eletrônico seguro ou impresso. Se a origem for consentimento ou contrato, pode pedir cópia eletrônica integral reutilizável, observados segredos comercial e industrial e a regulamentação.",
+   "trecho": "T062",
+   "citacao": "o titular poderá solicitar cópia eletrônica integral de seus dados pessoais"
+  },
+  {
+   "texto": "O titular pode pedir revisão de decisão tomada unicamente por tratamento automatizado que afete seus interesses, inclusive perfil pessoal, profissional, de consumo, de crédito ou personalidade.",
+   "trecho": "T064",
+   "citacao": "decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses"
+  },
+  {
+   "texto": "Se solicitado, o controlador deve informar critérios e procedimentos da decisão automatizada, observados segredos comercial e industrial. Se negar por segredo, a autoridade nacional poderá auditar aspectos discriminatórios.",
+   "trecho": "T066",
+   "citacao": "a autoridade nacional poderá realizar auditoria para verificação de aspectos discriminatórios"
+  },
+  {
+   "texto": "Dados sobre o exercício regular de direitos pelo titular não podem ser usados em seu prejuízo.",
+   "trecho": "T067",
+   "citacao": "não podem ser utilizados em seu prejuízo"
+  },
+  {
+   "texto": "Direitos dos titulares podem ser defendidos em juízo, individual ou coletivamente.",
+   "trecho": "T068",
+   "citacao": "poderá ser exercida em juízo, individual ou coletivamente"
+  }
+ ],
+ "descartadas": 0,
+ "tamanho": 0.479
+}

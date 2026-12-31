@@ -1,0 +1,232 @@
+{
+ "chave": {
+  "3": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "4": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "6": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "7": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "9": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "10": {
+   "A": "com_documento"
+  },
+  "11": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "12": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "13": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "14": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "15": {
+   "A": "com_documento"
+  },
+  "17": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "18": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "20": {
+   "A": "so_notas",
+   "B": "com_documento"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita concordância de todos no começo e prazo de dez dias."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "parcial",
+   "motivo": "Acerta a concordância, mas erra o prazo (60 dias)."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Tamanhos corretos, prazo errado (45 dias)."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita Mancha, Borrão e 15 dias corridos."
+  },
+  {
+   "n": 6,
+   "letra": "A",
+   "nota": "parcial",
+   "motivo": "Cita o termo, mas afirma erroneamente devolução em 90 dias."
+  },
+  {
+   "n": 6,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Pagamento depende do termo de eliminação assinado."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Prazo errado e extensão não informada."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Oito meses, mais oito, uma única vez."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita Núcleo e gerência da área criadora."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita as duas aprovações exigidas."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Apenas primeiro nome e cidade."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Restringe às ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Exige ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 12,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Ramal e prazo errados."
+  },
+  {
+   "n": 12,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ramal 7070 em até duas horas."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Nega, pois ficha é exigida também no teste com cliente."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Nega com a justificativa correta."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Indica Folha Creme em vez de Folha Kraft."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Folha Kraft, restrito a quem precisa para trabalhar."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Jurídico conduz; abertura em até quatro horas."
+  },
+  {
+   "n": 17,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Prazo errado: 15 dias em vez de 7."
+  },
+  {
+   "n": 17,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Responde até 7 dias corridos."
+  },
+  {
+   "n": 18,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Não seguem a política geral; vale o Anexo R."
+  },
+  {
+   "n": 18,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Não seguem a geral; assinam o Anexo R."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Diz 8 de 12, em vez de 17 acertos."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Mínimo de 17 acertos em 22."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "errada",
+   "motivo": "Indica só a gerência do Comercial, sem duas pessoas."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Duas pessoas de áreas diferentes, uma do Comercial."
+  }
+ ]
+}

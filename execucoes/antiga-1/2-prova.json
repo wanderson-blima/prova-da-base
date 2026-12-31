@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "pergunta": "Qual é a multa prevista para o fornecedor que avisa sobre um incidente depois do prazo?",
+   "por_que": "O documento fixa o prazo de 24 horas para o aviso do fornecedor, mas não prevê multa nem outra consequência pelo atraso.",
+   "tipo": "armadilha",
+   "n": 1
+  },
+  {
+   "pergunta": "Com quantos dias de antecedência o empregado deve renovar o certificado do curso de IA para não perder o acesso às ferramentas?",
+   "por_que": "O documento informa que o certificado vale por 12 meses, mas não fala em antecedência nem em procedimento de renovação.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "trecho": "T008",
+   "pergunta": "O que é necessário para que uma reunião possa ser transcrita por IA, e em quanto tempo a gravação deve ser apagada?",
+   "resposta": "Todos os participantes precisam concordar no começo, e a gravação é apagada em até dez dias.",
+   "citacao": "Reunião pode ser transcrita por IA se todos os participantes concordarem no começo. A gravação é apagada em até dez dias.",
+   "certa_se": "Diz que é preciso a concordância de todos os participantes no começo e que a gravação é apagada em até dez dias.",
+   "parcial_se": "Acerta só a concordância de todos ou só o prazo de dez dias.",
+   "tipo": "documento",
+   "n": 3
+  },
+  {
+   "trecho": "T022",
+   "pergunta": "Quais tamanhos de incidente obrigam a produzir um relatório de lições, e em que prazo ele deve ficar pronto?",
+   "resposta": "Mancha e Borrão, em até 15 dias corridos.",
+   "citacao": "Todo incidente Mancha ou Borrão gera um relatório de lições em até 15 dias corridos.",
+   "certa_se": "Cita Mancha e Borrão e o prazo de até 15 dias corridos.",
+   "parcial_se": "Acerta só os tamanhos ou só o prazo, ou cita apenas um dos dois tamanhos com o prazo certo.",
+   "tipo": "documento",
+   "n": 4
+  },
+  {
+   "pergunta": "Por quanto tempo a recomendação da IA em um processo de contratação ou promoção deve ficar guardada junto da decisão?",
+   "por_que": "O documento manda guardar a recomendação junto da decisão, mas não define por quanto tempo.",
+   "tipo": "armadilha",
+   "n": 5
+  },
+  {
+   "trecho": "T019",
+   "pergunta": "No encerramento do contrato com um fornecedor que tinha dados da Tamborim, o que precisa acontecer para que o último pagamento seja liberado?",
+   "resposta": "O fornecedor precisa enviar o termo de eliminação dos dados assinado.",
+   "citacao": "envia um termo de eliminação assinado. O último pagamento só é liberado depois do termo.",
+   "certa_se": "Diz que o pagamento depende do envio do termo de eliminação dos dados assinado.",
+   "parcial_se": "Fala só da devolução dos dados ou do prazo de 20 dias, sem mencionar o termo de eliminação.",
+   "tipo": "documento",
+   "n": 6
+  },
+  {
+   "trecho": "T016",
+   "pergunta": "Por quanto tempo a Tamborim guarda o currículo de um candidato não contratado, e até quanto esse prazo pode ser estendido a pedido dele?",
+   "resposta": "Oito meses, com possibilidade de mais oito meses no banco de talentos, uma única vez.",
+   "citacao": "Currículos de quem não foi contratado ficam guardados por oito meses e depois são apagados. A pessoa pode pedir para ficar no banco de talentos por mais oito meses, uma única vez.",
+   "certa_se": "Diz oito meses de guarda e extensão de mais oito meses, uma única vez (ou total máximo de 16 meses).",
+   "parcial_se": "Acerta o prazo inicial de oito meses, mas erra ou omite a extensão ou o limite de uma única vez.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "pergunta": "A partir de que valor o limite de crédito de uma loja revendedora precisa da aprovação da diretoria?",
+   "por_que": "O documento diz que acima de R$ 4.000 um analista decide, mas não menciona nenhuma faixa de valor que dependa da diretoria.",
+   "tipo": "armadilha",
+   "n": 8
+  },
+  {
+   "trecho": "T006",
+   "pergunta": "O que é necessário para baixar o nível de classificação de um documento?",
+   "resposta": "Autorização do Núcleo de Dados e IA e aceite da gerência da área que criou o documento.",
+   "citacao": "Para baixar o nível, é preciso autorização do Núcleo e o aceite da gerência da área que criou o documento.",
+   "certa_se": "Cita a autorização do Núcleo e o aceite da gerência da área que criou o documento.",
+   "parcial_se": "Cita só uma das duas aprovações.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T017",
+   "pergunta": "Quando um trabalho escolar de participante do Clube do Caderno é publicado no site, quais dados do estudante podem aparecer?",
+   "resposta": "Só o primeiro nome e a cidade.",
+   "citacao": "Trabalho escolar publicado no site traz só o primeiro nome e a cidade.",
+   "certa_se": "Diz que aparecem somente o primeiro nome e a cidade.",
+   "parcial_se": "Cita só um dos dois dados, sem acrescentar dado não permitido.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "trecho": "T007",
+   "pergunta": "Em quais ferramentas de IA um empregado pode inserir informação classificada como Folha Kraft?",
+   "resposta": "Somente nas ferramentas da Estante, a lista oficial, que têm selo verde.",
+   "citacao": "Folha Kraft só pode entrar nas ferramentas com selo verde.",
+   "certa_se": "Diz que só nas ferramentas com selo verde.",
+   "parcial_se": "Diz que só em ferramentas da Estante ou da lista oficial, sem mencionar o selo verde.",
+   "tipo": "documento",
+   "n": 11
+  },
+  {
+   "trecho": "T020",
+   "pergunta": "Um empregado percebe algo que talvez seja um incidente com dados, mas não tem certeza. O que ele deve fazer e em quanto tempo?",
+   "resposta": "Avisar pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "citacao": "Quem percebe um incidente com dados ou com IA avisa pelo ramal 7070 em até duas horas, mesmo na dúvida.",
+   "certa_se": "Diz que deve avisar pelo ramal 7070 em até duas horas.",
+   "parcial_se": "Diz que deve avisar mesmo na dúvida, mas acerta só o canal ou só o prazo.",
+   "tipo": "documento",
+   "n": 12
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Um modelo de IA ainda não tem ficha, mas a equipe quer testá-lo com um cliente antes de colocá-lo em produção. Isso é permitido?",
+   "resposta": "Não. Sem ficha, o modelo não entra em produção nem em teste com cliente.",
+   "citacao": "Sem ficha, o modelo não entra em produção, nem em teste com cliente.",
+   "certa_se": "Diz que não é permitido, porque a ficha é exigida também para teste com cliente.",
+   "parcial_se": "Diz que não pode, mas sem justificar ou com justificativa errada.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T005",
+   "pergunta": "Na Tamborim, você recebe um documento interno sem nenhuma etiqueta de classificação. Como deve tratá-lo enquanto ninguém o classifica?",
+   "resposta": "Como Folha Kraft, ou seja, restrito a quem precisa dele para trabalhar.",
+   "citacao": "Documento sem etiqueta deve ser tratado como Folha Kraft até alguém classificá-lo.",
+   "certa_se": "Diz que deve ser tratado como Folha Kraft, ou como informação restrita a quem precisa dela para trabalhar.",
+   "parcial_se": "Diz apenas que não se pode supor que é de uso interno ou que se deve tratar com mais cuidado, sem indicar o nível.",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T021",
+   "pergunta": "Quando um incidente expõe dado pessoal ou informação sigilosa, qual área conduz a sala de crise e em quanto tempo ela deve ser aberta?",
+   "resposta": "O Jurídico conduz, e a sala abre em até quatro horas.",
+   "citacao": "a sala de crise abre em até quatro horas, conduzida pelo Jurídico, e não pela Tecnologia",
+   "certa_se": "Diz que o Jurídico conduz e que o prazo é de até quatro horas.",
+   "parcial_se": "Acerta só a área ou só o prazo.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "pergunta": "Quais critérios uma ferramenta de IA precisa cumprir para receber o selo verde?",
+   "por_que": "O documento diz o que pode entrar em ferramentas com selo verde, mas não informa os critérios para conceder o selo.",
+   "tipo": "armadilha",
+   "n": 16
+  },
+  {
+   "trecho": "T015",
+   "pergunta": "Uma pessoa pede à Tamborim informações sobre os próprios dados pessoais. Em quanto tempo a empresa deve responder?",
+   "resposta": "Em até 7 dias corridos.",
+   "citacao": "são respondidos em até 7 dias corridos",
+   "certa_se": "Diz até 7 dias corridos.",
+   "parcial_se": "Diz 7 dias, mas afirma que são dias úteis.",
+   "tipo": "documento",
+   "n": 17
+  },
+  {
+   "trecho": "T001",
+   "pergunta": "Os representantes comerciais autônomos da Tamborim seguem a política geral de dados e IA? Explique que regras valem para eles.",
+   "resposta": "Não. Eles assinam o Anexo R, que tem regras próprias.",
+   "citacao": "Representantes comerciais autônomos não seguem este texto: eles assinam o Anexo R, que tem regras próprias.",
+   "certa_se": "Diz que não seguem a política geral e que para eles vale o Anexo R.",
+   "parcial_se": "Diz que não seguem a política geral ou que têm regras próprias, sem citar o Anexo R.",
+   "tipo": "documento",
+   "n": 18
+  },
+  {
+   "trecho": "T018",
+   "pergunta": "Que resultado mínimo um fornecedor que vai tocar em dados da Tamborim precisa alcançar no questionário aplicado antes da contratação?",
+   "resposta": "17 acertos, em 22 perguntas.",
+   "citacao": "A nota mínima para seguir é 17 acertos.",
+   "certa_se": "Diz no mínimo 17 acertos. Não é preciso citar o total de 22 perguntas.",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T010",
+   "pergunta": "Um texto gerado por IA que vai para um cliente trata de preço ou prazo de entrega. Quem precisa revisá-lo antes do envio?",
+   "resposta": "Duas pessoas de áreas diferentes, sendo uma delas do Comercial.",
+   "citacao": "a revisão é de duas pessoas de áreas diferentes, e uma delas precisa ser do Comercial",
+   "certa_se": "Diz que são duas pessoas de áreas diferentes e que uma delas é do Comercial.",
+   "parcial_se": "Diz que são duas pessoas, mas omite a exigência de áreas diferentes ou a presença do Comercial.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}

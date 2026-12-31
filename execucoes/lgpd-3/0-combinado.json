@@ -1,0 +1,17 @@
+{
+ "documento": "lgpd-capitulos-1-a-3.md",
+ "estudar_de": "lgpd-capitulos-1-a-3.md",
+ "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), Capítulos I a III",
+ "semente": 3,
+ "modelo": "claude-opus-5-6",
+ "corretor": "claude-sonnet-5-6",
+ "tamanho_das_notas": 0.5,
+ "criterios": {
+  "acerto_minimo": 0.8,
+  "armadilhas_minimo": 0.8,
+  "ganho_minimo": 0.3,
+  "prova_valida_minimo": 0.85
+ },
+ "trechos": 68,
+ "sha256_documento": "dfb7a9a30f4a7bec3f6a2f683204e203ddb954733da59246ec9b09f433a81c61"
+}

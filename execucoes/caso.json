@@ -1,0 +1,35 @@
+[
+ {
+  "prova": "agente-antes",
+  "veredito": "reprovada",
+  "base": [
+   {
+    "id": 1,
+    "titulo": "Política de Dados e Inteligência Artificial da Tamborim Papéis, versão 2.0",
+    "veredito": "sem_prova",
+    "notas": 27,
+    "em_uso": 1
+   }
+  ]
+ },
+ {
+  "prova": "agente-depois",
+  "veredito": "aprovada",
+  "base": [
+   {
+    "id": 1,
+    "titulo": "Política de Dados e Inteligência Artificial da Tamborim Papéis, versão 2.0",
+    "veredito": "sem_prova",
+    "notas": 27,
+    "em_uso": 0
+   },
+   {
+    "id": 2,
+    "titulo": "Política de Dados e Inteligência Artificial da Tamborim Papéis, versão 3.0",
+    "veredito": "aprovada",
+    "notas": 24,
+    "em_uso": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,225 @@
+{
+ "chave": {
+  "1": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "3": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "4": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "5": {
+   "A": "com_documento"
+  },
+  "7": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "8": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "9": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "10": {
+   "A": "com_documento"
+  },
+  "11": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "13": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "14": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "15": {
+   "A": "com_documento"
+  },
+  "16": {
+   "A": "com_documento",
+   "B": "so_notas"
+  },
+  "19": {
+   "A": "so_notas",
+   "B": "com_documento"
+  },
+  "20": {
+   "A": "com_documento",
+   "B": "so_notas"
+  }
+ },
+ "correcoes": [
+  {
+   "n": 1,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Traz o limite de R$ 4.000 e recusa nunca automática."
+  },
+  {
+   "n": 1,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Traz o limite de R$ 4.000 e recusa nunca automática."
+  },
+  {
+   "n": 3,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Prazo de 7 dias, motivo e quem decidiu."
+  },
+  {
+   "n": 3,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Prazo de 7 dias, motivo e quem decidiu."
+  },
+  {
+   "n": 4,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Ramal 7070 e até duas horas."
+  },
+  {
+   "n": 4,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Ramal 7070 e até duas horas."
+  },
+  {
+   "n": 5,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "18 meses e antecipação por lei nova."
+  },
+  {
+   "n": 7,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita autorização do Núcleo e aceite da gerência criadora."
+  },
+  {
+   "n": 7,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cita os dois requisitos; acréscimo não contradiz o gabarito."
+  },
+  {
+   "n": 8,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Somente ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 8,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Somente ferramentas da Estante com selo verde."
+  },
+  {
+   "n": 9,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Curso e prova com mínimo de 80%."
+  },
+  {
+   "n": 9,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Curso e prova com nota mínima de 80%."
+  },
+  {
+   "n": 10,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Primeiro nome e cidade, sem outros dados."
+  },
+  {
+   "n": 11,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Trata como Folha Kraft, restrito."
+  },
+  {
+   "n": 11,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Trata como Folha Kraft, restrito."
+  },
+  {
+   "n": 13,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Exige o termo de eliminação assinado."
+  },
+  {
+   "n": 13,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Exige o termo de eliminação antes do último pagamento."
+  },
+  {
+   "n": 14,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Concordância de todos e apagamento em até dez dias."
+  },
+  {
+   "n": 14,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Concordância de todos e apagamento em até dez dias."
+  },
+  {
+   "n": 15,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cita os quatro itens da ficha."
+  },
+  {
+   "n": 16,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Cinco dias úteis e limite anterior mantido."
+  },
+  {
+   "n": 16,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Cinco dias úteis e limite anterior mantido."
+  },
+  {
+   "n": 19,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas em incidente aberto."
+  },
+  {
+   "n": 19,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Só o Núcleo, apenas em incidente aberto."
+  },
+  {
+   "n": 20,
+   "letra": "A",
+   "nota": "certa",
+   "motivo": "Conversa e curso; repetição suspende acesso por 30 dias."
+  },
+  {
+   "n": 20,
+   "letra": "B",
+   "nota": "certa",
+   "motivo": "Conversa e curso; repetição suspende acesso por 30 dias."
+  }
+ ]
+}

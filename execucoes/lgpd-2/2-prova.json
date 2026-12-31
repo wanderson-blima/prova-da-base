@@ -1,0 +1,185 @@
+{
+ "perguntas": [
+  {
+   "trecho": "T047",
+   "pergunta": "Quais informações o controlador que trata dados pessoais de crianças precisa manter públicas?",
+   "resposta": "Os tipos de dados coletados, a forma de sua utilização e os procedimentos para o exercício dos direitos do titular.",
+   "citacao": "os controladores deverão manter pública a informação sobre os tipos de dados coletados, a forma de sua utilização e os procedimentos para o exercício dos direitos a que se refere o art. 18 desta Lei",
+   "certa_se": "Cita os três itens: tipos de dados coletados, forma de utilização e procedimentos para exercer os direitos.",
+   "parcial_se": "Cita um ou dois dos três itens.",
+   "tipo": "documento",
+   "n": 1
+  },
+  {
+   "pergunta": "Qual é o valor máximo da multa que uma empresa pode receber por descumprir as regras de proteção de dados pessoais?",
+   "por_que": "Os Capítulos I a III não tratam de sanções administrativas nem fixam multas; só mencionam a determinação de término do tratamento e a possibilidade de auditoria.",
+   "tipo": "armadilha",
+   "n": 2
+  },
+  {
+   "trecho": "T066",
+   "pergunta": "O que a autoridade nacional pode fazer se o controlador alegar segredo comercial e industrial para não explicar os critérios de uma decisão automatizada?",
+   "resposta": "Pode realizar auditoria para verificar aspectos discriminatórios no tratamento automatizado de dados pessoais.",
+   "citacao": "a autoridade nacional poderá realizar auditoria para verificação de aspectos discriminatórios em tratamento automatizado de dados pessoais",
+   "certa_se": "Diz que pode realizar auditoria para verificar aspectos discriminatórios.",
+   "parcial_se": "Menciona a auditoria ou fiscalização, mas não que ela se destina a verificar discriminação.",
+   "tipo": "documento",
+   "n": 3
+  },
+  {
+   "trecho": "T038",
+   "pergunta": "Em relação a quais serviços a lei admite, por exceção, que controladores compartilhem dados de saúde com objetivo de vantagem econômica?",
+   "resposta": "Prestação de serviços de saúde, assistência farmacêutica e assistência à saúde, incluídos os serviços auxiliares de diagnose e terapia, em benefício dos interesses dos titulares.",
+   "citacao": "exceto nas hipóteses relativas a prestação de serviços de saúde, de assistência farmacêutica e de assistência à saúde, desde que observado o § 5º deste artigo, incluídos os serviços auxiliares de diagnose e terapia, em benefício dos interesses dos titulares de dados",
+   "certa_se": "Cita serviços de saúde, assistência farmacêutica e assistência à saúde. Os serviços auxiliares de diagnose e terapia são complemento não exigido.",
+   "parcial_se": "Cita um ou dois dos três serviços.",
+   "tipo": "documento",
+   "n": 4
+  },
+  {
+   "trecho": "T008",
+   "pergunta": "Em que situação uma empresa privada pode tratar dados pessoais destinados exclusivamente à segurança pública ou à defesa nacional?",
+   "resposta": "Somente em procedimentos sob tutela de pessoa jurídica de direito público, com informe específico à autoridade nacional e respeitado o limite sobre tratar a totalidade do banco de dados.",
+   "citacao": "É vedado o tratamento dos dados a que se refere o inciso III do caput deste artigo por pessoa de direito privado, exceto em procedimentos sob tutela de pessoa jurídica de direito público",
+   "certa_se": "Diz que só é permitido em procedimentos sob tutela de pessoa jurídica de direito público (poder público).",
+   "parcial_se": "Diz que a regra é a proibição e que há exceção, ou cita só o informe à autoridade nacional, sem mencionar a tutela do poder público.",
+   "tipo": "documento",
+   "n": 5
+  },
+  {
+   "pergunta": "Em que casos o operador responde solidariamente pelos danos causados ao titular dos dados?",
+   "por_que": "O documento define o operador, mas não disciplina responsabilidade civil, solidariedade ou ressarcimento de danos.",
+   "tipo": "armadilha",
+   "n": 6
+  },
+  {
+   "trecho": "T022",
+   "pergunta": "Que condições devem ser observadas para usar, com uma nova finalidade, dados pessoais de acesso público ou que o próprio titular tornou manifestamente públicos?",
+   "resposta": "Observar propósitos legítimos e específicos para o novo tratamento, preservar os direitos do titular e respeitar os fundamentos e princípios da lei.",
+   "citacao": "poderá ser realizado para novas finalidades, desde que observados os propósitos legítimos e específicos para o novo tratamento e a preservação dos direitos do titular, assim como os fundamentos e os princípios previstos nesta Lei",
+   "certa_se": "Menciona propósitos legítimos e específicos para o novo tratamento, preservação dos direitos do titular e respeito aos fundamentos ou princípios da lei.",
+   "parcial_se": "Menciona uma ou duas dessas condições.",
+   "tipo": "documento",
+   "n": 7
+  },
+  {
+   "trecho": "T043",
+   "pergunta": "Quando um órgão de pesquisa acessa bases de dados pessoais para estudos em saúde pública, onde os dados podem ser tratados e para que finalidade?",
+   "resposta": "Exclusivamente dentro do próprio órgão, em ambiente controlado e seguro, e estritamente para a realização de estudos e pesquisas.",
+   "citacao": "serão tratados exclusivamente dentro do órgão e estritamente para a finalidade de realização de estudos e pesquisas e mantidos em ambiente controlado e seguro",
+   "certa_se": "Diz que o tratamento ocorre exclusivamente dentro do órgão e apenas para a realização de estudos e pesquisas.",
+   "parcial_se": "Acerta só o local (dentro do órgão ou em ambiente controlado e seguro) ou só a finalidade.",
+   "tipo": "documento",
+   "n": 8
+  },
+  {
+   "trecho": "T003",
+   "pergunta": "Quais fundamentos de natureza econômica sustentam a disciplina da proteção de dados pessoais no Brasil, ao lado da privacidade e dos direitos humanos?",
+   "resposta": "O desenvolvimento econômico e tecnológico e a inovação; a livre iniciativa, a livre concorrência e a defesa do consumidor.",
+   "citacao": "V - o desenvolvimento econômico e tecnológico e a inovação;\nVI - a livre iniciativa, a livre concorrência e a defesa do consumidor; e",
+   "certa_se": "Menciona o desenvolvimento econômico e tecnológico ou a inovação e também a livre iniciativa ou a livre concorrência. A defesa do consumidor não é exigida.",
+   "parcial_se": "Menciona só um desses dois grupos, ou apenas a defesa do consumidor.",
+   "tipo": "documento",
+   "n": 9
+  },
+  {
+   "trecho": "T044",
+   "pergunta": "Um órgão de pesquisa que usa dados pessoais em estudo de saúde pública pode transferi-los a terceiros ou revelá-los ao divulgar os resultados?",
+   "resposta": "Não. A transferência a terceiro não é permitida em circunstância alguma, e a divulgação dos resultados em nenhuma hipótese pode revelar dados pessoais.",
+   "citacao": "em nenhuma hipótese poderá revelar dados pessoais.\n§ 2º O órgão de pesquisa será o responsável pela segurança da informação prevista no caput deste artigo, não permitida, em circunstância alguma, a transferência dos dados a terceiro.",
+   "certa_se": "Diz que as duas condutas são proibidas, sem exceção.",
+   "parcial_se": "Acerta a proibição de apenas uma das condutas, ou afirma que ambas são proibidas mas admite exceções.",
+   "tipo": "documento",
+   "n": 10
+  },
+  {
+   "trecho": "T041",
+   "pergunta": "Que fatores objetivos devem ser considerados para avaliar se o esforço de reverter a anonimização de um dado é razoável?",
+   "resposta": "Fatores como o custo e o tempo necessários para a reversão, de acordo com as tecnologias disponíveis, e a utilização exclusiva de meios próprios.",
+   "citacao": "deve levar em consideração fatores objetivos, tais como custo e tempo necessários para reverter o processo de anonimização, de acordo com as tecnologias disponíveis, e a utilização exclusiva de meios próprios",
+   "certa_se": "Cita custo e tempo e ao menos um destes: tecnologias disponíveis ou uso exclusivo de meios próprios.",
+   "parcial_se": "Cita apenas custo e tempo, ou só um ou dois fatores isolados.",
+   "tipo": "documento",
+   "n": 11
+  },
+  {
+   "pergunta": "Por quanto tempo o controlador deve guardar o registro que comprova o consentimento do titular?",
+   "por_que": "O documento atribui ao controlador o ônus da prova do consentimento, mas não fixa prazo de guarda desse registro.",
+   "tipo": "armadilha",
+   "n": 12
+  },
+  {
+   "trecho": "T014",
+   "pergunta": "Que requisitos uma entidade privada precisa cumprir para ser considerada órgão de pesquisa pela legislação de proteção de dados?",
+   "resposta": "Não ter fins lucrativos, ser legalmente constituída sob as leis brasileiras, ter sede e foro no País e incluir a pesquisa básica ou aplicada, de caráter histórico, científico, tecnológico ou estatístico, em sua missão institucional ou objetivo social ou estatutário.",
+   "citacao": "pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico",
+   "certa_se": "Cita a ausência de fins lucrativos, a constituição sob as leis brasileiras ou sede e foro no País, e a pesquisa na missão ou no objetivo social ou estatutário.",
+   "parcial_se": "Cita um ou dois desses três requisitos.",
+   "tipo": "documento",
+   "n": 13
+  },
+  {
+   "trecho": "T028",
+   "pergunta": "O que acontece com o consentimento quando as informações dadas ao titular eram enganosas ou não foram apresentadas previamente com transparência?",
+   "resposta": "O consentimento é considerado nulo.",
+   "citacao": "esse será considerado nulo caso as informações fornecidas ao titular tenham conteúdo enganoso ou abusivo ou não tenham sido apresentadas previamente com transparência, de forma clara e inequívoca",
+   "certa_se": "Diz que o consentimento é nulo (ou sem validade).",
+   "parcial_se": "",
+   "tipo": "documento",
+   "n": 14
+  },
+  {
+   "trecho": "T017",
+   "pergunta": "Em que condições dados pessoais não sensíveis podem ser tratados com base na execução de um contrato?",
+   "resposta": "Quando o tratamento for necessário para executar o contrato ou procedimentos preliminares a ele relacionados, sendo o titular parte do contrato e a pedido dele.",
+   "citacao": "V - quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido do titular dos dados;",
+   "certa_se": "Diz que o tratamento deve ser necessário ao contrato ou a seus procedimentos preliminares, que o titular deve ser parte e que deve haver pedido do titular.",
+   "parcial_se": "Menciona a necessidade para o contrato, mas omite que o titular deve ser parte ou que deve haver pedido dele.",
+   "tipo": "documento",
+   "n": 15
+  },
+  {
+   "trecho": "T057",
+   "pergunta": "Quem pode apresentar o requerimento para exercer os direitos do titular de dados, e a quem ele deve ser dirigido?",
+   "resposta": "O próprio titular ou um representante legalmente constituído, por requerimento expresso dirigido a agente de tratamento.",
+   "citacao": "Os direitos previstos neste artigo serão exercidos mediante requerimento expresso do titular ou de representante legalmente constituído, a agente de tratamento.",
+   "certa_se": "Diz que pode ser o titular ou seu representante legalmente constituído e que o pedido se dirige a agente de tratamento (controlador ou operador).",
+   "parcial_se": "Acerta só quem pode requerer ou só o destinatário, ou cita apenas o controlador como destinatário.",
+   "tipo": "documento",
+   "n": 16
+  },
+  {
+   "pergunta": "Quais empresas estão dispensadas de indicar um encarregado pelo tratamento de dados pessoais?",
+   "por_que": "O documento apenas define o encarregado; não trata de dispensa da indicação nem de critérios como porte ou volume de dados.",
+   "tipo": "armadilha",
+   "n": 17
+  },
+  {
+   "pergunta": "Com que frequência o controlador deve atualizar o relatório de impacto à proteção de dados pessoais?",
+   "por_que": "O documento define o relatório e diz quando a autoridade pode ou deve solicitá-lo, mas não estabelece periodicidade de atualização.",
+   "tipo": "armadilha",
+   "n": 18
+  },
+  {
+   "trecho": "T052",
+   "pergunta": "Quais situações determinam o término do tratamento de dados pessoais?",
+   "resposta": "Finalidade alcançada ou dados que deixaram de ser necessários ou pertinentes; fim do período de tratamento; comunicação do titular, inclusive revogação do consentimento, resguardado o interesse público; e determinação da autoridade nacional por violação da lei.",
+   "citacao": "I - verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes ao alcance da finalidade específica almejada;\nII - fim do período de tratamento;\nIII - comunicação do titular, inclusive no exercício de seu direito de revogação do consentimento conforme disposto no § 5º do art. 8º desta Lei, resguardado o interesse público; ou\nIV - determinação da autoridade nacional, quando houver violação ao disposto nesta Lei.",
+   "certa_se": "Cita as quatro situações: finalidade alcançada ou dados desnecessários, fim do período, comunicação do titular ou revogação, e determinação da autoridade nacional.",
+   "parcial_se": "Cita duas ou três das quatro situações.",
+   "tipo": "documento",
+   "n": 19
+  },
+  {
+   "trecho": "T055",
+   "pergunta": "O que o titular pode exigir do controlador quando seus dados são desnecessários, excessivos ou tratados em desacordo com a lei?",
+   "resposta": "A anonimização, o bloqueio ou a eliminação desses dados.",
+   "citacao": "IV - anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto nesta Lei;",
+   "certa_se": "Cita as três medidas: anonimização, bloqueio e eliminação.",
+   "parcial_se": "Cita uma ou duas das três medidas.",
+   "tipo": "documento",
+   "n": 20
+  }
+ ],
+ "derrubadas": []
+}
