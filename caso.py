@@ -15,11 +15,11 @@ import threading
 from pathlib import Path
 
 from agente import Agente, servir
-from prova_da_base.documento import ler
-from prova_da_base.executar import PeloEndereco, executar
-from prova_da_base.guardar import Base
-from prova_da_base.modelos import criar
-from prova_da_base.relatorio import escrever
+from teste_de_conhecimento.documento import ler
+from teste_de_conhecimento.executar import PeloEndereco, executar
+from teste_de_conhecimento.guardar import Base
+from teste_de_conhecimento.modelos import criar
+from teste_de_conhecimento.relatorio import escrever
 
 RAIZ = Path(__file__).parent
 NOVA, VELHA, EXECUCOES = RAIZ / "documentos/politica-3.0.md", RAIZ / "documentos/politica-2.0.md", RAIZ / "execucoes"

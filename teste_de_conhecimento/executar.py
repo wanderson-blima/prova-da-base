@@ -281,7 +281,7 @@ def perguntar(pasta, titulo: str, notas: list[dict], pergunta: str, antes: list[
 
 class PeloEndereco:
     """Um agente que atende por HTTP: recebe {"pergunta": ...} e devolve {"resposta": ...}. Se ele pedir senha, ela vem da
-    variável PROVA_AGENTE_TOKEN e não aparece em lugar nenhum."""
+    variável TESTE_AGENTE_TOKEN e não aparece em lugar nenhum."""
 
     def __init__(self, endereco: str):
         partes = urlparse(endereco)
@@ -291,7 +291,7 @@ class PeloEndereco:
 
     def __call__(self, pergunta: str) -> dict:
         cabecalhos = {"Content-Type": "application/json"}
-        if senha := os.environ.get("PROVA_AGENTE_TOKEN"):
+        if senha := os.environ.get("TESTE_AGENTE_TOKEN"):
             cabecalhos["Authorization"] = f"Bearer {senha}"
         pedido = Request(self.endereco, json.dumps({"pergunta": pergunta}, ensure_ascii=False).encode(), cabecalhos)
         try:

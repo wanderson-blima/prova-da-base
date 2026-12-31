@@ -1,8 +1,8 @@
-# Prova da base
+# Teste de Conhecimento da IA
 
-**[Abrir a página](https://wanderson-blima.github.io/prova-da-base/)** com a arquitetura, as provas gravadas e o chat para testar sem instalar nada.
+**[Abrir a página](https://wanderson-blima.github.io/teste-de-conhecimento-ia/)** com a arquitetura, as provas gravadas e o chat para testar sem instalar nada.
 
-**A IA aprendeu o documento ou está inventando?** Criei uma prova que fica entre o documento e os agentes que respondem com ele. A base nova só vai para uso depois de passar, e o agente que já está no ar também é testado quando o documento muda.
+**A IA aprendeu o documento ou está inventando?** Criei este teste para sabermos isso, e ele é uma prova que fica entre o documento e os agentes que respondem com ele. A base nova só vai para uso depois de passar, e o agente que já está no ar também é testado quando o documento muda.
 
 Quem trabalha com dados já testa uma tabela antes de publicar, e aqui fazemos o mesmo com o conhecimento que a IA usa.
 
@@ -17,7 +17,7 @@ Um modelo estuda o documento, escreve notas e depois faz a mesma prova de 20 per
 
 ## Onde a prova entra numa arquitetura
 
-<a href="https://wanderson-blima.github.io/prova-da-base/"><img src="docs/arquitetura.jpg" alt="Documento, prova, base e agente em sequência. O documento novo diz 7 dias, a prova aprova as notas com 97%, a versão 3.0 entra em uso na base e a 2.0 vai para o histórico."></a>
+<a href="https://wanderson-blima.github.io/teste-de-conhecimento-ia/"><img src="docs/arquitetura.jpg" alt="Documento, prova, base e agente em sequência. O documento novo diz 7 dias, a prova aprova as notas com 97%, a versão 3.0 entra em uso na base e a 2.0 vai para o histórico."></a>
 
 | Parte | O que faz | Onde está |
 |---|---|---|
@@ -41,7 +41,7 @@ python base.py voltar 1                        # volta para uma versão do hist�
 | Porta | Para quem | Como |
 |---|---|---|
 | HTTP | WhatsApp, Google Chat, portal ou aplicativo | `python agente.py` e um `POST` em `/perguntar`, que devolve a resposta e as notas usadas |
-| MCP | Claude, Copilot e outros agentes que falam MCP | `pip install mcp` e `claude mcp add prova-da-base -- python /caminho/para/servidor_mcp.py` |
+| MCP | Claude, Copilot e outros agentes que falam MCP | `pip install mcp` e `claude mcp add teste-de-conhecimento-ia -- python /caminho/para/servidor_mcp.py` |
 | SQL | painel e auditoria | qualquer leitor de SQLite no `base.sqlite` |
 
 As três leem a versão em uso, então quando uma nova é liberada ninguém precisa mexer nos agentes. A ligação com cada canal, como o WhatsApp, fica por conta de quem instala.
@@ -66,7 +66,7 @@ O agente não precisa ter sido feito aqui. Ele só precisa receber `{"pergunta":
 python rodar.py politica.docx --agente http://127.0.0.1:8770/perguntar
 ```
 
-Se o endereço pedir uma chave, coloque em `PROVA_AGENTE_TOKEN`, que vai no cabeçalho `Authorization`.
+Se o endereço pedir uma chave, coloque em `TESTE_AGENTE_TOKEN`, que vai no cabeçalho `Authorization`.
 
 ## O mesmo agente, antes e depois
 
@@ -97,13 +97,13 @@ As nove provas somaram 68 pedidos e cerca de US$ 6,10 pela tabela da API, de 1 m
 
 ## Ver sem instalar
 
-<a href="https://wanderson-blima.github.io/prova-da-base/conversar.html"><img src="docs/chat.jpg" width="380" alt="Tela do chat: o agente responde 15 dias, a prova mostra que está errada e a nota aponta para o documento antigo."></a>
+<a href="https://wanderson-blima.github.io/teste-de-conhecimento-ia/conversar.html"><img src="docs/chat.jpg" width="380" alt="Tela do chat: o agente responde 15 dias, a prova mostra que está errada e a nota aponta para o documento antigo."></a>
 
-A [página](https://wanderson-blima.github.io/prova-da-base/) mostra as execuções gravadas, com cada pergunta, cada resposta e cada correção. No [chat](https://wanderson-blima.github.io/prova-da-base/conversar.html) dá para conversar com o agente sobre os três documentos de exemplo, e ali ele repete as respostas que ficaram gravadas, então não gasta nada nem precisa de chave. Quem já baixou o projeto pode abrir os mesmos arquivos em `docs/`, sem internet.
+A [página](https://wanderson-blima.github.io/teste-de-conhecimento-ia/) mostra as execuções gravadas, com cada pergunta, cada resposta e cada correção. No [chat](https://wanderson-blima.github.io/teste-de-conhecimento-ia/conversar.html) dá para conversar com o agente sobre os três documentos de exemplo, e ali ele repete as respostas que ficaram gravadas, então não gasta nada nem precisa de chave. Quem já baixou o projeto pode abrir os mesmos arquivos em `docs/`, sem internet.
 
 ## Testar com um documento seu
 
-1. [Baixe o projeto](https://wanderson-blima.github.io/prova-da-base/prova-da-base.zip) e descompacte a pasta.
+1. [Baixe o projeto](https://wanderson-blima.github.io/teste-de-conhecimento-ia/teste-de-conhecimento-ia.zip) e descompacte a pasta.
 2. No Windows, dê dois cliques em `iniciar.bat`. Ele pode perguntar se você confia no arquivo, porque veio da internet. No Mac ou no Linux, rode `sh iniciar.sh`. Na primeira vez ele prepara um ambiente só deste projeto, em `.venv`.
 3. Na tela que abre, mande o documento em PDF, Word, `.md` ou `.txt`. O custo aparece antes de gastar.
 
@@ -160,7 +160,7 @@ A ideia foi deixar com o código tudo o que ele consegue conferir, e com o model
 
 Cada etapa vira um arquivo em `execucoes/`, travado com SHA-256. Se um arquivo mudar depois de pronto, a execução é anulada.
 
-Os critérios estão em `prova_da_base/decidir.py`: 80% de acerto só com as notas, 4 de 5 armadilhas evitadas e 30 pontos acima de quem respondeu sem material.
+Os critérios estão em `teste_de_conhecimento/decidir.py`: 80% de acerto só com as notas, 4 de 5 armadilhas evitadas e 30 pontos acima de quem respondeu sem material.
 
 ## O que os pilotos mudaram
 

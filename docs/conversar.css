@@ -89,9 +89,9 @@ svg { display: block; overflow: visible; }
   #p-doc, #p-notas, #p-prova h3, .dica { display: none; } #p-prova { grid-column: 1 / -1; margin-top: .6rem; } .grade { grid-template-columns: repeat(20, 1fr); gap: .25rem; } .grade button { pointer-events: none; }
 }
 @media (max-width: 40rem) {
-  .topo { padding: 0 1.25rem; min-height: 3.5rem; gap: .75rem; } .modo { display: none; } .por-onde { min-width: 0; } .por-onde span { display: none; } .por-onde select { width: 100%; max-width: 11rem; }
+  .topo { padding: 0 1.25rem; min-height: 3.5rem; gap: .75rem; } .modo, .resto { display: none; } .casa { flex: none; } .nome { white-space: normal; width: 10.5rem; line-height: 1.15; } .por-onde { min-width: 0; } .por-onde span { display: none; } .por-onde select { width: 100%; max-width: 11rem; }
   #rolo { padding: 1.4rem 1.25rem .6rem; } #escrever { width: calc(100% - 1.5rem); margin-bottom: .75rem; }
   .placar { grid-template-columns: auto 1fr; gap: .3rem .7rem; } .placar b { text-align: left; } .placar svg { grid-column: 1 / -1; margin-bottom: .6rem; }
   .acoes, .acoes > * { width: 100%; }
 }
-@media (max-width: 23rem) { .painel { grid-template-columns: 1fr; } .painel h2 { display: none; } .baixar { padding: 0 .8rem; font-size: .875rem; } .casa { gap: .5rem; } }
+@media (max-width: 23rem) { .painel { grid-template-columns: 1fr; } .painel h2 { display: none; } .baixar { padding: 0 .8rem; font-size: .875rem; } .casa { gap: .5rem; } .topo:has(.por-onde:not([hidden])) { flex-wrap: wrap; gap: 0; padding-bottom: .6rem; } .por-onde { width: 100%; } .por-onde select { max-width: none; } }

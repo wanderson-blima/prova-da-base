@@ -1,4 +1,4 @@
-/* Página da Prova da base. Cores e letra vêm de base/identidade.css. */
+/* Página do Teste de Conhecimento da IA. Cores e letra vêm de base/identidade.css. */
 * { box-sizing: border-box; }
 html { color-scheme: light; scrollbar-color: var(--placa-luz) var(--ardosia); }
 body { margin: 0; background: var(--ardosia); font: 400 1.0625rem/1.6 var(--letra); font-synthesis: none; }

@@ -24,11 +24,11 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
 from montar_pagina import bastidores
-from prova_da_base.arquivos import TIPOS, ArquivoNaoServe
-from prova_da_base.documento import ler
-from prova_da_base.executar import TetoDeGasto, estimar, executar, perguntar
-from prova_da_base.modelos import PRECOS, ErroDoModelo, criar
-from prova_da_base.relatorio import carregar, escrever, por_pergunta
+from teste_de_conhecimento.arquivos import TIPOS, ArquivoNaoServe
+from teste_de_conhecimento.documento import ler
+from teste_de_conhecimento.executar import TetoDeGasto, estimar, executar, perguntar
+from teste_de_conhecimento.modelos import PRECOS, ErroDoModelo, criar
+from teste_de_conhecimento.relatorio import carregar, escrever, por_pergunta
 
 RAIZ = Path(__file__).parent
 MAX_ARQUIVO = 25_000_000

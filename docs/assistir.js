@@ -4,7 +4,7 @@ const { Mesa, ALTURA, sorteio } = MesaDosBlocos;
 const parametros = new URLSearchParams(location.search), GRAVAR = parametros.has("gravar");
 const $ = (id) => document.getElementById(id);
 const CASOS = {
-  politica: { nome: "Base em dia", pergunta: 17, armadilha: 16, nota: 13, abre: "A IA aprendeu o documento ou está inventando?", sub: "Criei uma prova para sabermos isso antes de confiar na base, e aqui ela roda com a política de dados de uma empresa fictícia." },
+  politica: { nome: "Base em dia", pergunta: 17, armadilha: 16, nota: 13, abre: "A IA aprendeu o documento ou está inventando?", sub: "Criei o Teste de Conhecimento da IA para sabermos isso antes de confiar na base, e aqui ele roda com a política de dados de uma empresa fictícia." },
   antiga: { nome: "Base desatualizada", pergunta: 17, armadilha: 16, nota: 16, abre: "E se a base da sua IA estiver desatualizada?", sub: "Para testar, ela estudou a versão antiga de uma política e fez a prova da versão nova." },
   lgpd: { nome: "Lei conhecida", pergunta: 13, armadilha: 1, nota: 30, abre: "Toda IA precisa de uma base de conhecimento?", sub: "Testei com a LGPD, artigos 1º a 22, que o modelo já conhecia antes de estudar." },
 };

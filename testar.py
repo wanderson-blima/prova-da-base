@@ -19,14 +19,14 @@ from agente import NAO_SEI, Agente
 from agente import servir as servir_agente
 from app import App, explicar, servir
 from montar_pagina import PACOTE, achar_proibido, do_pacote
-from prova_da_base.arquivos import ArquivoNaoServe, juntar_linhas, texto_de
-from prova_da_base.decidir import decidir, medir
-from prova_da_base.documento import citacao_existe, dividir, ler, sortear
-from prova_da_base.etapas import sem_versao
-from prova_da_base.executar import Execucao, PeloEndereco, TetoDeGasto, executar, perguntar
-from prova_da_base.guardar import Base, NaoLiberada
-from prova_da_base.modelos import Anthropic, ErroDoModelo, Pedido, Resposta, Simulado
-from prova_da_base.relatorio import escrever
+from teste_de_conhecimento.arquivos import ArquivoNaoServe, juntar_linhas, texto_de
+from teste_de_conhecimento.decidir import decidir, medir
+from teste_de_conhecimento.documento import citacao_existe, dividir, ler, sortear
+from teste_de_conhecimento.etapas import sem_versao
+from teste_de_conhecimento.executar import Execucao, PeloEndereco, TetoDeGasto, executar, perguntar
+from teste_de_conhecimento.guardar import Base, NaoLiberada
+from teste_de_conhecimento.modelos import Anthropic, ErroDoModelo, Pedido, Resposta, Simulado
+from teste_de_conhecimento.relatorio import escrever
 
 DOCS = Path(__file__).parent / "documentos"
 ATUAL, ANTIGA = DOCS / "politica-3.0.md", DOCS / "politica-2.0.md"
@@ -373,8 +373,8 @@ class Guardada(ComPasta):
 
         self.prova("boa")
         self.base.publicar(self.pasta / "boa")
-        os.environ["PROVA_BASE"] = str(self.pasta / "base.sqlite")
-        self.addCleanup(os.environ.pop, "PROVA_BASE")
+        os.environ["TESTE_BASE"] = str(self.pasta / "base.sqlite")
+        self.addCleanup(os.environ.pop, "TESTE_BASE")
         sys.modules.pop("servidor_mcp", None)
         import servidor_mcp
 

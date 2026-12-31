@@ -14,13 +14,13 @@ import argparse
 import sys
 from pathlib import Path
 
-from prova_da_base.arquivos import ArquivoNaoServe
-from prova_da_base.documento import ler
-from prova_da_base.decidir import LIBERA
-from prova_da_base.executar import PeloEndereco, TetoDeGasto, estimar, executar
-from prova_da_base.guardar import Base
-from prova_da_base.modelos import PRECOS, ErroDoModelo, criar
-from prova_da_base.relatorio import NOMES, TITULOS, escrever, pct
+from teste_de_conhecimento.arquivos import ArquivoNaoServe
+from teste_de_conhecimento.documento import ler
+from teste_de_conhecimento.decidir import LIBERA
+from teste_de_conhecimento.executar import PeloEndereco, TetoDeGasto, estimar, executar
+from teste_de_conhecimento.guardar import Base
+from teste_de_conhecimento.modelos import PRECOS, ErroDoModelo, criar
+from teste_de_conhecimento.relatorio import NOMES, TITULOS, escrever, pct
 
 
 def main() -> int:

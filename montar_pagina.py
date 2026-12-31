@@ -8,11 +8,11 @@ import sys
 import zipfile
 from pathlib import Path
 
-from prova_da_base.documento import dividir
-from prova_da_base.relatorio import carregar, por_pergunta
+from teste_de_conhecimento.documento import dividir
+from teste_de_conhecimento.relatorio import carregar, por_pergunta
 
 RAIZ = Path(__file__).parent
-PACOTE = RAIZ / "docs" / "prova-da-base.zip"
+PACOTE = RAIZ / "docs" / "teste-de-conhecimento-ia.zip"
 # Nada que identifique a máquina ou a conta de quem gravou pode ir para a página.
 PROIBIDO = re.compile(r"\b[A-Za-z]:[\\/]|/Users/|/home/|sk-ant-|[\w.+-]+@(?!tamborim\.example)[\w-]+\.\w+", re.I)
 
@@ -81,9 +81,9 @@ def montar(pasta_das_execucoes: Path, destino: Path) -> None:
 def do_pacote() -> dict[str, Path]:
     """O que a pessoa baixa: o projeto inteiro, menos os vídeos e o que é de cada computador."""
     soltos = [RAIZ / n for n in ("README.md", "LICENSE", "requirements.txt", ".gitignore", ".gitattributes", "iniciar.bat", "iniciar.sh")] + list(RAIZ.glob("*.py"))
-    pastas = [a for p in ("prova_da_base", "documentos", "docs", "execucoes") for a in (RAIZ / p).rglob("*")]
+    pastas = [a for p in ("teste_de_conhecimento", "documentos", "docs", "execucoes") for a in (RAIZ / p).rglob("*")]
     fora = lambda a: "__pycache__" in a.parts or a == PACOTE or any(p.startswith("simulado-") for p in a.parts)  # noqa: E731
-    return {f"prova-da-base/{a.relative_to(RAIZ).as_posix()}": a for a in sorted(soltos + pastas) if a.is_file() and not fora(a)}
+    return {f"teste-de-conhecimento-ia/{a.relative_to(RAIZ).as_posix()}": a for a in sorted(soltos + pastas) if a.is_file() and not fora(a)}
 
 
 def empacotar(destino: Path = PACOTE) -> None:

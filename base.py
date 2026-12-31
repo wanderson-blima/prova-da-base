@@ -10,7 +10,7 @@ import json
 import sys
 from pathlib import Path
 
-from prova_da_base.guardar import Base, NaoLiberada
+from teste_de_conhecimento.guardar import Base, NaoLiberada
 
 NOMES = {"aprovada": "aprovada na prova", "dispensavel": "aprovada, mas o modelo já sabia", "sem_prova": "sem prova"}
 

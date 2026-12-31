@@ -1,7 +1,7 @@
 """Entrega a base em uso para qualquer agente que fale MCP, como o Claude Code, o Claude Desktop ou o Copilot.
 
     pip install mcp
-    claude mcp add prova-da-base -- python /caminho/para/servidor_mcp.py
+    claude mcp add teste-de-conhecimento-ia -- python /caminho/para/servidor_mcp.py
 """
 import os
 from pathlib import Path
@@ -11,10 +11,10 @@ try:
 except ImportError as erro:
     raise SystemExit("Falta o pacote do MCP: pip install mcp") from erro
 
-from prova_da_base.guardar import Base
+from teste_de_conhecimento.guardar import Base
 
-base = Base(os.environ.get("PROVA_BASE") or Path(__file__).parent / "base.sqlite")
-servidor = MCPServer("prova-da-base")
+base = Base(os.environ.get("TESTE_BASE") or Path(__file__).parent / "base.sqlite")
+servidor = MCPServer("teste-de-conhecimento-ia")
 
 
 @servidor.tool()

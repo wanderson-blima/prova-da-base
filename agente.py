@@ -12,9 +12,9 @@ import json
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from prova_da_base.executar import Execucao, perguntar
-from prova_da_base.guardar import Base
-from prova_da_base.modelos import criar
+from teste_de_conhecimento.executar import Execucao, perguntar
+from teste_de_conhecimento.guardar import Base
+from teste_de_conhecimento.modelos import criar
 
 NAO_SEI = "Não achei isso nas minhas notas, então prefiro não responder."
 

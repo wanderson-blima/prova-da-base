@@ -229,7 +229,7 @@ async function perguntar(texto, p) {
 const outras = () => { const feitas = new Set([...document.querySelectorAll(".voce, .acoes button")].map((v) => v.textContent)); return ordenar(doc.e.perguntas).filter((q) => !feitas.has(q.pergunta)).slice(0, 2).map((q) => [q.pergunta, () => { perguntar(q.pergunta, q); }]); };
 /* aberto no computador da pessoa, mas sem conta nenhuma: segue com as provas gravadas e diz como ligar */
 const comoLigar = () => el("ul", { className: "como" }, ...estado.vias.map((v) => el("li", {}, el("a", { href: v.link, target: "_blank", rel: "noopener" }, v.nome), `, é só ${v.como}.`)));
-const baixe = () => el("div", { className: "acoes fica" }, el("a", { className: "botao", href: "prova-da-base.zip", download: "" }, "Baixar para testar"));
+const baixe = () => el("div", { className: "acoes fica" }, el("a", { className: "botao", href: "teste-de-conhecimento-ia.zip", download: "" }, "Baixar para testar"));
 function explicarDownload(nome) {
   if (nome) pessoa(papel(nome));
   if (estado) return diz("Para estudar um documento seu eu preciso falar com o modelo, e qualquer uma destas resolve. Depois é só abrir o aplicativo de novo.", comoLigar());

@@ -35,5 +35,5 @@ jobs:
           done
           cat saida.txt estado.json
           curl -sfL http://127.0.0.1:8799/ -o tela.html
-          grep -q "Prova da base" tela.html
+          grep -q "Teste de Conhecimento da IA" tela.html
           test -f .venv/pronto.txt
