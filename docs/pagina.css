@@ -18,6 +18,7 @@ svg { display: block; overflow: visible; }
 .abertura .largura { position: relative; min-height: 27rem; display: flex; flex-direction: column; padding-top: 1.75rem; padding-bottom: 3.5rem; }
 .assinatura { display: flex; align-items: center; gap: .7rem; font-weight: 600; font-size: .9375rem; margin-bottom: auto; }
 .assinatura .marca { height: 1.3rem; width: auto; }
+.assinatura .casa { display: flex; align-items: center; gap: .7rem; padding: .6rem 0; color: inherit; text-decoration: none; } .assinatura .casa:hover { text-decoration: underline; text-decoration-color: var(--destaque); text-underline-offset: .35em; }
 .assinatura .codigo { margin-left: auto; padding: .6rem 0; color: inherit; text-underline-offset: .25em; } footer a { color: inherit; text-underline-offset: .2em; }
 h1 { font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4rem); line-height: 1.02; letter-spacing: -.028em; max-width: 11.5em; margin: 3rem 0 1.25rem; }
 .abertura p { max-width: 34rem; color: var(--tinta-2); }
