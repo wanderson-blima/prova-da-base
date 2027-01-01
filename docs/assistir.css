@@ -14,7 +14,7 @@ svg { display: block; overflow: visible; }
 #rotulos span { will-change: transform, opacity; position: absolute; left: 0; top: 0; margin: -1.2em 0 0; width: max-content; font-size: max(calc(2.9 * var(--u)), .75rem); line-height: 1.2; font-weight: 600; color: var(--tinta); }
 #rotulos .torre { transform: translate(-50%, -100%); margin: 0; text-align: center; color: var(--tinta-2); font-weight: 500; }
 #rotulos .torre b { display: block; font-size: calc(6.4 * var(--u)); line-height: 1; letter-spacing: -.02em; font-stretch: 108%; color: var(--tinta); margin-bottom: .1em; font-variant-numeric: tabular-nums; }
-#rotulos .torre em { display: block; font-style: normal; }
+#rotulos .torre em { display: block; font-style: normal; } #rotulos .torre br { display: none; }
 #rotulos .minimo { margin: -1.2em 0 0 .5em; }
 #rotulos i { font-style: normal; font-weight: 400; color: var(--tinta-2); margin-left: .7em; }
 #rotulos .sobre { width: 11em; transform: translate(-50%, -100%); margin: 0; text-align: center; text-wrap: balance; } #rotulos .ao-lado { transform: translate(-100%, 0); margin-top: -.6em; }
@@ -46,7 +46,7 @@ svg { display: block; overflow: visible; }
   #textos p, #textos .fecho { font-size: calc(4.4 * var(--u)); }
   #textos dl { font-size: max(calc(3.9 * var(--u)), .75rem); gap: calc(1.8 * var(--u)); padding-top: calc(2.6 * var(--u)); margin-top: 0; }
   #textos dt { font-size: max(calc(3.3 * var(--u)), .75rem); }
-  #rotulos span { font-size: max(calc(3.5 * var(--u)), .75rem); } #rotulos .torre b { font-size: calc(8 * var(--u)); } #rotulos .torre { width: 7.5em; text-wrap: balance; } #rotulos .torre em { height: 2.4em; }
+  #rotulos span { font-size: max(calc(3.5 * var(--u)), .75rem); } #rotulos .torre b { font-size: calc(8 * var(--u)); } #rotulos .torre br { display: inline; }
   .pe { font-size: max(calc(3.1 * var(--u)), .75rem); bottom: calc(3 * var(--u)); } .pe .marca { height: calc(3.9 * var(--u)); }
 }
 /* gravando: em cima e embaixo ficam livres, porque o aplicativo cobre */

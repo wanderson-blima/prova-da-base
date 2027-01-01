@@ -124,7 +124,7 @@ function montar() {
     ordemT.forEach((o, i) => { const t = t6 + 0.45 + i * 0.095 + r * 0.1; o.p.ir(t, 0, { rx: 0 }).ir(t, 1.1, { x: torre(r) + ((i % 3) - 1) * P, y: 0.52 + Math.floor(i / 3) * H, z: z6, rx: Math.PI / 2, ry: 0, e: 1 }, { salto: 1.2 }); });
     ruins.forEach((o, i) => { const t = t6 + 0.8 + i * 0.13; o.p.ir(t, 0, { rx: 0 }).ir(t, 1.1, { x: torre(r) + ((i % 3) - 1) * 1.22 + (sorteio(i, 61) - 0.5) * 0.2, y: CHAO + 0.03, z: z6 + 2.9 + Math.floor(i / 3) * 1.35 + (sorteio(i, 62) - 0.5) * 0.2, ry: (sorteio(i, 63) - 0.5) * 1.1, e: 0.92 }, { salto: 1.6, jeito: "cai" }); });
     pronta.filter((o) => o.quem === quem && arm(o.q)).forEach((o, i) => o.p.ir(t6 + 1.6 + i * 0.1, 1, { x: torre(r) + (i - 2) * 0.86, y: CHAO * 0.9, z: z6 + 1.35, e: 0.9 }, { salto: 1 }));
-    rotulo(`<b>${pct(exec.resultado.placar[quem].acerto)}</b><em>${NOMES[quem]}</em>`, [torre(r), 0.52 + 4.5 * H + 0.75, z6], t6 + 3.7 + r * 0.15, FIM + 9, "torre");
+    rotulo(`<b>${pct(exec.resultado.placar[quem].acerto)}</b><em>${NOMES[quem].replace(/^(Sem|Só com) /, "$1 <br>")}</em>`, [torre(r), 0.52 + 4.5 * H + 0.75, z6], t6 + 3.7 + r * 0.15, FIM + 9, "torre");
   });
   const barra = mesa.peca({ x: 0, y: 0.52 + 3.5 * H - 0.5 + 0.5, z: z6 + 0.42, l: 0.001, a: 0.12, p: 0.05 }, "regua", t6 + 2.9); barra.ir(t6 + 2.9, 0.9, { l: torre(2) * 2 + 4.6 });
   rotulo("mínimo<br>80%", [torre(2) + 2.3, 0.52 + 3.5 * H, z6 + 0.42], t6 + 3.7, FIM + 9, "minimo");
