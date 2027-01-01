@@ -46,12 +46,15 @@
       { id: 'volta', de: [$('p-agente'), l ? 'baixo' : 'direita', 0.5], para: [$('p-prova'), l ? 'baixo' : 'direita', 0.5], volta: l ? 34 : 26, rotulo: l ? $('volta') : null },
     ]; };
 
+  // só troca o que mudou de um momento para o outro; a prova é refeita inteira, bloco a bloco
+  const trocar = (alvo, novos, tudo) => { const velhos = [...alvo.children]; novos.forEach((n, k) => { const v = velhos[k]; if (!v) alvo.append(n); else if (tudo || v.outerHTML !== n.outerHTML) v.replaceWith(n); }); velhos.slice(novos.length).forEach((v) => v.remove()); };
   let atual = -1, andando = 0, escolheu = false;
   function abrir(i, animar = true) {
     if (i === atual) return; atual = i; const m = MOMENTOS[i];
     [...$('momentos').children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
     $('momento').textContent = m.texto;
-    for (const [id, fazer] of [['p-prova', m.prova], ['p-base', m.base], ['p-agente', m.agente]]) $(id).replaceChildren(...fazer());
+    for (const [id, fazer] of [['p-prova', m.prova], ['p-base', m.base], ['p-agente', m.agente]]) trocar($(id), fazer(), id === 'p-prova');
+    $('p-prova').querySelectorAll('.grade svg').forEach((s, k) => s.style.setProperty('--i', k));
     for (const p of $('mapa').querySelectorAll('.placa')) p.classList.toggle('fora-do-foco', !m.foco.includes(p.id));
     $('mapa').classList.toggle('animado', animar); trilhos?.acender(m.trilhos, animar);
   }
